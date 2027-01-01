@@ -492,14 +492,8 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
   z-index: 6;
 }
 
-.q-map-info {
-  max-width: 780px; margin: 28px auto 0; padding: 12px 22px; border-radius: 999px;
-  background: var(--cream); border: 1px solid var(--line);
-  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
-}
-
 .q-ratings-row {
-  display: flex; flex-wrap: wrap; justify-content: center; gap: 16px 36px; margin-top: 44px;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 16px 36px; margin-top: 56px;
 }
 .q-rating-card {
   display: flex; align-items: center; column-gap: 16px; min-height: 84px; padding: 12px 28px;
