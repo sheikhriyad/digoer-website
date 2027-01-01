@@ -484,6 +484,38 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
 .q-wind-step-2 { animation-delay: 2s; }
 .q-wind-step-3 { animation-delay: 4s; }
 .q-wind-step-4 { animation-delay: 6s; }
+
+/* 3-Step Automated Serpentine Timeline Variant (Services -> How We Work) */
+@keyframes qWindNodeAuto3 {
+  0%, 32% {
+    background: var(--olive); border-color: var(--lime-border); color: var(--lime);
+    transform: translate(-50%, -50%) scale(1.16);
+    box-shadow: 0 0 0 8px color-mix(in srgb, var(--lime) 32%, transparent);
+  }
+  37%, 100% {
+    background: #ffffff; border-color: var(--line); color: var(--muted);
+    transform: translate(-50%, -50%) scale(1); box-shadow: none;
+  }
+}
+@keyframes qWindCardAuto3 {
+  0%, 32% {
+    background: var(--cream); border-color: var(--lime-border);
+    box-shadow: 0 22px 44px -22px rgba(0, 0, 0, 0.22); transform: translateY(-4px);
+  }
+  37%, 100% {
+    background: #ffffff; border-color: var(--line);
+    box-shadow: 0 10px 26px -18px rgba(0, 0, 0, 0.12); transform: translateY(0);
+  }
+}
+.q-wind-stage--3 .q-wind-glow { animation: qWindStream 6s linear infinite; }
+.q-wind-stage--3 .q-wind-node { animation: qWindNodeAuto3 6s ease-in-out infinite; }
+.q-wind-stage--3 .q-wind-card { width: 26%; animation: qWindCardAuto3 6s ease-in-out infinite; }
+.q-wind-stage--3 .q-wind-step-1 { animation-delay: 0s; }
+.q-wind-stage--3 .q-wind-step-2 { animation-delay: 2s; }
+.q-wind-stage--3 .q-wind-step-3 { animation-delay: 4s; }
+@media (max-width: 960px) {
+  .q-wind-stage--3 .q-wind-card { width: 100%; }
+}
 .q-wind-tag { font-family: var(--mono); font-size: 11px; font-weight: 700; color: var(--accent-text); }
 .q-wind-card h3 { font-family: var(--display); font-size: 18.5px; font-weight: 800; color: var(--ink); }
 .q-wind-card p { font-size: 13px; color: var(--muted); line-height: 1.5; }
