@@ -1,3 +1,3 @@
-# digoer.com — Lightweight Static Mirror
+# digoer.com Redesign (NCS.io Reference UI + All Real Pages & Visuals)
 
-Exact design, layouts, CSS, inline SVGs, and all 16 pages of `digoer.com` compiled to pure static HTML/CSS/JS with zero WordPress PHP/MySQL load.
+- Built with direct static image files (`assets/images/`), crisp `Inter Tight` + `Inter` typography, and all 16 real pages of `digoer.com`.
