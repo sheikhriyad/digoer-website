@@ -193,18 +193,18 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
 .q-mega {
   position: absolute; top: 100%; left: 50%; transform: translateX(-50%) translateY(6px);
   width: 520px; max-width: calc(100vw - 32px);
-  background: #ffffff; color: var(--ink);
+  background: #ffffff; color: var(--ink); opacity: 1;
   border: 1px solid var(--line); border-radius: 20px; padding: 18px;
-  box-shadow: 0 28px 60px -18px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 28px 60px -18px rgba(0, 0, 0, 0.34);
   display: none; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px;
-  z-index: 90;
+  z-index: 120;
 }
 /* Invisible hover bridge connecting trigger button to mega panel */
 .q-mega::before {
   content: ""; position: absolute; left: 0; right: 0; top: -14px; height: 16px;
 }
-.q-nav-group.is-open .q-mega { display: grid; animation: qMegaIn 0.2s var(--ease); }
-@keyframes qMegaIn { from { opacity: 0; transform: translateX(-50%) translateY(12px); } to { opacity: 1; transform: translateX(-50%) translateY(6px); } }
+.q-nav-group.is-open .q-mega { display: grid; animation: qMegaIn 0.16s var(--ease); }
+@keyframes qMegaIn { from { transform: translateX(-50%) translateY(12px); } to { transform: translateX(-50%) translateY(6px); } }
 .q-mega-item {
   display: block; padding: 10px 12px; border-radius: 12px; border: 1px solid transparent;
   transition: background 0.15s, border-color 0.15s, transform 0.15s;
