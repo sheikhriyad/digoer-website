@@ -148,15 +148,19 @@
     });
   });
 
-  // 7. Interactive World Map Country Pins
+  // 7. Interactive World Map Moving Flag Pins + Keyframe Strip Sync
   var mapTitle = document.getElementById('qMapCountry');
   var mapNote = document.getElementById('qMapNote');
-  document.querySelectorAll('.q-pin').forEach(function (pin) {
-    pin.addEventListener('click', function () {
-      document.querySelectorAll('.q-pin').forEach(function (p) { p.classList.remove('is-active'); });
-      pin.classList.add('is-active');
-      if (mapTitle) mapTitle.textContent = pin.getAttribute('data-country');
-      if (mapNote) mapNote.textContent = pin.getAttribute('data-note');
+  function selectMapCountry(country, note) {
+    document.querySelectorAll('.q-pin, .q-flag-chip').forEach(function (el) {
+      el.classList.toggle('is-active', el.getAttribute('data-country') === country);
+    });
+    if (mapTitle && country) mapTitle.textContent = country;
+    if (mapNote && note) mapNote.textContent = note;
+  }
+  document.querySelectorAll('.q-pin, .q-flag-chip').forEach(function (el) {
+    el.addEventListener('click', function () {
+      selectMapCountry(el.getAttribute('data-country'), el.getAttribute('data-note'));
     });
   });
 

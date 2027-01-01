@@ -392,29 +392,83 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
 .q-tech-card:hover { border-color: var(--lime-border); transform: translateY(-2px); box-shadow: 0 12px 24px -14px rgba(0, 0, 0, 0.15); }
 .q-tech-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--lime-border); flex: none; }
 
-/* REAL Dotted Halftone World Map Stage with Positioned Pins! */
+/* REAL Dotted Halftone World Map Stage with Keyframe Moving Flag Pins! */
 .q-map-wrap {
   position: relative; max-width: 980px; margin: 0 auto;
   border-radius: 24px; padding: 24px; background: var(--cream); border: 1px solid var(--line);
 }
 .q-map-canvas-box { position: relative; width: 100%; aspect-ratio: 2 / 1; overflow: hidden; }
 .q-world-svg { width: 100%; height: 100%; display: block; }
+
+@keyframes qPinFloat {
+  0%, 100% { transform: translate(-50%, -50%) translateY(0px) translateX(0px); }
+  25% { transform: translate(-50%, -50%) translateY(-6px) translateX(3px); }
+  50% { transform: translate(-50%, -50%) translateY(-2px) translateX(6px); }
+  75% { transform: translate(-50%, -50%) translateY(5px) translateX(2px); }
+}
+@keyframes qRadarPulse {
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--lime-border) 55%, transparent); }
+  70% { box-shadow: 0 0 0 9px transparent; }
+  100% { box-shadow: 0 0 0 0 transparent; }
+}
+
 .q-pin {
   position: absolute; transform: translate(-50%, -50%);
-  padding: 5px 11px; border-radius: 999px;
+  padding: 5px 11px 5px 7px; border-radius: 999px;
   background: #ffffff; border: 1px solid var(--line);
   font-size: 12px; font-weight: 700; color: var(--ink);
   box-shadow: 0 10px 24px -6px rgba(0, 0, 0, 0.22);
   display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;
-  transition: transform 0.2s, border-color 0.2s, background 0.2s;
+  animation: qPinFloat 6.2s ease-in-out infinite;
+  transition: border-color 0.2s, background 0.2s, box-shadow 0.2s;
 }
-.q-pin::before {
-  content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--lime-border);
-  box-shadow: 0 0 0 4px color-mix(in srgb, var(--lime) 40%, transparent);
+.q-pin:nth-of-type(2) { animation-delay: -1.1s; animation-duration: 6.8s; }
+.q-pin:nth-of-type(3) { animation-delay: -2.2s; animation-duration: 5.8s; }
+.q-pin:nth-of-type(4) { animation-delay: -3.3s; animation-duration: 7.1s; }
+.q-pin:nth-of-type(5) { animation-delay: -4.4s; animation-duration: 6.4s; }
+.q-pin:nth-of-type(6) { animation-delay: -5.5s; animation-duration: 6.9s; }
+.q-pin-dot {
+  width: 8px; height: 8px; border-radius: 50%; background: var(--lime-border); flex: none;
+  animation: qRadarPulse 2.2s infinite;
 }
-.q-pin:hover, .q-pin.is-active { background: var(--olive); color: var(--lime); border-color: var(--olive); transform: translate(-50%, -50%) scale(1.08); z-index: 5; }
+.q-flag-svg {
+  width: 18px; height: 12px; border-radius: 2px; flex: none;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.14);
+}
+.q-pin:hover, .q-pin.is-active {
+  background: var(--olive); color: var(--lime); border-color: var(--olive);
+  animation-play-state: paused; transform: translate(-50%, -50%) scale(1.08); z-index: 6;
+}
+
+/* Continuous Moving Flag & Country Name Keyframe Strip */
+.q-flag-marquee {
+  margin-top: 14px; padding: 10px 0; overflow: hidden;
+  border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+.q-flag-track {
+  display: inline-flex; align-items: center; gap: 12px; white-space: nowrap;
+  animation: qFlagStream 26s linear infinite;
+}
+.q-flag-marquee:hover .q-flag-track { animation-play-state: paused; }
+@keyframes qFlagStream {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.q-flag-chip {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 14px; border-radius: 999px;
+  background: #ffffff; border: 1px solid var(--line);
+  font-size: 13px; font-weight: 700; color: var(--ink); cursor: pointer;
+  transition: border-color 0.2s, background 0.2s, color 0.2s;
+}
+.q-flag-chip:hover, .q-flag-chip.is-active {
+  background: var(--olive); color: var(--lime); border-color: var(--olive);
+}
+
 .q-map-info {
-  margin-top: 16px; padding: 14px 18px; border-radius: 14px; background: #ffffff; border: 1px solid var(--line);
+  margin-top: 14px; padding: 14px 18px; border-radius: 14px; background: #ffffff; border: 1px solid var(--line);
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
 }
 
