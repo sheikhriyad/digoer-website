@@ -7,229 +7,146 @@
   <link rel="icon" href="../assets/images/site-icon.png" />
   <link rel="stylesheet" href="../assets/styles.css" />
 </head>
-<body>
+<body data-base="../">
   <div class="scroll-rail"><div id="scrollFill" class="scroll-fill"></div></div>
 
-  <header class="top">
-    <div class="wrap">
-      <div class="top-left">
-        <a href="../" class="logo"><span>digoer.</span><span class="logo-dot" aria-hidden="true"></span></a>
-        <nav class="tabs" aria-label="Main navigation">
-          <a href="../">Home</a><a href="../about/" class="is-active">About</a><a href="../services/">Services</a><a href="../portfolio/">Portfolio</a><a href="../blog/">Blog</a><a href="../contact/">Contact</a>
-        </nav>
-      </div>
-      <div class="top-right">
-        <a href="../start-project/" class="top-cta">Start a project <span class="arrow-glide">&nearr;</span></a>
+  <header id="qHeader" class="q-header is-scrolled">
+    <div class="q-header-inner">
+      <a href="../" class="q-logo">
+        <span class="q-logo-badge">d.</span>
+        <span>digoer.</span>
+      </a>
+
+      <nav class="q-nav" aria-label="Main navigation">
+        <a href="../" class="q-nav-link">Home</a>
+        <div class="q-nav-group">
+          <a href="../services/" class="q-nav-link">Our Services &#9662;</a>
+          <div class="q-mega">
+            <a href="../services/#wp" class="q-mega-item"><strong>WordPress Development</strong><span>Zero-bloat CPT &amp; Elementor websites</span></a>
+            <a href="../services/#sh" class="q-mega-item"><strong>Shopify Development</strong><span>High-converting commerce storefronts</span></a>
+            <a href="../services/#dm" class="q-mega-item"><strong>Digital Marketing</strong><span>Campaign planning &amp; channel growth</span></a>
+            <a href="../services/#gd" class="q-mega-item"><strong>Graphics Design</strong><span>Consistent visual brand systems</span></a>
+            <a href="../services/#em" class="q-mega-item"><strong>Email Marketing</strong><span>Lifecycle retention communication</span></a>
+            <a href="../services/#cs" class="q-mega-item"><strong>Cyber Security</strong><span>Hardening, R2 offload &amp; backups</span></a>
+          </div>
+        </div>
+        <a href="../portfolio/" class="q-nav-link">Case Studies</a>
+        <a href="../tools/" class="q-nav-link">Free Tools</a>
+        <a href="../about/" class="q-nav-link is-active">Company</a>
+        <a href="../blog/" class="q-nav-link">Blog</a>
+      </nav>
+
+      <div class="q-header-actions">
+        <a href="../contact/" class="q-btn-outline">Contact Us</a>
+        <button id="qMenuToggle" class="q-menu-toggle" type="button" aria-label="Open navigation">&#9776;</button>
       </div>
     </div>
   </header>
 
+  <nav id="qMobileDrawer" class="q-mobile-drawer" aria-label="Mobile menu">
+    <a href="../">Home</a>
+    <a href="../about/">About Digoer</a>
+    <a href="../services/">Our Services</a>
+    <a href="../portfolio/">Case Studies</a>
+    <a href="../tools/">Free Browser Tools</a>
+    <a href="../blog/">Journal &amp; Blog</a>
+    <a href="../contact/">Contact Us</a>
+    <a href="../start-project/" style="background:var(--lime);border-color:var(--lime);color:var(--olive);text-align:center;">Start a project &nearr;</a>
+  </nav>
+
   <main>
-  
-  <section class="hx hx-subpage">
-  <div class="hx-grid-bg" aria-hidden="true"></div>
-  <div class="hx-globe" aria-hidden="true">
-    <svg viewBox="0 0 400 400" fill="none">
-      <circle cx="200" cy="200" r="170" stroke="rgba(255,255,255,0.16)" stroke-width="1" />
-      <ellipse cx="200" cy="200" rx="170" ry="68" stroke="rgba(244,236,88,0.34)" stroke-width="1.2" />
-      <ellipse cx="200" cy="200" rx="68" ry="170" stroke="rgba(56,189,248,0.28)" stroke-width="1" />
-      <circle cx="200" cy="200" r="110" stroke="rgba(255,255,255,0.12)" stroke-dasharray="4 6" stroke-width="1" />
-    </svg>
-  </div>
-    <div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:32px;align-items:center;">
-      <div>
-        <div class="hx-kicker hero-anim d1">WHO WE ARE</div>
-        <h1 class="hero-anim d2">We turn ambitious ideas into meaningful digital growth.</h1>
-        <p class="hx-lead hero-anim d3">Digoer is an independent digital agency helping businesses build a stronger online presence through thoughtful design, technology and marketing.</p>
-      </div>
-      <div class="subhero-card hero-anim d3"><div class="mono" style="font-size:12px;color:var(--yellow);">STRATEGY &times; DESIGN &times; GROWTH</div><div style="font-family:var(--display);font-size:28px;font-weight:700;line-height:1.1;">Make digital work matter.</div><p style="color:rgba(255,255,255,0.75);font-size:14px;">A clearer direction. A better experience. A stronger business.</p></div>
-    </div>
-  </section>
+  <section class="q-subhero"><div class="wrap">
+    <div class="q-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v7.2l5.1-5.1 1.4 1.4L14.4 11H22v2h-7.6l5.1 5.1-1.4 1.4L13 14.4V22h-2v-7.6l-5.1 5.1-1.4-1.4L9.6 13H2v-2h7.6L4.5 5.9l1.4-1.4L11 9.6V2z"/></svg> Who We Are</div>
+    <h1 style="font-family:var(--display);font-size:clamp(34px,4.5vw,56px);line-height:1.08;">We turn ambitious ideas into meaningful digital growth.</h1>
+    <p style="margin-top:14px;max-width:60ch;color:rgba(255,255,255,0.78);">Digoer is an independent digital agency helping businesses build a stronger online presence through thoughtful design, technology and marketing.</p>
+  </div></section>
 
-  <section class="wrap home-shelf reveal">
-    <div class="split-editorial">
-      <div><div class="kicker">OUR STORY</div><h2 style="font-family:var(--display);font-size:32px;font-weight:700;">Small team. Big-picture thinking.</h2></div>
-      <div style="display:flex;align-items:center;"><p style="color:var(--muted);font-size:15.5px;line-height:1.65;">We bring strategy, creative thinking and practical technology together to help brands move forward. From the first conversation to the final detail, our focus is on making digital experiences clearer, more useful and more effective.</p></div>
+  <section class="q-sec"><div class="wrap">
+    <div class="q-cap-grid" style="margin-bottom:36px;">
+      <div class="q-cap-card"><span class="mono" style="font-size:12px;color:#5b8700;">01 / CLARITY</span><h3>Purpose before pixels</h3><p style="color:var(--muted);">We start by understanding the real challenge and defining what success should look like.</p></div>
+      <div class="q-cap-card"><span class="mono" style="font-size:12px;color:#5b8700;">02 / CRAFT</span><h3>Details make the difference</h3><p style="color:var(--muted);">Every interaction, message and visual choice should earn its place.</p></div>
+      <div class="q-cap-card"><span class="mono" style="font-size:12px;color:#5b8700;">03 / PARTNERSHIP</span><h3>Built together</h3><p style="color:var(--muted);">Open communication and shared goals keep every project moving in the right direction.</p></div>
     </div>
-  </section>
 
-  <section class="wrap home-shelf reveal">
-    <div class="shelf-head"><div><div class="kicker">VALUES</div><h2>What guides our work</h2></div></div>
-    <div class="step-grid-3">
-      <div class="clean-box"><div class="emblem-badge"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg></div><span class="clean-num">01 / CLARITY</span><h3>Purpose before pixels</h3><p>We start by understanding the real challenge and defining what success should look like.</p></div>
-      <div class="clean-box"><div class="emblem-badge"><svg viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div><span class="clean-num">02 / CRAFT</span><h3>Details make the difference</h3><p>Every interaction, message and visual choice should earn its place.</p></div>
-      <div class="clean-box"><div class="emblem-badge"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg></div><span class="clean-num">03 / PARTNERSHIP</span><h3>Built together</h3><p>Open communication and shared goals keep every project moving in the right direction.</p></div>
+    <div class="q-sec-head" style="margin-top:48px;"><div class="q-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v7.2l5.1-5.1 1.4 1.4L14.4 11H22v2h-7.6l5.1 5.1-1.4 1.4L13 14.4V22h-2v-7.6l-5.1 5.1-1.4-1.4L9.6 13H2v-2h7.6L4.5 5.9l1.4-1.4L11 9.6V2z"/></svg> The People Behind The Work</div><h2 class="q-sec-title">A collaborative team, working toward one goal.</h2></div>
+    <div class="q-collage" style="margin-top:0;">
+      <div class="q-member-bubble"><div class="q-avatar-ring">SR</div><div class="q-name-card"><strong>Sheikh Riyad</strong><span>Web Developer</span></div></div>
+      <div class="q-member-bubble"><div class="q-avatar-ring">JM</div><div class="q-name-card"><strong>Jenifer M</strong><span>Graphics Designer</span></div></div>
+      <div class="q-member-bubble"><div class="q-avatar-ring">JH</div><div class="q-name-card"><strong>Jhonshon</strong><span>UI/UX Designer</span></div></div>
+      <div class="q-member-bubble"><div class="q-avatar-ring">SS</div><div class="q-name-card"><strong>Sydney Sweaty</strong><span>Digital Marketer</span></div></div>
     </div>
-  </section>
+  </div></section></main>
 
-  <section class="obsidian-band reveal">
+  <footer class="q-footer">
     <div class="wrap">
-      <div class="kicker" style="color:var(--yellow);">HOW WE THINK</div>
-      <h2 style="font-family:var(--display);font-size:clamp(26px,3vw,36px);margin-bottom:12px;">Good digital work is never just about looking good.</h2>
-      <p style="color:rgba(255,255,255,0.74);max-width:65ch;margin-bottom:22px;">It should solve a problem, make a task easier or help a business connect with the right people. That is the standard behind every Digoer project.</p>
-      <div style="display:flex;flex-wrap:wrap;gap:10px;" class="mono">
-        <span class="lrow-tag" style="background:rgba(244,236,88,0.12);border-color:rgba(244,236,88,0.4);color:var(--yellow);">Think clearly.</span>
-        <span class="lrow-tag" style="background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.2);color:#fff;">Create intentionally.</span>
-        <span class="lrow-tag" style="background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.2);color:#fff;">Build for what comes next.</span>
-      </div>
-    </div>
-  </section>
-
-  <section class="wrap home-shelf reveal">
-    <div class="shelf-head"><div><div class="kicker">WHAT WE BRING</div><h2>A connected set of digital capabilities</h2></div></div>
-    <div class="lrow-wrap">
-    <div class="lrow" data-scat="build">
-      <span class="lrow-n">01</span>
-      <div class="lrow-art art-wp"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M9 14l-2 2 2 2M15 14l2 2-2 2"/></svg></div>
-      <div>
-        <div class="lrow-title">WordPress Development <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span></div>
-        <div class="lrow-desc">Custom websites designed for clear journeys, easy management and reliable performance.</div>
-      </div>
-      <span class="lrow-tag">Web Engineering</span>
-      <a href="../services/" class="lrow-btn">Details &nearr;</a>
-    </div>
-
-    <div class="lrow" data-scat="build">
-      <span class="lrow-n">02</span>
-      <div class="lrow-art art-sh"><svg viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></div>
-      <div>
-        <div class="lrow-title">Shopify Development <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span></div>
-        <div class="lrow-desc">E-commerce storefronts shaped around product discovery, customer experience and conversion.</div>
-      </div>
-      <span class="lrow-tag">E-Commerce</span>
-      <a href="../services/" class="lrow-btn">Details &nearr;</a>
-    </div>
-
-    <div class="lrow" data-scat="growth">
-      <span class="lrow-n">03</span>
-      <div class="lrow-art art-dm"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 7-7"/><path d="M14 8h6v6"/></svg></div>
-      <div>
-        <div class="lrow-title">Digital Marketing <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span></div>
-        <div class="lrow-desc">Campaign planning and channel execution to help your brand reach the right people.</div>
-      </div>
-      <span class="lrow-tag">Growth</span>
-      <a href="../services/" class="lrow-btn">Details &nearr;</a>
-    </div>
-
-    <div class="lrow" data-scat="growth">
-      <span class="lrow-n">04</span>
-      <div class="lrow-art art-gd"><svg viewBox="0 0 24 24"><circle cx="13.5" cy="6.5" r="2.5"/><path d="M4 20l6-9 4 5 3-3 3 7H4Z"/></svg></div>
-      <div>
-        <div class="lrow-title">Graphics Design <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span></div>
-        <div class="lrow-desc">Consistent visual assets that communicate your brand clearly across digital touchpoints.</div>
-      </div>
-      <span class="lrow-tag">Brand &amp; Visuals</span>
-      <a href="../services/" class="lrow-btn">Details &nearr;</a>
-    </div>
-
-    <div class="lrow" data-scat="growth">
-      <span class="lrow-n">05</span>
-      <div class="lrow-art art-em"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
-      <div>
-        <div class="lrow-title">Email Marketing <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span></div>
-        <div class="lrow-desc">Useful communication that supports customer relationships and retention.</div>
-      </div>
-      <span class="lrow-tag">Retention</span>
-      <a href="../services/" class="lrow-btn">Details &nearr;</a>
-    </div>
-
-    <div class="lrow" data-scat="care">
-      <span class="lrow-n">06</span>
-      <div class="lrow-art art-cs"><svg viewBox="0 0 24 24"><path d="M12 3 4 7v5c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V7l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg></div>
-      <div>
-        <div class="lrow-title">Cyber Security <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span></div>
-        <div class="lrow-desc">Security-minded setup and practical safeguards for your digital presence.</div>
-      </div>
-      <span class="lrow-tag">Protection</span>
-      <a href="../services/" class="lrow-btn">Details &nearr;</a>
-    </div></div>
-  </section>
-
-  <section class="wrap home-shelf reveal">
-    <div class="split-editorial" style="align-items:center;">
-      <div><div class="kicker">EXPERIENCE</div><h2 style="font-family:var(--display);font-size:28px;">Experience shaped by curiosity and care.</h2></div>
-      <div style="font-family:var(--display);font-size:22px;font-weight:700;">6+ years of experience stated by Digoer</div>
-    </div>
-  </section>
-
-  <section class="wrap home-shelf reveal">
-    <div class="shelf-head"><div><div class="kicker">THE PEOPLE BEHIND THE WORK</div><h2>A collaborative team, working toward one goal.</h2></div></div>
-    <div class="step-grid-4">
-      <div class="clean-box"><div class="team-avatar">SR</div><span class="clean-num">DIGOER TEAM</span><h3>Sheikh Riyad</h3><p>Web Developer</p></div>
-      <div class="clean-box"><div class="team-avatar">JM</div><span class="clean-num">DIGOER TEAM</span><h3>Jenifer M</h3><p>Graphics Designer</p></div>
-      <div class="clean-box"><div class="team-avatar">J</div><span class="clean-num">DIGOER TEAM</span><h3>Jhonshon</h3><p>UI/UX Designer</p></div>
-      <div class="clean-box"><div class="team-avatar">SS</div><span class="clean-num">DIGOER TEAM</span><h3>Sydney Sweaty</h3><p>Digital Marketer</p></div>
-    </div>
-  </section>
-
-  
-  <section class="wrap home-shelf reveal">
-    <div class="cta-banner">
-      <div>
-        <div class="mono" style="font-size:12px;font-weight:700;margin-bottom:6px;">LET’S BUILD SOMETHING USEFUL</div>
-        <h2>Your next chapter starts with a good conversation.</h2>
-        <p style="margin-top:8px;font-size:15px;max-width:52ch;">Tell us what you are working toward. We will help you explore the right next step.</p>
-      </div>
-      <a href="../start-project/" class="top-cta" style="height:48px;padding:0 26px;font-size:14px;">Start a project <span class="arrow-glide">&nearr;</span></a>
-    </div>
-  </section></main>
-
-  <footer class="nf">
-    <div class="wrap">
-      <div class="nf-top">
-        <div>
-          <a href="../" class="logo" style="color:#ffffff;">
-            <span>digoer.</span>
-            <span class="logo-dot" style="border-color:#050507;"></span>
-          </a>
-          <div class="nf-tag">Digital strategy. Creative execution. Technology built for growth.</div>
-          <div class="nf-social">
-            <a href="https://www.linkedin.com/company/digoer/" target="_blank" rel="noopener">Linkedin</a>
-            <a href="https://www.facebook.com/digoer.pro" target="_blank" rel="noopener">Facebook</a>
-            <a href="https://www.instagram.com/digoer.pro" target="_blank" rel="noopener">Instagram</a>
-            <a href="https://www.youtube.com/@Digoer" target="_blank" rel="noopener">Youtube</a>
-          </div>
+      <div class="q-office-grid">
+        <div class="q-office-card">
+          <strong>Lithuania &amp; Europe Delivery</strong>
+          <p>Remote-first studio supporting brands across Europe &amp; worldwide</p>
+          <a href="tel:+37060035026">+370 600 35026</a>
         </div>
-        <nav class="nf-cols" aria-label="Footer">
-          <div>
-            <b>Explore</b>
-            <a href="../about/">About us</a>
-            <a href="../services/">Services</a>
-            <a href="../portfolio/">Portfolio</a>
-            <a href="../blog/">Blog &amp; insights</a>
-            <a href="../contact/">Contact</a>
-          </div>
-          <div>
-            <b>Start</b>
-            <a href="../start-project/">Start a project</a>
-            <a href="../reviews/vitali-b/">Client Reviews</a>
-            <a href="../privacy-policy/">Privacy Policy</a>
-            <a href="../terms-and-conditions/">Terms &amp; Conditions</a>
-          </div>
-          <div>
-            <b>Get in touch</b>
-            <a href="mailto:hello@digoer.com">hello@digoer.com</a>
-            <a href="tel:+37060035026">+370 600 35026</a>
-          </div>
-        </nav>
+        <div class="q-office-card">
+          <strong>Global Digital Desk</strong>
+          <p>Direct team communication for WordPress, Shopify, AI &amp; Browser Tools</p>
+          <a href="mailto:hello@digoer.com">hello@digoer.com</a>
+        </div>
       </div>
-      <div class="nf-legal">
-        <span>&copy; Digoer. All rights reserved.</span>
-        <div style="display:flex;gap:16px;">
+
+      <div class="q-footer-cols">
+        <div class="q-footer-col">
+          <b>Services</b>
+          <a href="../services/">WordPress Development</a>
+          <a href="../services/">Shopify Development</a>
+          <a href="../services/">Digital Marketing</a>
+          <a href="../services/">Graphics Design</a>
+          <a href="../services/">Email Marketing</a>
+          <a href="../services/">Cyber Security</a>
+        </div>
+        <div class="q-footer-col">
+          <b>Navigate</b>
+          <a href="../portfolio/">Portfolio</a>
+          <a href="../about/">About Us</a>
+          <a href="../tools/">Free Browser Tools</a>
+          <a href="../blog/">Blog &amp; Insights</a>
+          <a href="../reviews/vitali-b/">Client Reviews</a>
+        </div>
+        <div class="q-footer-col">
+          <b>Start</b>
+          <a href="../start-project/">Start a project</a>
+          <a href="../contact/">Contact Us</a>
           <a href="../privacy-policy/">Privacy Policy</a>
           <a href="../terms-and-conditions/">Terms &amp; Conditions</a>
         </div>
+        <div class="q-footer-col">
+          <b>Social &amp; Connect</b>
+          <a href="https://www.linkedin.com/company/digoer/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.facebook.com/digoer.pro" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.instagram.com/digoer.pro" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.youtube.com/@Digoer" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </div>
+
+      <div class="q-ai-strip">
+        <span style="font-weight:700;font-size:13.5px;">Ask AI About Digoer (AEO / llms.txt ready):</span>
+        <div class="q-ai-pills">
+          <a href="https://chatgpt.com/?q=Tell+me+about+digoer.com+digital+agency" target="_blank" rel="noopener">ChatGPT</a>
+          <a href="https://claude.ai/new?q=Tell+me+about+digoer.com+digital+agency" target="_blank" rel="noopener">Claude</a>
+          <a href="https://www.perplexity.ai/search?q=digoer.com+services" target="_blank" rel="noopener">Perplexity</a>
+          <a href="../llms.txt">llms.txt &nearr;</a>
+        </div>
+      </div>
+
+      <div class="q-footer-bottom">
+        <span>&copy; Digoer. All rights reserved. &middot; Digital strategy. Creative execution. Technology built for growth.</span>
+        <a href="../start-project/" class="q-btn-lime" style="height:40px;padding:0 20px;font-size:13.5px;">Discuss Your Project &nearr;</a>
       </div>
     </div>
   </footer>
 
-  <nav class="tabbar" aria-label="Mobile quick menu">
-    <a href="../">Home</a>
-    <a href="../about/" class="is-active">About</a>
-    <a href="../services/">Services</a>
-    <a href="../portfolio/">Portfolio</a>
-    <a href="../contact/">Contact</a>
-  </nav>
+  <a href="../start-project/" class="q-float-chat" aria-label="Discuss Your Project">
+    <span class="q-float-dot"></span>
+    <span>Discuss Your Project</span>
+  </a>
 
   <script src="../assets/app.js"></script>
 </body>

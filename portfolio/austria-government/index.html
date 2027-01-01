@@ -7,110 +7,138 @@
   <link rel="icon" href="../../assets/images/site-icon.png" />
   <link rel="stylesheet" href="../../assets/styles.css" />
 </head>
-<body>
+<body data-base="../../">
   <div class="scroll-rail"><div id="scrollFill" class="scroll-fill"></div></div>
 
-  <header class="top">
-    <div class="wrap">
-      <div class="top-left">
-        <a href="../../" class="logo"><span>digoer.</span><span class="logo-dot" aria-hidden="true"></span></a>
-        <nav class="tabs" aria-label="Main navigation">
-          <a href="../../">Home</a><a href="../../about/">About</a><a href="../../services/">Services</a><a href="../../portfolio/" class="is-active">Portfolio</a><a href="../../blog/">Blog</a><a href="../../contact/">Contact</a>
-        </nav>
-      </div>
-      <div class="top-right">
-        <a href="../../start-project/" class="top-cta">Start a project <span class="arrow-glide">&nearr;</span></a>
+  <header id="qHeader" class="q-header is-scrolled">
+    <div class="q-header-inner">
+      <a href="../../" class="q-logo">
+        <span class="q-logo-badge">d.</span>
+        <span>digoer.</span>
+      </a>
+
+      <nav class="q-nav" aria-label="Main navigation">
+        <a href="../../" class="q-nav-link">Home</a>
+        <div class="q-nav-group">
+          <a href="../../services/" class="q-nav-link">Our Services &#9662;</a>
+          <div class="q-mega">
+            <a href="../../services/#wp" class="q-mega-item"><strong>WordPress Development</strong><span>Zero-bloat CPT &amp; Elementor websites</span></a>
+            <a href="../../services/#sh" class="q-mega-item"><strong>Shopify Development</strong><span>High-converting commerce storefronts</span></a>
+            <a href="../../services/#dm" class="q-mega-item"><strong>Digital Marketing</strong><span>Campaign planning &amp; channel growth</span></a>
+            <a href="../../services/#gd" class="q-mega-item"><strong>Graphics Design</strong><span>Consistent visual brand systems</span></a>
+            <a href="../../services/#em" class="q-mega-item"><strong>Email Marketing</strong><span>Lifecycle retention communication</span></a>
+            <a href="../../services/#cs" class="q-mega-item"><strong>Cyber Security</strong><span>Hardening, R2 offload &amp; backups</span></a>
+          </div>
+        </div>
+        <a href="../../portfolio/" class="q-nav-link is-active">Case Studies</a>
+        <a href="../../tools/" class="q-nav-link">Free Tools</a>
+        <a href="../../about/" class="q-nav-link">Company</a>
+        <a href="../../blog/" class="q-nav-link">Blog</a>
+      </nav>
+
+      <div class="q-header-actions">
+        <a href="../../contact/" class="q-btn-outline">Contact Us</a>
+        <button id="qMenuToggle" class="q-menu-toggle" type="button" aria-label="Open navigation">&#9776;</button>
       </div>
     </div>
   </header>
 
-  <main>
-    <section class="hx hx-subpage">
-  <div class="hx-grid-bg" aria-hidden="true"></div>
-  <div class="hx-globe" aria-hidden="true">
-    <svg viewBox="0 0 400 400" fill="none">
-      <circle cx="200" cy="200" r="170" stroke="rgba(255,255,255,0.16)" stroke-width="1" />
-      <ellipse cx="200" cy="200" rx="170" ry="68" stroke="rgba(244,236,88,0.34)" stroke-width="1.2" />
-      <ellipse cx="200" cy="200" rx="68" ry="170" stroke="rgba(56,189,248,0.28)" stroke-width="1" />
-      <circle cx="200" cy="200" r="110" stroke="rgba(255,255,255,0.12)" stroke-dasharray="4 6" stroke-width="1" />
-    </svg>
-  </div><div class="wrap">
-      <div class="hx-kicker hero-anim d1"><a href="../../">Home</a> / <a href="../">Portfolio</a> / PUBLIC SECTOR &middot; WEBSITE</div>
-      <h1 class="hero-anim d2">Austria Govt Website</h1>
-      <p class="hx-lead hero-anim d3">Design the web experience around a clear information hierarchy and accessible content presentation.</p>
-    </div></section>
-    <section class="wrap home-shelf">
-      <div style="border-radius:20px;overflow:hidden;border:1px solid var(--line);max-height:480px;margin-bottom:28px;">
-        <img src="../../assets/images/p1.jpg" alt="Austria Govt Website" style="width:100%;height:100%;object-fit:cover;" />
-      </div>
-      <span class="lrow-tag" style="display:inline-block;margin-bottom:20px;">Web development</span>
-      <div class="step-grid-3">
-        <div class="clean-box"><span class="clean-num">01</span><h3>The brief</h3><p>Help visitors find and understand public-sector information.</p></div>
-        <div class="clean-box"><span class="clean-num">02</span><h3>Our approach</h3><p>Design the web experience around a clear information hierarchy and accessible content presentation.</p></div>
-        <div class="clean-box"><span class="clean-num">03</span><h3>What the work shows</h3><p>The project shows how a public website can organize information around what visitors need to find.</p></div>
-      </div>
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:28px;flex-wrap:wrap;gap:12px;">
-        <a href="../" class="more-link">&larr; All portfolio projects</a>
-        <a href="../../start-project/" class="top-cta">Discuss a similar project &nearr;</a>
-      </div>
-    </section></main>
+  <nav id="qMobileDrawer" class="q-mobile-drawer" aria-label="Mobile menu">
+    <a href="../../">Home</a>
+    <a href="../../about/">About Digoer</a>
+    <a href="../../services/">Our Services</a>
+    <a href="../../portfolio/">Case Studies</a>
+    <a href="../../tools/">Free Browser Tools</a>
+    <a href="../../blog/">Journal &amp; Blog</a>
+    <a href="../../contact/">Contact Us</a>
+    <a href="../../start-project/" style="background:var(--lime);border-color:var(--lime);color:var(--olive);text-align:center;">Start a project &nearr;</a>
+  </nav>
 
-  <footer class="nf">
-    <div class="wrap">
-      <div class="nf-top">
-        <div>
-          <a href="../../" class="logo" style="color:#ffffff;">
-            <span>digoer.</span>
-            <span class="logo-dot" style="border-color:#050507;"></span>
-          </a>
-          <div class="nf-tag">Digital strategy. Creative execution. Technology built for growth.</div>
-          <div class="nf-social">
-            <a href="https://www.linkedin.com/company/digoer/" target="_blank" rel="noopener">Linkedin</a>
-            <a href="https://www.facebook.com/digoer.pro" target="_blank" rel="noopener">Facebook</a>
-            <a href="https://www.instagram.com/digoer.pro" target="_blank" rel="noopener">Instagram</a>
-            <a href="https://www.youtube.com/@Digoer" target="_blank" rel="noopener">Youtube</a>
-          </div>
-        </div>
-        <nav class="nf-cols" aria-label="Footer">
-          <div>
-            <b>Explore</b>
-            <a href="../../about/">About us</a>
-            <a href="../../services/">Services</a>
-            <a href="../../portfolio/">Portfolio</a>
-            <a href="../../blog/">Blog &amp; insights</a>
-            <a href="../../contact/">Contact</a>
-          </div>
-          <div>
-            <b>Start</b>
-            <a href="../../start-project/">Start a project</a>
-            <a href="../../reviews/vitali-b/">Client Reviews</a>
-            <a href="../../privacy-policy/">Privacy Policy</a>
-            <a href="../../terms-and-conditions/">Terms &amp; Conditions</a>
-          </div>
-          <div>
-            <b>Get in touch</b>
-            <a href="mailto:hello@digoer.com">hello@digoer.com</a>
-            <a href="tel:+37060035026">+370 600 35026</a>
-          </div>
-        </nav>
+  <main>
+    <section class="q-subhero"><div class="wrap">
+      <div class="q-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v7.2l5.1-5.1 1.4 1.4L14.4 11H22v2h-7.6l5.1 5.1-1.4 1.4L13 14.4V22h-2v-7.6l-5.1 5.1-1.4-1.4L9.6 13H2v-2h7.6L4.5 5.9l1.4-1.4L11 9.6V2z"/></svg> PUBLIC SECTOR &middot; WEBSITE</div>
+      <h1 style="font-family:var(--display);font-size:clamp(34px,4.5vw,54px);">Austria Govt Website</h1>
+      <p style="margin-top:12px;max-width:60ch;color:rgba(255,255,255,0.78);">Design the web experience around a clear information hierarchy and accessible content presentation.</p>
+    </div></section>
+    <section class="q-sec"><div class="wrap">
+      <div style="border-radius:22px;overflow:hidden;border:1px solid var(--line);max-height:480px;margin-bottom:32px;"><img src="../../assets/images/p1.jpg" alt="Austria Govt Website" style="width:100%;height:100%;object-fit:cover;" /></div>
+      <div class="q-cap-grid">
+        <div class="q-cap-card"><span class="mono" style="font-size:12px;color:#5b8700;">01</span><h3>The brief</h3><p style="color:var(--muted);">Help visitors find and understand public-sector information.</p></div>
+        <div class="q-cap-card"><span class="mono" style="font-size:12px;color:#5b8700;">02</span><h3>Our approach</h3><p style="color:var(--muted);">Design the web experience around a clear information hierarchy and accessible content presentation.</p></div>
+        <div class="q-cap-card"><span class="mono" style="font-size:12px;color:#5b8700;">03</span><h3>What the work shows</h3><p style="color:var(--muted);">The project shows how a public website can organize information around what visitors need to find.</p></div>
       </div>
-      <div class="nf-legal">
-        <span>&copy; Digoer. All rights reserved.</span>
-        <div style="display:flex;gap:16px;">
+    </div></section></main>
+
+  <footer class="q-footer">
+    <div class="wrap">
+      <div class="q-office-grid">
+        <div class="q-office-card">
+          <strong>Lithuania &amp; Europe Delivery</strong>
+          <p>Remote-first studio supporting brands across Europe &amp; worldwide</p>
+          <a href="tel:+37060035026">+370 600 35026</a>
+        </div>
+        <div class="q-office-card">
+          <strong>Global Digital Desk</strong>
+          <p>Direct team communication for WordPress, Shopify, AI &amp; Browser Tools</p>
+          <a href="mailto:hello@digoer.com">hello@digoer.com</a>
+        </div>
+      </div>
+
+      <div class="q-footer-cols">
+        <div class="q-footer-col">
+          <b>Services</b>
+          <a href="../../services/">WordPress Development</a>
+          <a href="../../services/">Shopify Development</a>
+          <a href="../../services/">Digital Marketing</a>
+          <a href="../../services/">Graphics Design</a>
+          <a href="../../services/">Email Marketing</a>
+          <a href="../../services/">Cyber Security</a>
+        </div>
+        <div class="q-footer-col">
+          <b>Navigate</b>
+          <a href="../../portfolio/">Portfolio</a>
+          <a href="../../about/">About Us</a>
+          <a href="../../tools/">Free Browser Tools</a>
+          <a href="../../blog/">Blog &amp; Insights</a>
+          <a href="../../reviews/vitali-b/">Client Reviews</a>
+        </div>
+        <div class="q-footer-col">
+          <b>Start</b>
+          <a href="../../start-project/">Start a project</a>
+          <a href="../../contact/">Contact Us</a>
           <a href="../../privacy-policy/">Privacy Policy</a>
           <a href="../../terms-and-conditions/">Terms &amp; Conditions</a>
         </div>
+        <div class="q-footer-col">
+          <b>Social &amp; Connect</b>
+          <a href="https://www.linkedin.com/company/digoer/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.facebook.com/digoer.pro" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.instagram.com/digoer.pro" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.youtube.com/@Digoer" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </div>
+
+      <div class="q-ai-strip">
+        <span style="font-weight:700;font-size:13.5px;">Ask AI About Digoer (AEO / llms.txt ready):</span>
+        <div class="q-ai-pills">
+          <a href="https://chatgpt.com/?q=Tell+me+about+digoer.com+digital+agency" target="_blank" rel="noopener">ChatGPT</a>
+          <a href="https://claude.ai/new?q=Tell+me+about+digoer.com+digital+agency" target="_blank" rel="noopener">Claude</a>
+          <a href="https://www.perplexity.ai/search?q=digoer.com+services" target="_blank" rel="noopener">Perplexity</a>
+          <a href="../../llms.txt">llms.txt &nearr;</a>
+        </div>
+      </div>
+
+      <div class="q-footer-bottom">
+        <span>&copy; Digoer. All rights reserved. &middot; Digital strategy. Creative execution. Technology built for growth.</span>
+        <a href="../../start-project/" class="q-btn-lime" style="height:40px;padding:0 20px;font-size:13.5px;">Discuss Your Project &nearr;</a>
       </div>
     </div>
   </footer>
 
-  <nav class="tabbar" aria-label="Mobile quick menu">
-    <a href="../../">Home</a>
-    <a href="../../about/">About</a>
-    <a href="../../services/">Services</a>
-    <a href="../../portfolio/" class="is-active">Portfolio</a>
-    <a href="../../contact/">Contact</a>
-  </nav>
+  <a href="../../start-project/" class="q-float-chat" aria-label="Discuss Your Project">
+    <span class="q-float-dot"></span>
+    <span>Discuss Your Project</span>
+  </a>
 
   <script src="../../assets/app.js"></script>
 </body>

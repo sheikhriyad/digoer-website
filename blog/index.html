@@ -7,157 +7,137 @@
   <link rel="icon" href="../assets/images/site-icon.png" />
   <link rel="stylesheet" href="../assets/styles.css" />
 </head>
-<body>
+<body data-base="../">
   <div class="scroll-rail"><div id="scrollFill" class="scroll-fill"></div></div>
 
-  <header class="top">
-    <div class="wrap">
-      <div class="top-left">
-        <a href="../" class="logo"><span>digoer.</span><span class="logo-dot" aria-hidden="true"></span></a>
-        <nav class="tabs" aria-label="Main navigation">
-          <a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../portfolio/">Portfolio</a><a href="../blog/" class="is-active">Blog</a><a href="../contact/">Contact</a>
-        </nav>
-      </div>
-      <div class="top-right">
-        <a href="../start-project/" class="top-cta">Start a project <span class="arrow-glide">&nearr;</span></a>
+  <header id="qHeader" class="q-header is-scrolled">
+    <div class="q-header-inner">
+      <a href="../" class="q-logo">
+        <span class="q-logo-badge">d.</span>
+        <span>digoer.</span>
+      </a>
+
+      <nav class="q-nav" aria-label="Main navigation">
+        <a href="../" class="q-nav-link">Home</a>
+        <div class="q-nav-group">
+          <a href="../services/" class="q-nav-link">Our Services &#9662;</a>
+          <div class="q-mega">
+            <a href="../services/#wp" class="q-mega-item"><strong>WordPress Development</strong><span>Zero-bloat CPT &amp; Elementor websites</span></a>
+            <a href="../services/#sh" class="q-mega-item"><strong>Shopify Development</strong><span>High-converting commerce storefronts</span></a>
+            <a href="../services/#dm" class="q-mega-item"><strong>Digital Marketing</strong><span>Campaign planning &amp; channel growth</span></a>
+            <a href="../services/#gd" class="q-mega-item"><strong>Graphics Design</strong><span>Consistent visual brand systems</span></a>
+            <a href="../services/#em" class="q-mega-item"><strong>Email Marketing</strong><span>Lifecycle retention communication</span></a>
+            <a href="../services/#cs" class="q-mega-item"><strong>Cyber Security</strong><span>Hardening, R2 offload &amp; backups</span></a>
+          </div>
+        </div>
+        <a href="../portfolio/" class="q-nav-link">Case Studies</a>
+        <a href="../tools/" class="q-nav-link">Free Tools</a>
+        <a href="../about/" class="q-nav-link">Company</a>
+        <a href="../blog/" class="q-nav-link is-active">Blog</a>
+      </nav>
+
+      <div class="q-header-actions">
+        <a href="../contact/" class="q-btn-outline">Contact Us</a>
+        <button id="qMenuToggle" class="q-menu-toggle" type="button" aria-label="Open navigation">&#9776;</button>
       </div>
     </div>
   </header>
 
+  <nav id="qMobileDrawer" class="q-mobile-drawer" aria-label="Mobile menu">
+    <a href="../">Home</a>
+    <a href="../about/">About Digoer</a>
+    <a href="../services/">Our Services</a>
+    <a href="../portfolio/">Case Studies</a>
+    <a href="../tools/">Free Browser Tools</a>
+    <a href="../blog/">Journal &amp; Blog</a>
+    <a href="../contact/">Contact Us</a>
+    <a href="../start-project/" style="background:var(--lime);border-color:var(--lime);color:var(--olive);text-align:center;">Start a project &nearr;</a>
+  </nav>
+
   <main>
-  
-  <section class="hx hx-subpage">
-  <div class="hx-grid-bg" aria-hidden="true"></div>
-  <div class="hx-globe" aria-hidden="true">
-    <svg viewBox="0 0 400 400" fill="none">
-      <circle cx="200" cy="200" r="170" stroke="rgba(255,255,255,0.16)" stroke-width="1" />
-      <ellipse cx="200" cy="200" rx="170" ry="68" stroke="rgba(244,236,88,0.34)" stroke-width="1.2" />
-      <ellipse cx="200" cy="200" rx="68" ry="170" stroke="rgba(56,189,248,0.28)" stroke-width="1" />
-      <circle cx="200" cy="200" r="110" stroke="rgba(255,255,255,0.12)" stroke-dasharray="4 6" stroke-width="1" />
-    </svg>
-  </div>
-    <div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:32px;align-items:center;">
-      <div>
-        <div class="hx-kicker hero-anim d1">THE DIGOER JOURNAL</div>
-        <h1 class="hero-anim d2">Ideas to make digital work better.</h1>
-        <p class="hx-lead hero-anim d3">Straightforward guidance on design, online stores, and the technology behind your business. Useful thinking for the work ahead.</p>
-      </div>
-      <div class="subhero-card hero-anim d3"><div class="mono" style="font-size:12px;color:var(--yellow);">FEATURED GUIDE</div><div style="border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,0.16);height:165px;"><img src="../assets/images/j1.jpg" alt="The Digoer Journal" style="width:100%;height:100%;object-fit:cover;" /></div></div>
+  <section class="q-subhero"><div class="wrap">
+    <div class="q-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v7.2l5.1-5.1 1.4 1.4L14.4 11H22v2h-7.6l5.1 5.1-1.4 1.4L13 14.4V22h-2v-7.6l-5.1 5.1-1.4-1.4L9.6 13H2v-2h7.6L4.5 5.9l1.4-1.4L11 9.6V2z"/></svg> The Digoer Journal</div>
+    <h1 style="font-family:var(--display);font-size:clamp(34px,4.5vw,56px);">Ideas to make digital work better.</h1>
+    <p style="margin-top:12px;max-width:60ch;color:rgba(255,255,255,0.78);">Straightforward guidance on design, online stores, and the technology behind your business.</p>
+  </div></section>
+  <section class="q-sec q-sec--cream"><div class="wrap">
+    <div class="q-blog-grid">
+      <article class="q-blog-card"><a href="./graphic-design-that-works/" class="q-blog-thumb"><img src="../assets/images/j1.jpg" alt="What is Graphic Design?" /></a><div class="q-blog-body"><span class="mono" style="font-size:12px;color:var(--muted);">Design &middot; 02 Nov</span><h3><a href="./graphic-design-that-works/">What is Graphic Design? A Comprehensive Guide</a></h3><p style="color:var(--muted);font-size:13.5px;">A clear look at how visual choices help a brand communicate, build recognition, and make information easier to understand.</p></div></article>
+      <article class="q-blog-card"><a href="./shopify-or-wordpress-for-your-store/" class="q-blog-thumb"><img src="../assets/images/j2.png" alt="Shopify or WordPress" /></a><div class="q-blog-body"><span class="mono" style="font-size:12px;color:var(--muted);">E-commerce &middot; 14 Sep</span><h3><a href="./shopify-or-wordpress-for-your-store/">Shopify or WordPress: Which Fits Your Online Store?</a></h3><p style="color:var(--muted);font-size:13.5px;">A practical way to compare the two platforms by looking at your team, workflow, content needs, and plans for growth.</p></div></article>
+      <article class="q-blog-card"><a href="./website-backup-basics/" class="q-blog-thumb"><img src="../assets/images/j3.png" alt="Website Backups" /></a><div class="q-blog-body"><span class="mono" style="font-size:12px;color:var(--muted);">Website care &middot; 20 May</span><h3><a href="./website-backup-basics/">A Practical Guide to Website Backups</a></h3><p style="color:var(--muted);font-size:13.5px;">What to include in a backup routine, how to store copies safely, and why a restore check belongs in the plan.</p></div></article>
     </div>
-  </section>
+  </div></section></main>
 
-  <section class="wrap home-shelf reveal">
-    <div class="split-editorial" style="align-items:center;">
-      <div>
-        <div class="kicker">FEATURED ARTICLE</div>
-        <h2 style="font-family:var(--display);font-size:28px;margin-bottom:10px;"><a href="./graphic-design-that-works/">What is Graphic Design? A Comprehensive Guide</a></h2>
-        <p style="color:var(--muted);margin-bottom:16px;">A clear look at how visual choices help a brand communicate, build recognition, and make information easier to understand.</p>
-        <a href="./graphic-design-that-works/" class="top-cta">Read featured article <span class="arrow-glide">&nearr;</span></a>
-      </div>
-      <a href="./graphic-design-that-works/" style="border-radius:16px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/9;">
-        <img src="../assets/images/j1.jpg" alt="Graphic design illustration showing a silhouetted figure against a full moon" style="width:100%;height:100%;object-fit:cover;" />
-      </a>
-    </div>
-  </section>
-
-  <section class="wrap home-shelf reveal">
-    <div class="shelf-head">
-      <div>
-        <div class="kicker">LATEST ARTICLES</div>
-        <h2>All Journal Guides</h2>
-        <span id="blogCount" class="mono" style="font-size:12px;color:var(--muted);">3 articles</span>
-      </div>
-      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
-        <input id="blogSearch" class="field" type="search" placeholder="Enter a keyword" style="width:210px;padding:7px 14px;" />
-        <div id="blogCats" class="seg">
-          <button class="is-active" type="button" data-bf="all">All</button>
-          <button type="button" data-bf="design">Design</button>
-          <button type="button" data-bf="ecom">E-commerce</button>
-          <button type="button" data-bf="care">Website care</button>
-        </div>
-      </div>
-    </div>
-    <div id="blogArticles" class="rail-grid-3">
-      <article class="tile" data-bcat="design">
-        <a href="./graphic-design-that-works/" class="art"><img src="../assets/images/j1.jpg" alt="Graphic design illustration" /></a>
-        <div class="tile-meta">Design &middot; 02 Nov &middot; 2 min read</div>
-        <h3 class="tile-t"><a href="./graphic-design-that-works/">What is Graphic Design? A Comprehensive Guide</a></h3>
-        <p class="tile-a">A clear look at how visual choices help a brand communicate, build recognition, and make information easier to understand.</p>
-        <a href="./graphic-design-that-works/" style="font-size:13px;font-weight:600;">Read article &nearr;</a>
-      </article>
-      <article class="tile" data-bcat="ecom">
-        <a href="./shopify-or-wordpress-for-your-store/" class="art"><img src="../assets/images/j2.png" alt="Shopify vs WordPress illustration" /></a>
-        <div class="tile-meta">E-commerce &middot; 14 Sep &middot; 2 min read</div>
-        <h3 class="tile-t"><a href="./shopify-or-wordpress-for-your-store/">Shopify or WordPress: Which Fits Your Online Store?</a></h3>
-        <p class="tile-a">A practical way to compare the two platforms by looking at your team, workflow, content needs, and plans for growth.</p>
-        <a href="./shopify-or-wordpress-for-your-store/" style="font-size:13px;font-weight:600;">Read article &nearr;</a>
-      </article>
-      <article class="tile" data-bcat="care">
-        <a href="./website-backup-basics/" class="art"><img src="../assets/images/j3.png" alt="Website backups illustration" /></a>
-        <div class="tile-meta">Website care &middot; 20 May &middot; 2 min read</div>
-        <h3 class="tile-t"><a href="./website-backup-basics/">A Practical Guide to Website Backups</a></h3>
-        <p class="tile-a">What to include in a backup routine, how to store copies safely, and why a restore check belongs in the plan.</p>
-        <a href="./website-backup-basics/" style="font-size:13px;font-weight:600;">Read article &nearr;</a>
-      </article>
-    </div>
-  </section></main>
-
-  <footer class="nf">
+  <footer class="q-footer">
     <div class="wrap">
-      <div class="nf-top">
-        <div>
-          <a href="../" class="logo" style="color:#ffffff;">
-            <span>digoer.</span>
-            <span class="logo-dot" style="border-color:#050507;"></span>
-          </a>
-          <div class="nf-tag">Digital strategy. Creative execution. Technology built for growth.</div>
-          <div class="nf-social">
-            <a href="https://www.linkedin.com/company/digoer/" target="_blank" rel="noopener">Linkedin</a>
-            <a href="https://www.facebook.com/digoer.pro" target="_blank" rel="noopener">Facebook</a>
-            <a href="https://www.instagram.com/digoer.pro" target="_blank" rel="noopener">Instagram</a>
-            <a href="https://www.youtube.com/@Digoer" target="_blank" rel="noopener">Youtube</a>
-          </div>
+      <div class="q-office-grid">
+        <div class="q-office-card">
+          <strong>Lithuania &amp; Europe Delivery</strong>
+          <p>Remote-first studio supporting brands across Europe &amp; worldwide</p>
+          <a href="tel:+37060035026">+370 600 35026</a>
         </div>
-        <nav class="nf-cols" aria-label="Footer">
-          <div>
-            <b>Explore</b>
-            <a href="../about/">About us</a>
-            <a href="../services/">Services</a>
-            <a href="../portfolio/">Portfolio</a>
-            <a href="../blog/">Blog &amp; insights</a>
-            <a href="../contact/">Contact</a>
-          </div>
-          <div>
-            <b>Start</b>
-            <a href="../start-project/">Start a project</a>
-            <a href="../reviews/vitali-b/">Client Reviews</a>
-            <a href="../privacy-policy/">Privacy Policy</a>
-            <a href="../terms-and-conditions/">Terms &amp; Conditions</a>
-          </div>
-          <div>
-            <b>Get in touch</b>
-            <a href="mailto:hello@digoer.com">hello@digoer.com</a>
-            <a href="tel:+37060035026">+370 600 35026</a>
-          </div>
-        </nav>
+        <div class="q-office-card">
+          <strong>Global Digital Desk</strong>
+          <p>Direct team communication for WordPress, Shopify, AI &amp; Browser Tools</p>
+          <a href="mailto:hello@digoer.com">hello@digoer.com</a>
+        </div>
       </div>
-      <div class="nf-legal">
-        <span>&copy; Digoer. All rights reserved.</span>
-        <div style="display:flex;gap:16px;">
+
+      <div class="q-footer-cols">
+        <div class="q-footer-col">
+          <b>Services</b>
+          <a href="../services/">WordPress Development</a>
+          <a href="../services/">Shopify Development</a>
+          <a href="../services/">Digital Marketing</a>
+          <a href="../services/">Graphics Design</a>
+          <a href="../services/">Email Marketing</a>
+          <a href="../services/">Cyber Security</a>
+        </div>
+        <div class="q-footer-col">
+          <b>Navigate</b>
+          <a href="../portfolio/">Portfolio</a>
+          <a href="../about/">About Us</a>
+          <a href="../tools/">Free Browser Tools</a>
+          <a href="../blog/">Blog &amp; Insights</a>
+          <a href="../reviews/vitali-b/">Client Reviews</a>
+        </div>
+        <div class="q-footer-col">
+          <b>Start</b>
+          <a href="../start-project/">Start a project</a>
+          <a href="../contact/">Contact Us</a>
           <a href="../privacy-policy/">Privacy Policy</a>
           <a href="../terms-and-conditions/">Terms &amp; Conditions</a>
         </div>
+        <div class="q-footer-col">
+          <b>Social &amp; Connect</b>
+          <a href="https://www.linkedin.com/company/digoer/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.facebook.com/digoer.pro" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.instagram.com/digoer.pro" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.youtube.com/@Digoer" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </div>
+
+      <div class="q-ai-strip">
+        <span style="font-weight:700;font-size:13.5px;">Ask AI About Digoer (AEO / llms.txt ready):</span>
+        <div class="q-ai-pills">
+          <a href="https://chatgpt.com/?q=Tell+me+about+digoer.com+digital+agency" target="_blank" rel="noopener">ChatGPT</a>
+          <a href="https://claude.ai/new?q=Tell+me+about+digoer.com+digital+agency" target="_blank" rel="noopener">Claude</a>
+          <a href="https://www.perplexity.ai/search?q=digoer.com+services" target="_blank" rel="noopener">Perplexity</a>
+          <a href="../llms.txt">llms.txt &nearr;</a>
+        </div>
+      </div>
+
+      <div class="q-footer-bottom">
+        <span>&copy; Digoer. All rights reserved. &middot; Digital strategy. Creative execution. Technology built for growth.</span>
+        <a href="../start-project/" class="q-btn-lime" style="height:40px;padding:0 20px;font-size:13.5px;">Discuss Your Project &nearr;</a>
       </div>
     </div>
   </footer>
 
-  <nav class="tabbar" aria-label="Mobile quick menu">
-    <a href="../">Home</a>
-    <a href="../about/">About</a>
-    <a href="../services/">Services</a>
-    <a href="../portfolio/">Portfolio</a>
-    <a href="../contact/">Contact</a>
-  </nav>
+  <a href="../start-project/" class="q-float-chat" aria-label="Discuss Your Project">
+    <span class="q-float-dot"></span>
+    <span>Discuss Your Project</span>
+  </a>
 
   <script src="../assets/app.js"></script>
 </body>

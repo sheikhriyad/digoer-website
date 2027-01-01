@@ -1,130 +1,126 @@
 (function () {
-  // Partner Logos Carousel (01 / 09) using direct static DOM cards
-  var pTrack = document.getElementById('partnerTrack');
-  var pCounter = document.getElementById('brandCounter');
-  if (pTrack) {
-    var cards = pTrack.querySelectorAll('.kn-card');
-    var bIdx = 0, bAuto = true, bHover = false;
-    function syncBrands() {
-      var vis = window.innerWidth < 640 ? 2 : 5;
-      var max = Math.max(0, cards.length - vis);
-      bIdx = bIdx > max ? 0 : (bIdx < 0 ? max : bIdx);
-      pTrack.style.transform = 'translateX(-' + (bIdx * 188) + 'px)';
-      if (pCounter) pCounter.textContent = String(bIdx + 1).padStart(2, '0') + ' / ' + String(cards.length).padStart(2, '0');
-    }
-    var prev = document.getElementById('brandPrev');
-    var next = document.getElementById('brandNext');
-    var autoBtn = document.getElementById('brandAutoBtn');
-    var vp = document.getElementById('partnerViewport');
-    if (prev) prev.addEventListener('click', function () { bIdx--; syncBrands(); });
-    if (next) next.addEventListener('click', function () { bIdx++; syncBrands(); });
-    if (autoBtn) autoBtn.addEventListener('click', function () { bAuto = !bAuto; autoBtn.innerHTML = bAuto ? '&#10074;&#10074; Auto' : '&#9654; Play'; });
-    if (vp) {
-      vp.addEventListener('mouseenter', function () { bHover = true; });
-      vp.addEventListener('mouseleave', function () { bHover = false; });
-    }
-    setInterval(function () { if (bAuto && !bHover) { bIdx++; syncBrands(); } }, 2600);
-    window.addEventListener('resize', syncBrands);
-    syncBrands();
+  // Sticky header transition on scroll
+  var hdr = document.getElementById('qHeader');
+  function syncHeader() {
+    if (!hdr) return;
+    hdr.classList.toggle('is-scrolled', window.scrollY > 36);
   }
+  window.addEventListener('scroll', syncHeader, { passive: true });
+  syncHeader();
 
-  // Hero 3D Tilt
-  var hStage = document.getElementById('heroStage');
-  var hTilt = document.getElementById('heroTilt');
-  if (hStage && hTilt) {
-    hStage.addEventListener('mousemove', function (e) {
-      var r = hStage.getBoundingClientRect();
-      var dx = ((e.clientX - r.left) / r.width - 0.5) * 14;
-      var dy = ((e.clientY - r.top) / r.height - 0.5) * -14;
-      hTilt.style.transform = 'rotateX(' + dy.toFixed(2) + 'deg) rotateY(' + dx.toFixed(2) + 'deg)';
+  // Scroll progress rail
+  var fill = document.getElementById('scrollFill');
+  function syncProgress() {
+    if (!fill) return;
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    fill.style.width = (max > 0 ? Math.min(100, (window.scrollY / max) * 100) : 0).toFixed(1) + '%';
+  }
+  window.addEventListener('scroll', function () { requestAnimationFrame(syncProgress); }, { passive: true });
+  syncProgress();
+
+  // Mobile Menu Drawer
+  var mBtn = document.getElementById('qMenuToggle');
+  var mDrawer = document.getElementById('qMobileDrawer');
+  if (mBtn && mDrawer) {
+    mBtn.addEventListener('click', function () {
+      var open = mDrawer.classList.toggle('is-open');
+      mBtn.textContent = open ? '✕' : '☰';
     });
-    hStage.addEventListener('mouseleave', function () { hTilt.style.transform = 'rotateX(0deg) rotateY(0deg)'; });
   }
 
-  // Working Process Active Highlighter
-  var procGrid = document.getElementById('procGrid');
-  if (procGrid) {
-    var procCards = Array.from(procGrid.querySelectorAll('.clean-box'));
-    var procStatus = document.getElementById('procStatus');
-    var pStep = 0, procPaused = false;
-    function setProc(idx) {
-      pStep = idx % procCards.length;
-      procCards.forEach(function (c, i) { c.classList.toggle('is-lit', i === pStep); });
-      if (procStatus) procStatus.textContent = 'Active Stage: 0' + (pStep + 1) + ' / 0' + procCards.length;
+  // Qtec Interactive Services Split Accordion (01-06)
+  var srvItems = document.querySelectorAll('.q-srv-item');
+  var coreTitle = document.getElementById('qCoreTitle');
+  var coreBullets = document.getElementById('qCoreBullets');
+  var coreImg = document.getElementById('qCoreImg');
+  var basePath = document.body.getAttribute('data-base') || './';
+  var coreMap = {
+    wp: {
+      title: 'WordPress Core Capabilities',
+      img: 'assets/images/p1.jpg',
+      items: ['Custom CPT Architecture', 'Elementor Zero-Bloat', 'Rank Math Technical SEO', '/llms.txt AEO Ready', '95+ Core Web Vitals', 'Easy Team Handover']
+    },
+    sh: {
+      title: 'Shopify & E-Commerce Core',
+      img: 'assets/images/p2.jpg',
+      items: ['Custom Storefront UI', 'Product Discovery UX', 'Conversion Checkout', 'Mobile Speed Tuning', 'Collection Architecture', 'Retention Flows']
+    },
+    dm: {
+      title: 'Digital Marketing Core',
+      img: 'assets/images/j1.jpg',
+      items: ['Campaign Planning', 'Paid Social & Search', 'Funnel Analytics', 'Conversion Audits', 'Audience Targeting', 'Landing Page UX']
+    },
+    gd: {
+      title: 'Brand & Graphic Design Core',
+      img: 'assets/images/p3.webp',
+      items: ['Visual Identity Systems', 'Digital Ad Creatives', 'UI Component Kits', '3D & Spatial Visuals', 'Typography Hierarchy', 'Consistent Brand Assets']
+    },
+    em: {
+      title: 'Email & Lifecycle Core',
+      img: 'assets/images/j2.png',
+      items: ['Welcome Automations', 'Cart Recovery Flows', 'Customer Retention', 'Clean HTML Templates', 'Segmentation Setup', 'Deliverability Care']
+    },
+    cs: {
+      title: 'Cyber Security & Backups Core',
+      img: 'assets/images/j3.png',
+      items: ['WordPress Hardening', 'Verified Off-Site Backups', 'Cloudflare R2 Offload', 'Malware & Bloat Clean', 'Access Controls', 'Restore Drills']
     }
-    procCards.forEach(function (c, i) {
-      c.addEventListener('click', function () { procPaused = true; setProc(i); });
-      c.addEventListener('mouseenter', function () { setProc(i); });
-    });
-    setInterval(function () { if (!procPaused) setProc(pStep + 1); }, 2800);
-  }
-
-  // Services Seg Filter
-  document.querySelectorAll('#srvSeg button').forEach(function (btn) {
+  };
+  srvItems.forEach(function (item) {
+    var btn = item.querySelector('.q-srv-btn');
+    if (!btn) return;
     btn.addEventListener('click', function () {
-      document.querySelectorAll('#srvSeg button').forEach(function (x) { x.classList.remove('is-active'); });
-      btn.classList.add('is-active');
-      var f = btn.getAttribute('data-sf');
-      document.querySelectorAll('#srvList .lrow').forEach(function (row) {
-        row.style.display = (f === 'all' || row.getAttribute('data-scat') === f) ? '' : 'none';
+      srvItems.forEach(function (x) { x.classList.remove('is-active'); });
+      item.classList.add('is-active');
+      var key = item.getAttribute('data-srv');
+      var data = coreMap[key];
+      if (data && coreTitle && coreBullets && coreImg) {
+        coreTitle.textContent = data.title;
+        coreBullets.innerHTML = data.items.map(function (i) { return '<li>' + i + '</li>'; }).join('');
+        coreImg.src = basePath + data.img;
+      }
+    });
+  });
+
+  // Qtec Tech & Tools Interactive Tabs
+  document.querySelectorAll('.q-tab').forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      document.querySelectorAll('.q-tab').forEach(function (t) { t.classList.remove('is-active'); });
+      tab.classList.add('is-active');
+      var target = tab.getAttribute('data-tab');
+      document.querySelectorAll('.q-tech-grid').forEach(function (g) {
+        g.classList.toggle('is-active', g.getAttribute('data-panel') === target);
       });
     });
   });
 
-  // Portfolio Filter (/portfolio/)
-  document.querySelectorAll('#portSeg button').forEach(function (btn) {
+  // Qtec FAQ Accordion
+  document.querySelectorAll('.q-faq-q').forEach(function (btn) {
     btn.addEventListener('click', function () {
-      document.querySelectorAll('#portSeg button').forEach(function (x) { x.classList.remove('is-active'); });
-      btn.classList.add('is-active');
-      var f = btn.getAttribute('data-pf');
-      document.querySelectorAll('#portDoors .door').forEach(function (d) {
-        d.style.display = (f === 'all' || d.getAttribute('data-pcat') === f) ? '' : 'none';
-      });
-    });
-  });
-
-  // Blog Category + Search Filter (/blog/)
-  var bSearch = document.getElementById('blogSearch');
-  var activeCat = 'all';
-  function filterBlog() {
-    var q = bSearch ? bSearch.value.trim().toLowerCase() : '';
-    var cards = document.querySelectorAll('#blogArticles .tile');
-    var shown = 0;
-    cards.forEach(function (c) {
-      var catOk = activeCat === 'all' || c.getAttribute('data-bcat') === activeCat;
-      var txtOk = !q || c.textContent.toLowerCase().indexOf(q) !== -1;
-      var show = catOk && txtOk;
-      c.style.display = show ? '' : 'none';
-      if (show) shown++;
-    });
-    var cnt = document.getElementById('blogCount');
-    if (cnt) cnt.textContent = shown + (shown === 1 ? ' article' : ' articles');
-  }
-  if (bSearch) bSearch.addEventListener('input', filterBlog);
-  document.querySelectorAll('#blogCats button').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      document.querySelectorAll('#blogCats button').forEach(function (x) { x.classList.remove('is-active'); });
-      btn.classList.add('is-active');
-      activeCat = btn.getAttribute('data-bf');
-      filterBlog();
-    });
-  });
-
-  // FAQ Accordion (/services/)
-  document.querySelectorAll('.faq-q').forEach(function (qBtn) {
-    qBtn.addEventListener('click', function () {
-      var item = qBtn.closest('.faq-item');
+      var item = btn.closest('.q-faq-item');
       var open = item.classList.toggle('is-open');
-      var ic = qBtn.querySelector('.faq-icon');
+      var ic = btn.querySelector('.q-faq-plus');
       if (ic) ic.textContent = open ? '–' : '+';
     });
   });
 
-  // Chip Selectors & Forms
-  document.querySelectorAll('.chip-select').forEach(function (wrap) {
-    wrap.querySelectorAll('.chip-opt').forEach(function (c) {
+  // Portfolio Filter (/portfolio/)
+  document.querySelectorAll('[data-pf]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('[data-pf]').forEach(function (x) { x.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      var f = btn.getAttribute('data-pf');
+      document.querySelectorAll('#portGrid [data-pcat]').forEach(function (c) {
+        c.style.display = (f === 'all' || c.getAttribute('data-pcat') === f) ? '' : 'none';
+      });
+    });
+  });
+
+  // Form Chips & Static Preview Submit
+  document.querySelectorAll('.q-chip-row').forEach(function (row) {
+    row.querySelectorAll('.q-chip-opt').forEach(function (c) {
       c.addEventListener('click', function () {
-        wrap.querySelectorAll('.chip-opt').forEach(function (x) { x.classList.remove('is-active'); });
+        row.querySelectorAll('.q-chip-opt').forEach(function (x) { x.classList.remove('is-active'); });
         c.classList.add('is-active');
       });
     });
@@ -134,21 +130,13 @@
       e.preventDefault();
       var fb = f.querySelector('.form-feedback');
       if (fb) {
-        fb.textContent = fb.getAttribute('data-msg') || 'Enquiry captured! Routes to hello@digoer.com on live digoer.com.';
+        fb.textContent = 'Brief captured! On digoer.com live hosting this sends directly to hello@digoer.com.';
         fb.classList.remove('is-hidden');
       }
     });
   });
 
-  // Scroll Fill + Staggered Reveal
-  var fill = document.getElementById('scrollFill');
-  function updateScroll() {
-    var max = document.documentElement.scrollHeight - window.innerHeight;
-    if (fill) fill.style.width = (max > 0 ? Math.min(100, (window.scrollY / max) * 100) : 0).toFixed(1) + '%';
-  }
-  window.addEventListener('scroll', function () { requestAnimationFrame(updateScroll); }, { passive: true });
-  updateScroll();
-
+  // Scroll reveal
   var obs = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) { if (e.isIntersecting) e.target.classList.add('is-in'); });
   }, { threshold: 0.08 });

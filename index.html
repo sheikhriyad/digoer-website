@@ -7,410 +7,493 @@
   <link rel="icon" href="./assets/images/site-icon.png" />
   <link rel="stylesheet" href="./assets/styles.css" />
 </head>
-<body>
+<body data-base="./">
   <div class="scroll-rail"><div id="scrollFill" class="scroll-fill"></div></div>
 
-  <header class="top">
-    <div class="wrap">
-      <div class="top-left">
-        <a href="./" class="logo"><span>digoer.</span><span class="logo-dot" aria-hidden="true"></span></a>
-        <nav class="tabs" aria-label="Main navigation">
-          <a href="./" class="is-active">Home</a><a href="./about/">About</a><a href="./services/">Services</a><a href="./portfolio/">Portfolio</a><a href="./blog/">Blog</a><a href="./contact/">Contact</a>
-        </nav>
-      </div>
-      <div class="top-right">
-        <a href="./start-project/" class="top-cta">Start a project <span class="arrow-glide">&nearr;</span></a>
+  <header id="qHeader" class="q-header">
+    <div class="q-header-inner">
+      <a href="./" class="q-logo">
+        <span class="q-logo-badge">d.</span>
+        <span>digoer.</span>
+      </a>
+
+      <nav class="q-nav" aria-label="Main navigation">
+        <a href="./" class="q-nav-link is-active">Home</a>
+        <div class="q-nav-group">
+          <a href="./services/" class="q-nav-link">Our Services &#9662;</a>
+          <div class="q-mega">
+            <a href="./services/#wp" class="q-mega-item"><strong>WordPress Development</strong><span>Zero-bloat CPT &amp; Elementor websites</span></a>
+            <a href="./services/#sh" class="q-mega-item"><strong>Shopify Development</strong><span>High-converting commerce storefronts</span></a>
+            <a href="./services/#dm" class="q-mega-item"><strong>Digital Marketing</strong><span>Campaign planning &amp; channel growth</span></a>
+            <a href="./services/#gd" class="q-mega-item"><strong>Graphics Design</strong><span>Consistent visual brand systems</span></a>
+            <a href="./services/#em" class="q-mega-item"><strong>Email Marketing</strong><span>Lifecycle retention communication</span></a>
+            <a href="./services/#cs" class="q-mega-item"><strong>Cyber Security</strong><span>Hardening, R2 offload &amp; backups</span></a>
+          </div>
+        </div>
+        <a href="./portfolio/" class="q-nav-link">Case Studies</a>
+        <a href="./tools/" class="q-nav-link">Free Tools</a>
+        <a href="./about/" class="q-nav-link">Company</a>
+        <a href="./blog/" class="q-nav-link">Blog</a>
+      </nav>
+
+      <div class="q-header-actions">
+        <a href="./contact/" class="q-btn-outline">Contact Us</a>
+        <button id="qMenuToggle" class="q-menu-toggle" type="button" aria-label="Open navigation">&#9776;</button>
       </div>
     </div>
   </header>
 
+  <nav id="qMobileDrawer" class="q-mobile-drawer" aria-label="Mobile menu">
+    <a href="./">Home</a>
+    <a href="./about/">About Digoer</a>
+    <a href="./services/">Our Services</a>
+    <a href="./portfolio/">Case Studies</a>
+    <a href="./tools/">Free Browser Tools</a>
+    <a href="./blog/">Journal &amp; Blog</a>
+    <a href="./contact/">Contact Us</a>
+    <a href="./start-project/" style="background:var(--lime);border-color:var(--lime);color:var(--olive);text-align:center;">Start a project &nearr;</a>
+  </nav>
+
   <main>
-  <section class="hx">
-    
-  <div class="hx-grid-bg" aria-hidden="true"></div>
-  <div class="hx-globe" aria-hidden="true">
-    <svg viewBox="0 0 400 400" fill="none">
-      <circle cx="200" cy="200" r="170" stroke="rgba(255,255,255,0.16)" stroke-width="1" />
-      <ellipse cx="200" cy="200" rx="170" ry="68" stroke="rgba(244,236,88,0.34)" stroke-width="1.2" />
-      <ellipse cx="200" cy="200" rx="68" ry="170" stroke="rgba(56,189,248,0.28)" stroke-width="1" />
-      <circle cx="200" cy="200" r="110" stroke="rgba(255,255,255,0.12)" stroke-dasharray="4 6" stroke-width="1" />
-    </svg>
-  </div>
-    <div class="wrap hx-hero-grid">
-      <div>
-        <div class="hx-kicker hero-anim d1">DIGITAL AGENCY FOR GROWTH / STRATEGY &middot; DESIGN &middot; TECHNOLOGY</div>
-        <h1 class="hero-anim d2">We help businesses grow with digital experiences that make an impact.</h1>
-        <p class="hx-lead hero-anim d3">We help eCommerce brands, local businesses and entrepreneurs with WordPress, Shopify, SEO, branding, marketing and cybersecurity solutions.</p>
-        <div class="hx-actions hero-anim d3">
-          <a href="./start-project/" class="btn-pill-yellow">Start a project <span class="arrow-glide">&nearr;</span></a>
-          <a href="./portfolio/" class="btn-pill-darkglass">Explore our work</a>
-        </div>
-        <p class="hx-caption hero-anim d4">Digital strategy. Creative execution. Technology built for growth.</p>
-      </div>
-
-      <div id="heroStage" class="hero-visual-stage hero-anim d3" aria-label="Interactive showcase of desktop and mobile digital projects">
-        <div id="heroTilt" class="hero-tilt-inner">
-          <svg class="hero-orbit-ring" viewBox="0 0 420 360" fill="none">
-            <circle cx="210" cy="180" r="146" stroke="rgba(255,255,255,0.20)" stroke-dasharray="5 7" stroke-width="1.2" />
-            <g class="orbit-rot">
-              <circle cx="356" cy="180" r="6" fill="#f4ec58" />
-              <circle cx="356" cy="180" r="13" stroke="rgba(244,236,88,0.45)" stroke-width="1" />
-            </g>
-          </svg>
-
-          <div class="stage-card-main">
-            <div class="stage-chrome">
-              <div class="stage-dots"><span></span><span></span><span></span></div>
-              <span class="mono" style="font-size:10px;color:rgba(255,255,255,0.55);">digoer.com</span>
-            </div>
-            <img src="./assets/images/p1.jpg" alt="Austria Govt Website Showcase" />
-            <span class="stage-overlay-pill">PUBLIC SECTOR &middot; AUSTRIA GOVT</span>
-          </div>
-
-          <div class="stage-card-phone">
-            <img src="./assets/images/p2.jpg" alt="Costheta Fashions Storefront" />
-            <div class="stage-phone-foot">
-              <span class="mono" style="font-size:10px;color:var(--yellow);">ECOMMERCE</span>
-              <strong style="font-family:var(--display);font-size:13px;color:#fff;line-height:1.2;">Costheta Fashions</strong>
-            </div>
-          </div>
-
-          <div class="stage-float-badge">
-            <span class="stage-badge-dot"></span>
-            <div>
-              <div style="font-family:var(--display);font-size:13px;font-weight:700;color:#fff;line-height:1.1;">6+ Years Experience</div>
-              <div class="mono" style="font-size:10px;color:rgba(255,255,255,0.65);">WordPress &middot; Shopify &middot; Growth</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="partners-strip reveal" aria-label="Trusted by our partners">
+  <!-- 1. Qtec Dark Olive Hero + Floating Team Collage -->
+  <section class="q-hero">
+    <div class="q-hero-dots" aria-hidden="true"></div>
+    <div class="q-hero-ribbon" aria-hidden="true"></div>
     <div class="wrap">
-      <div class="shelf-head" style="margin-bottom:14px;">
-        <div><div class="kicker">BUILT ON PARTNERSHIP</div><h2 style="font-size:22px;">Trusted by our partners</h2></div>
-        <div class="partner-controls">
-          <span id="brandCounter" class="mono tabular" style="font-size:12px;color:var(--muted);">01 / 09</span>
-          <button id="brandPrev" class="ctrl-btn" type="button">&larr;</button>
-          <button id="brandNext" class="ctrl-btn" type="button">&rarr;</button>
-          <button id="brandAutoBtn" class="ctrl-btn" type="button">&#10074;&#10074; Auto</button>
+      <div class="q-hero-center">
+        <div class="q-eyebrow-top">Digital Agency For Growth / Strategy &middot; Design &middot; Technology</div>
+        <h1>We help businesses <em>grow</em> with digital experiences that make an impact.</h1>
+        <p class="q-hero-sub">We help eCommerce brands, local businesses and entrepreneurs with WordPress, Shopify, SEO, branding, marketing and cybersecurity solutions.</p>
+        <div class="q-hero-ctas">
+          <a href="./start-project/" class="q-btn-lime">Start a project &nearr;</a>
+          <a href="./portfolio/" class="q-btn-darkpill">Explore our work</a>
         </div>
       </div>
-      <div id="partnerViewport" class="kn-viewport">
-        <div id="partnerTrack" class="kn-track">
-          <div class="kn-card"><div class="kn-avatar"><img src="./assets/images/brand-1-jamdani.jpg" alt="Premium Jamdani" /></div><span>Premium Jamdani</span></div>
-          <div class="kn-card"><div class="kn-avatar"><img src="./assets/images/brand-2-albania.png" alt="Albani All" /></div><span>Albani All</span></div>
-          <div class="kn-card"><div class="kn-avatar"><img src="./assets/images/brand-3-okdeals.jpg" alt="Okdeals" /></div><span>Okdeals</span></div>
-          <div class="kn-card"><div class="kn-avatar"><img src="./assets/images/brand-4-bdcivic.png" alt="BD CIvic" /></div><span>BD CIvic</span></div>
-          <div class="kn-card"><div class="kn-avatar"><img src="./assets/images/brand-5-neoverna.jpg" alt="Neoverna" /></div><span>Neoverna</span></div>
-          <div class="kn-card"><div class="kn-avatar"><img src="./assets/images/brand-6-phoshplex.png" alt="Phoshplex" /></div><span>Phoshplex</span></div>
-          <div class="kn-card"><div class="kn-avatar"><img src="./assets/images/brand-7-costheta.webp" alt="Costetha" /></div><span>Costetha</span></div>
-          <div class="kn-card"><div class="kn-avatar"><img src="./assets/images/brand-8-oebag.webp" alt="Oebag" /></div><span>Oebag</span></div>
-          <div class="kn-card"><div class="kn-avatar"><img src="./assets/images/brand-9-a2b.png" alt="A2B" /></div><span>A2B</span></div>
-        </div>
+
+      <div class="q-collage" aria-label="Digoer Team">
+        <div class="q-member-bubble"><div class="q-avatar-ring">SR</div><div class="q-name-card"><strong>Sheikh Riyad</strong><span>Web Developer</span></div></div>
+        <div class="q-member-bubble"><div class="q-avatar-ring">JM</div><div class="q-name-card"><strong>Jenifer M</strong><span>Graphics Designer</span></div></div>
+        <div class="q-member-bubble"><div class="q-avatar-ring">JH</div><div class="q-name-card"><strong>Jhonshon</strong><span>UI/UX Designer</span></div></div>
+        <div class="q-member-bubble"><div class="q-avatar-ring">SS</div><div class="q-name-card"><strong>Sydney Sweaty</strong><span>Digital Marketer</span></div></div>
+      </div>
+
+      <div class="q-hero-trust-row">
+        <span class="q-trust-chip">6+ Years Experience</span>
+        <span class="q-trust-chip is-lime">Zero-Bloat WordPress &amp; Shopify</span>
+        <span class="q-trust-chip">95+ Core Web Vitals</span>
       </div>
     </div>
   </section>
 
-  <section class="wrap home-shelf reveal">
-    <div class="split-editorial">
-      <div>
-        <div class="kicker">GET TO KNOW DIGOER</div>
-        <h2 style="font-family:var(--display);font-size:clamp(25px,2.9vw,34px);font-weight:700;letter-spacing:-0.02em;line-height:1.14;">A passionate team of digital experts combining creativity and technical expertise.</h2>
-      </div>
-      <div style="display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:18px;position:relative;z-index:2;">
-        <p style="font-size:15.5px;color:var(--muted);line-height:1.65;">With over 6+ years of experience, we create tailored digital solutions around each business’s unique needs and goals.</p>
-        <a href="./about/" class="top-cta">More about Digoer <span class="arrow-glide">&nearr;</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="wrap home-shelf reveal">
-    <div class="shelf-head">
-      <div><div class="kicker">OUR SERVICES</div><h2>Digital solutions for every stage of your growth.</h2></div>
-      <div id="srvSeg" class="seg" role="tablist">
-        <button class="is-active" type="button" data-sf="all">All (06)</button>
-        <button type="button" data-sf="build">Web &amp; Store</button>
-        <button type="button" data-sf="growth">Growth &amp; Brand</button>
-        <button type="button" data-sf="care">Security</button>
-      </div>
-    </div>
-    <div id="srvList" class="lrow-wrap">
-    <div class="lrow" data-scat="build">
-      <span class="lrow-n">01</span>
-      <div class="lrow-art art-wp"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M9 14l-2 2 2 2M15 14l2 2-2 2"/></svg></div>
-      <div>
-        <div class="lrow-title">WordPress Development <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span></div>
-        <div class="lrow-desc">Custom websites designed for clear journeys, easy management and reliable performance.</div>
-      </div>
-      <span class="lrow-tag">Web Engineering</span>
-      <a href="./services/" class="lrow-btn">Details &nearr;</a>
-    </div>
-
-    <div class="lrow" data-scat="build">
-      <span class="lrow-n">02</span>
-      <div class="lrow-art art-sh"><svg viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></div>
-      <div>
-        <div class="lrow-title">Shopify Development <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span></div>
-        <div class="lrow-desc">E-commerce storefronts shaped around product discovery, customer experience and conversion.</div>
-      </div>
-      <span class="lrow-tag">E-Commerce</span>
-      <a href="./services/" class="lrow-btn">Details &nearr;</a>
-    </div>
-
-    <div class="lrow" data-scat="growth">
-      <span class="lrow-n">03</span>
-      <div class="lrow-art art-dm"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 7-7"/><path d="M14 8h6v6"/></svg></div>
-      <div>
-        <div class="lrow-title">Digital Marketing <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span></div>
-        <div class="lrow-desc">Campaign planning and channel execution to help your brand reach the right people.</div>
-      </div>
-      <span class="lrow-tag">Growth</span>
-      <a href="./services/" class="lrow-btn">Details &nearr;</a>
-    </div>
-
-    <div class="lrow" data-scat="growth">
-      <span class="lrow-n">04</span>
-      <div class="lrow-art art-gd"><svg viewBox="0 0 24 24"><circle cx="13.5" cy="6.5" r="2.5"/><path d="M4 20l6-9 4 5 3-3 3 7H4Z"/></svg></div>
-      <div>
-        <div class="lrow-title">Graphics Design <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span></div>
-        <div class="lrow-desc">Consistent visual assets that communicate your brand clearly across digital touchpoints.</div>
-      </div>
-      <span class="lrow-tag">Brand &amp; Visuals</span>
-      <a href="./services/" class="lrow-btn">Details &nearr;</a>
-    </div>
-
-    <div class="lrow" data-scat="growth">
-      <span class="lrow-n">05</span>
-      <div class="lrow-art art-em"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
-      <div>
-        <div class="lrow-title">Email Marketing <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span></div>
-        <div class="lrow-desc">Useful communication that supports customer relationships and retention.</div>
-      </div>
-      <span class="lrow-tag">Retention</span>
-      <a href="./services/" class="lrow-btn">Details &nearr;</a>
-    </div>
-
-    <div class="lrow" data-scat="care">
-      <span class="lrow-n">06</span>
-      <div class="lrow-art art-cs"><svg viewBox="0 0 24 24"><path d="M12 3 4 7v5c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V7l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg></div>
-      <div>
-        <div class="lrow-title">Cyber Security <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span></div>
-        <div class="lrow-desc">Security-minded setup and practical safeguards for your digital presence.</div>
-      </div>
-      <span class="lrow-tag">Protection</span>
-      <a href="./services/" class="lrow-btn">Details &nearr;</a>
-    </div></div>
-  </section>
-
-  <section class="wrap home-shelf reveal">
-    <div class="shelf-head">
-      <div><div class="kicker">SELECTED CASE STUDIES</div><h2>A closer look at the work we create.</h2></div>
-      <a href="./portfolio/" class="more-link">View all projects <span class="arrow-glide">&nearr;</span></a>
-    </div>
-    <div class="doors-row">
-      <a href="./portfolio/austria-government/" class="door">
-        <img src="./assets/images/p1.jpg" alt="Austria Govt Website" />
-        <span class="door-meta">PUBLIC SECTOR &middot; WEBSITE</span>
-        <h3>Austria Govt Website <span class="arrow-glide">&nearr;</span></h3>
-        <p>A public-sector web experience designed around clear information architecture and accessible content presentation.</p>
-      </a>
-      <a href="./portfolio/costheta-fashions/" class="door">
-        <img src="./assets/images/p2.jpg" alt="Costheta Fashions" />
-        <span class="door-meta">ECOMMERCE &middot; FASHION</span>
-        <h3>Costheta Fashions <span class="arrow-glide">&nearr;</span></h3>
-        <p>A fashion commerce experience focused on product discovery, confident browsing and a smooth shopping journey.</p>
-      </a>
-      <a href="./portfolio/architectural-visualization/" class="door">
-        <img src="./assets/images/p3.webp" alt="Architectural &amp; 3D Visualization" />
-        <span class="door-meta">3D &amp; CREATIVE</span>
-        <h3>Architectural &amp; 3D Visualization <span class="arrow-glide">&nearr;</span></h3>
-        <p>Architectural visualization work that brings spatial concepts and design intent into a clear visual story.</p>
-      </a>
-    </div>
-  </section>
-
-  <section class="wrap home-shelf reveal">
-    <div class="shelf-head">
-      <div><div class="kicker">OUR WORKING PROCESS</div><h2>A clear process from challenge to solution.</h2></div>
-      <span id="procStatus" class="mono" style="font-size:12px;color:var(--muted);">Active Stage: 01 / 04</span>
-    </div>
-    <div class="proc-track">
-      <div class="proc-line" aria-hidden="true"></div>
-      <div id="procGrid" class="step-grid-4">
-        <article class="clean-box is-lit">
-          <div style="display:flex;justify-content:space-between;align-items:center;"><div class="emblem-badge"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div><span class="clean-num">01</span></div>
-          <h3>Problem Analysis</h3><p>We understand the challenge and identify the areas that need attention.</p>
-        </article>
-        <article class="clean-box">
-          <div style="display:flex;justify-content:space-between;align-items:center;"><div class="emblem-badge"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.7.6 1 1.3 1 2.3h6c0-1 .3-1.7 1-2.3A7 7 0 0 0 12 2Z"/></svg></div><span class="clean-num">02</span></div>
-          <h3>Find Solutions</h3><p>We develop tailored solutions aligned with your goals.</p>
-        </article>
-        <article class="clean-box">
-          <div style="display:flex;justify-content:space-between;align-items:center;"><div class="emblem-badge"><svg viewBox="0 0 24 24"><path d="m8 6-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></svg></div><span class="clean-num">03</span></div>
-          <h3>Build &amp; Develop</h3><p>We bring the solution to life through thoughtful design and development.</p>
-        </article>
-        <article class="clean-box">
-          <div style="display:flex;justify-content:space-between;align-items:center;"><div class="emblem-badge"><svg viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09Z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2Z"/></svg></div><span class="clean-num">04</span></div>
-          <h3>Launch &amp; Improve</h3><p>We review, refine and help the experience move forward.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="obsidian-band reveal">
+  <!-- 2. Client Logos Bordered Grid (9 Real Partners) -->
+  <section class="q-sec" style="padding-bottom:32px;">
     <div class="wrap">
-      <div class="shelf-head">
-        <div>
-          <div class="kicker" style="color:var(--yellow);">OUR CAPABILITIES</div>
-          <h2 style="color:#ffffff;">Connected digital services, shaped around your business goals.</h2>
+      <h2 style="text-align:center;font-family:var(--display);font-size:20px;margin-bottom:28px;color:var(--ink);">Trusted by our partners across industries worldwide</h2>
+      <div class="q-logo-grid">
+        <div class="q-logo-cell" title="Premium Jamdani"><img src="./assets/images/brand-1-jamdani.jpg" alt="Premium Jamdani" /></div><div class="q-logo-cell" title="Albani All"><img src="./assets/images/brand-2-albania.png" alt="Albani All" /></div><div class="q-logo-cell" title="Okdeals"><img src="./assets/images/brand-3-okdeals.jpg" alt="Okdeals" /></div><div class="q-logo-cell" title="BD CIvic"><img src="./assets/images/brand-4-bdcivic.png" alt="BD CIvic" /></div><div class="q-logo-cell" title="Neoverna"><img src="./assets/images/brand-5-neoverna.jpg" alt="Neoverna" /></div><div class="q-logo-cell" title="Phoshplex"><img src="./assets/images/brand-6-phoshplex.png" alt="Phoshplex" /></div><div class="q-logo-cell" title="Costheta"><img src="./assets/images/brand-7-costheta.webp" alt="Costheta" /></div><div class="q-logo-cell" title="Oebag"><img src="./assets/images/brand-8-oebag.webp" alt="Oebag" /></div><div class="q-logo-cell" title="A2B"><img src="./assets/images/brand-9-a2b.png" alt="A2B" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. What We Do: Interactive Split Services Accordion + Core Panel + Ticker Marquee -->
+  <section class="q-sec">
+    <div class="wrap reveal">
+      <div class="q-sec-head">
+        <div class="q-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v7.2l5.1-5.1 1.4 1.4L14.4 11H22v2h-7.6l5.1 5.1-1.4 1.4L13 14.4V22h-2v-7.6l-5.1 5.1-1.4-1.4L9.6 13H2v-2h7.6L4.5 5.9l1.4-1.4L11 9.6V2z"/></svg> What we do</div>
+        <h2 class="q-sec-title">Digital solutions for every stage of your growth.</h2>
+      </div>
+
+      <div class="q-split-services">
+        <div class="q-srv-list">
+          <div class="q-srv-item is-active" data-srv="wp">
+            <button class="q-srv-btn" type="button"><span class="q-srv-head"><span class="q-srv-num">01</span><span class="q-srv-title">WordPress Development</span></span><span>+</span></button>
+            <div class="q-srv-body">Custom websites designed for clear journeys, easy management and reliable performance.</div>
+          </div>
+          <div class="q-srv-item" data-srv="sh">
+            <button class="q-srv-btn" type="button"><span class="q-srv-head"><span class="q-srv-num">02</span><span class="q-srv-title">Shopify Development</span></span><span>+</span></button>
+            <div class="q-srv-body">E-commerce storefronts shaped around product discovery, customer experience and conversion.</div>
+          </div>
+          <div class="q-srv-item" data-srv="dm">
+            <button class="q-srv-btn" type="button"><span class="q-srv-head"><span class="q-srv-num">03</span><span class="q-srv-title">Digital Marketing</span></span><span>+</span></button>
+            <div class="q-srv-body">Campaign planning and channel execution to help your brand reach the right people.</div>
+          </div>
+          <div class="q-srv-item" data-srv="gd">
+            <button class="q-srv-btn" type="button"><span class="q-srv-head"><span class="q-srv-num">04</span><span class="q-srv-title">Graphics Design</span></span><span>+</span></button>
+            <div class="q-srv-body">Consistent visual assets that communicate your brand clearly across digital touchpoints.</div>
+          </div>
+          <div class="q-srv-item" data-srv="em">
+            <button class="q-srv-btn" type="button"><span class="q-srv-head"><span class="q-srv-num">05</span><span class="q-srv-title">Email Marketing</span></span><span>+</span></button>
+            <div class="q-srv-body">Useful communication that supports customer relationships and retention.</div>
+          </div>
+          <div class="q-srv-item" data-srv="cs">
+            <button class="q-srv-btn" type="button"><span class="q-srv-head"><span class="q-srv-num">06</span><span class="q-srv-title">Cyber Security</span></span><span>+</span></button>
+            <div class="q-srv-body">Security-minded setup and practical safeguards for your digital presence.</div>
+          </div>
+        </div>
+
+        <div class="q-core-panel">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <strong id="qCoreTitle" style="font-family:var(--display);font-size:20px;">WordPress Core Capabilities</strong>
+            <a href="./services/" style="font-size:13px;font-weight:700;color:#5b8700;">See More &rarr;</a>
+          </div>
+          <ul id="qCoreBullets" class="q-core-bullets">
+            <li>Custom CPT Architecture</li><li>Elementor Zero-Bloat</li>
+            <li>Rank Math Technical SEO</li><li>/llms.txt AEO Ready</li>
+            <li>95+ Core Web Vitals</li><li>Easy Team Handover</li>
+          </ul>
+          <div class="q-core-preview">
+            <img id="qCoreImg" src="./assets/images/p1.jpg" alt="Selected Service Preview" />
+          </div>
         </div>
       </div>
-      <div class="step-grid-3">
-        <article class="obsidian-card">
-          <div style="display:flex;justify-content:space-between;align-items:center;"><div class="obsidian-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg></div><span class="mono" style="color:var(--yellow);font-size:12px;">01</span></div>
+
+      <div class="q-marquee-wrap" aria-hidden="true">
+        <div class="q-marquee-track">
+          <span class="q-marquee-item">WordPress Development</span>
+          <span class="q-marquee-item">Shopify Development</span>
+          <span class="q-marquee-item">Digital Marketing</span>
+          <span class="q-marquee-item">Graphics Design</span>
+          <span class="q-marquee-item">Email Marketing</span>
+          <span class="q-marquee-item">Cyber Security</span>
+          <span class="q-marquee-item">WordPress Development</span>
+          <span class="q-marquee-item">Shopify Development</span>
+          <span class="q-marquee-item">Digital Marketing</span>
+          <span class="q-marquee-item">Graphics Design</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Capabilities & Industry Focus (Cream Band) -->
+  <section class="q-sec q-sec--cream">
+    <div class="wrap reveal">
+      <div class="q-sec-head">
+        <div class="q-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v7.2l5.1-5.1 1.4 1.4L14.4 11H22v2h-7.6l5.1 5.1-1.4 1.4L13 14.4V22h-2v-7.6l-5.1 5.1-1.4-1.4L9.6 13H2v-2h7.6L4.5 5.9l1.4-1.4L11 9.6V2z"/></svg> Our Capabilities</div>
+        <h2 class="q-sec-title">Connected digital services, shaped around your business goals.</h2>
+      </div>
+      <div class="q-cap-grid">
+        <div class="q-cap-card">
+          <div class="q-cap-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <span class="mono" style="font-size:12px;color:#5b8700;font-weight:700;">01 / EXPERIENCES</span>
           <h3 style="font-family:var(--display);font-size:20px;">Clearer experiences</h3>
-          <p style="font-size:14px;color:rgba(255,255,255,0.72);">Simple journeys, useful content and purposeful calls to action.</p>
-        </article>
-        <article class="obsidian-card">
-          <div style="display:flex;justify-content:space-between;align-items:center;"><div class="obsidian-icon"><svg viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></div><span class="mono" style="color:var(--yellow);font-size:12px;">02</span></div>
-          <h3 style="font-family:var(--display);font-size:20px;">Stronger foundations</h3>
-          <p style="font-size:14px;color:rgba(255,255,255,0.72);">Thoughtful structure, accessibility and performance-minded decisions.</p>
-        </article>
-        <article class="obsidian-card">
-          <div style="display:flex;justify-content:space-between;align-items:center;"><div class="obsidian-icon"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg></div><span class="mono" style="color:var(--yellow);font-size:12px;">03</span></div>
-          <h3 style="font-family:var(--display);font-size:20px;">Room to grow</h3>
-          <p style="font-size:14px;color:rgba(255,255,255,0.72);">Flexible design and technology that can evolve with the business.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="wrap home-shelf reveal">
-    <div class="feedback-card">
-      <div>
-        <div class="kicker" style="color:var(--yellow);">CLIENT FEEDBACK</div>
-        <h2 style="font-family:var(--display);font-size:clamp(26px,3vw,36px);line-height:1.1;">Good work, clearly appreciated.</h2>
-        <p style="margin-top:8px;color:rgba(255,255,255,0.68);">A couple of notes shared by Digoer clients.</p>
-      </div>
-      <figure style="padding:24px;border-radius:18px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);">
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
-          <span class="mono" style="font-size:12px;color:var(--yellow);">CLIENT NOTE 01</span>
-          <span style="color:var(--yellow);font-size:14px;letter-spacing:2px;">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <p style="font-size:14px;color:var(--muted);">Simple journeys, useful content and purposeful calls to action.</p>
         </div>
-        <blockquote style="font-family:var(--display);font-size:24px;font-weight:700;line-height:1.25;margin-bottom:16px;">“Great job! The guys made the site exactly as we wanted.”</blockquote>
-        <figcaption style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-size:13px;">
-          <span><strong>Vitali B.</strong> <span style="color:rgba(255,255,255,0.65);">&middot; Owner, Albania All</span></span>
-          <a href="./reviews/vitali-b/" class="btn-pill-yellow" style="height:36px;padding:0 16px;font-size:12.5px;">Read this review <span class="arrow-glide">&nearr;</span></a>
-        </figcaption>
-      </figure>
+        <div class="q-cap-card">
+          <div class="q-cap-icon"><svg viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/></svg></div>
+          <span class="mono" style="font-size:12px;color:#5b8700;font-weight:700;">02 / FOUNDATIONS</span>
+          <h3 style="font-family:var(--display);font-size:20px;">Stronger foundations</h3>
+          <p style="font-size:14px;color:var(--muted);">Thoughtful structure, accessibility and performance-minded decisions.</p>
+        </div>
+        <div class="q-cap-card">
+          <div class="q-cap-icon"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg></div>
+          <span class="mono" style="font-size:12px;color:#5b8700;font-weight:700;">03 / SCALABILITY</span>
+          <h3 style="font-family:var(--display);font-size:20px;">Room to grow</h3>
+          <p style="font-size:14px;color:var(--muted);">Flexible design and technology that can evolve with the business.</p>
+        </div>
+        <div class="q-cap-card">
+          <div class="q-cap-icon"><svg viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></div>
+          <span class="mono" style="font-size:12px;color:#5b8700;font-weight:700;">E-COMMERCE</span>
+          <h3 style="font-family:var(--display);font-size:20px;">Fashion &amp; Retail Stores</h3>
+          <p style="font-size:14px;color:var(--muted);">Product discovery, confident browsing and smooth checkout conversions.</p>
+        </div>
+        <div class="q-cap-card">
+          <div class="q-cap-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18"/></svg></div>
+          <span class="mono" style="font-size:12px;color:#5b8700;font-weight:700;">PUBLIC SECTOR</span>
+          <h3 style="font-family:var(--display);font-size:20px;">Accessible Web Portals</h3>
+          <p style="font-size:14px;color:var(--muted);">Structured information architecture and WCAG-friendly content hierarchy.</p>
+        </div>
+        <div class="q-cap-card">
+          <div class="q-cap-icon"><svg viewBox="0 0 24 24"><path d="M12 3 4 7v5c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V7l-8-4Z"/></svg></div>
+          <span class="mono" style="font-size:12px;color:#5b8700;font-weight:700;">3D &amp; STUDIOS</span>
+          <h3 style="font-family:var(--display);font-size:20px;">Creative &amp; Spatial Brand</h3>
+          <p style="font-size:14px;color:var(--muted);">Visual storytelling and fast media delivery across desktop and mobile.</p>
+        </div>
+      </div>
     </div>
   </section>
 
+  <!-- 5. Dark Olive Case Studies Shelf -->
+  <section class="q-sec q-sec--olive">
+    <div class="wrap reveal">
+      <div class="q-sec-head">
+        <div class="q-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v7.2l5.1-5.1 1.4 1.4L14.4 11H22v2h-7.6l5.1 5.1-1.4 1.4L13 14.4V22h-2v-7.6l-5.1 5.1-1.4-1.4L9.6 13H2v-2h7.6L4.5 5.9l1.4-1.4L11 9.6V2z"/></svg> Our Case Studies</div>
+        <h2 class="q-sec-title" style="color:#ffffff;">Real Projects. Measurable Results.</h2>
+      </div>
+      <div class="q-cases-grid">
+        <a href="./portfolio/austria-government/" class="q-case-card">
+          <div class="q-case-img"><img src="./assets/images/p1.jpg" alt="Austria Govt Website" /></div>
+          <div class="q-case-body">
+            <span class="q-case-cat">PUBLIC SECTOR &middot; WEBSITE</span>
+            <h3>Austria Govt Website</h3>
+            <p>A public-sector web experience designed around clear information architecture and accessible content presentation.</p>
+          </div>
+        </a>
+        <a href="./portfolio/costheta-fashions/" class="q-case-card">
+          <div class="q-case-img"><img src="./assets/images/p2.jpg" alt="Costheta Fashions" /></div>
+          <div class="q-case-body">
+            <span class="q-case-cat">ECOMMERCE &middot; FASHION</span>
+            <h3>Costheta Fashions</h3>
+            <p>A fashion commerce experience focused on product discovery, confident browsing and a smooth shopping journey.</p>
+          </div>
+        </a>
+        <a href="./portfolio/architectural-visualization/" class="q-case-card">
+          <div class="q-case-img"><img src="./assets/images/p3.webp" alt="Architectural &amp; 3D Visualization" /></div>
+          <div class="q-case-body">
+            <span class="q-case-cat">3D &amp; CREATIVE</span>
+            <h3>Architectural &amp; 3D Visualization</h3>
+            <p>Architectural visualization work that brings spatial concepts and design intent into a clear visual story.</p>
+          </div>
+        </a>
+      </div>
+      <div style="text-align:center;margin-top:34px;">
+        <a href="./portfolio/" class="q-btn-lime">View All Projects &nearr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. ROI Focused Results & Working Process 01-04 -->
+  <section class="q-sec">
+    <div class="wrap reveal">
+      <div class="q-sec-head">
+        <div class="q-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v7.2l5.1-5.1 1.4 1.4L14.4 11H22v2h-7.6l5.1 5.1-1.4 1.4L13 14.4V22h-2v-7.6l-5.1 5.1-1.4-1.4L9.6 13H2v-2h7.6L4.5 5.9l1.4-1.4L11 9.6V2z"/></svg> ROI Focused Results</div>
+        <h2 class="q-sec-title">A clear process from challenge to measurable growth.</h2>
+      </div>
+      <div class="q-roi-list">
+        <div class="q-roi-row"><div class="q-roi-num">01</div><div><h3 style="font-family:var(--display);font-size:22px;">Problem Analysis</h3><p style="color:var(--muted);">We understand the challenge and identify the areas that need attention.</p></div></div>
+        <div class="q-roi-row"><div class="q-roi-num">02</div><div><h3 style="font-family:var(--display);font-size:22px;">Find Solutions</h3><p style="color:var(--muted);">We develop tailored solutions aligned with your goals.</p></div></div>
+        <div class="q-roi-row"><div class="q-roi-num">03</div><div><h3 style="font-family:var(--display);font-size:22px;">Build &amp; Develop</h3><p style="color:var(--muted);">We bring the solution to life through thoughtful design and development.</p></div></div>
+        <div class="q-roi-row"><div class="q-roi-num">04</div><div><h3 style="font-family:var(--display);font-size:22px;">Launch &amp; Improve</h3><p style="color:var(--muted);">We review, refine and help the experience move forward.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Tech Stack & Browser Tools Tabs -->
+  <section class="q-sec q-sec--cream">
+    <div class="wrap reveal">
+      <div class="q-sec-head">
+        <div class="q-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v7.2l5.1-5.1 1.4 1.4L14.4 11H22v2h-7.6l5.1 5.1-1.4 1.4L13 14.4V22h-2v-7.6l-5.1 5.1-1.4-1.4L9.6 13H2v-2h7.6L4.5 5.9l1.4-1.4L11 9.6V2z"/></svg> Tech &amp; Browser Tools</div>
+        <h2 class="q-sec-title">Our Technology Stack &amp; Free Digoer Utilities</h2>
+      </div>
+      <div class="q-tabs">
+        <button type="button" class="q-tab is-active" data-tab="web">Web &amp; Commerce</button>
+        <button type="button" class="q-tab" data-tab="seo">SEO, AEO &amp; Security</button>
+        <button type="button" class="q-tab" data-tab="tools">Free Browser Tools</button>
+      </div>
+
+      <div class="q-tech-grid is-active" data-panel="web">
+        <div class="q-tech-card"><span class="q-tech-dot"></span>WordPress + Custom CPTs</div>
+        <div class="q-tech-card"><span class="q-tech-dot"></span>Shopify Storefronts</div>
+        <div class="q-tech-card"><span class="q-tech-dot"></span>WooCommerce</div>
+        <div class="q-tech-card"><span class="q-tech-dot"></span>Elementor Pro</div>
+        <div class="q-tech-card"><span class="q-tech-dot"></span>HTML5 / CSS3 / JS</div>
+        <div class="q-tech-card"><span class="q-tech-dot"></span>Static Edge Hosting</div>
+      </div>
+      <div class="q-tech-grid" data-panel="seo">
+        <div class="q-tech-card"><span class="q-tech-dot"></span>Rank Math Structured Schema</div>
+        <div class="q-tech-card"><span class="q-tech-dot"></span>/llms.txt AI Search AEO</div>
+        <div class="q-tech-card"><span class="q-tech-dot"></span>Core Web Vitals 95+</div>
+        <div class="q-tech-card"><span class="q-tech-dot"></span>Cloudflare R2 Offload</div>
+        <div class="q-tech-card"><span class="q-tech-dot"></span>Site Bloat Cleaner</div>
+        <div class="q-tech-card"><span class="q-tech-dot"></span>Off-Site Verified Backups</div>
+      </div>
+      <div class="q-tech-grid" data-panel="tools">
+        <a href="./tools/" class="q-tech-card"><span class="q-tech-dot"></span>Bangla PDF Converter ([digoer_pdf_tool]) &nearr;</a>
+        <a href="./tools/" class="q-tech-card"><span class="q-tech-dot"></span>AI BG &amp; Passport Studio ([digoer_bg_tool]) &nearr;</a>
+        <a href="./tools/" class="q-tech-card"><span class="q-tech-dot"></span>Image Compressor KB ([digoer_image_tool]) &nearr;</a>
+        <a href="./tools/" class="q-tech-card"><span class="q-tech-dot"></span>File Share + R2 ([digoer_share_tool]) &nearr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Dark Olive Culture Banner -->
+  <section class="q-sec q-sec--olive">
+    <div class="wrap q-hero-center reveal">
+      <div class="q-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v7.2l5.1-5.1 1.4 1.4L14.4 11H22v2h-7.6l5.1 5.1-1.4 1.4L13 14.4V22h-2v-7.6l-5.1 5.1-1.4-1.4L9.6 13H2v-2h7.6L4.5 5.9l1.4-1.4L11 9.6V2z"/></svg> Get to Know Digoer</div>
+      <h2 class="q-sec-title" style="color:#ffffff;">A passionate team combining creativity and technical expertise.</h2>
+      <p class="q-hero-sub">With over 6+ years of experience, we create tailored digital solutions around each business’s unique needs and goals.</p>
+      <div class="q-hero-ctas">
+        <a href="./about/" class="q-btn-lime">More about Digoer &nearr;</a>
+        <a href="./services/" class="q-btn-darkpill">Explore Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Global Reach Halftone Dotted Map + Client Review Card -->
+  <section class="q-sec">
+    <div class="wrap reveal">
+      <div class="q-sec-head">
+        <div class="q-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v7.2l5.1-5.1 1.4 1.4L14.4 11H22v2h-7.6l5.1 5.1-1.4 1.4L13 14.4V22h-2v-7.6l-5.1 5.1-1.4-1.4L9.6 13H2v-2h7.6L4.5 5.9l1.4-1.4L11 9.6V2z"/></svg> Our Global Reach</div>
+        <h2 class="q-sec-title">Good work, clearly appreciated worldwide.</h2>
+      </div>
+      <div class="q-map-stage">
+        <svg class="q-map-svg" viewBox="0 0 900 320" fill="none" aria-hidden="true">
+          <pattern id="qDots" x="0" y="0" width="14" height="14" patternUnits="userSpaceOnUse">
+            <circle cx="4" cy="4" r="2.2" fill="#98a28d"/>
+          </pattern>
+          <path d="M120 70 Q200 40 250 110 T210 210 Q140 250 120 170 Z M380 50 Q480 30 530 110 T490 220 Q410 260 390 150 Z M590 60 Q720 40 780 120 T740 240 Q640 260 610 160 Z" fill="url(#qDots)"/>
+        </svg>
+        <div class="q-map-pins">
+          <span class="q-flag-pill">Lithuania (HQ)</span>
+          <span class="q-flag-pill">Austria</span>
+          <span class="q-flag-pill">Albania</span>
+          <span class="q-flag-pill">United Kingdom</span>
+          <span class="q-flag-pill">Bangladesh</span>
+          <span class="q-flag-pill">United States</span>
+          <span class="q-flag-pill">Global Remote</span>
+        </div>
+      </div>
+
+      <div class="q-ratings-row">
+        <div class="q-rating-card">
+          <div>
+            <div style="font-weight:800;font-size:20px;">5.0 / 5 Verified Client Note</div>
+            <div style="font-size:13.5px;color:var(--muted);margin-top:4px;">“Great job! The guys made the site exactly as we wanted.” — <strong>Vitali B., Owner, Albania All</strong></div>
+          </div>
+          <a href="./reviews/vitali-b/" style="font-weight:700;font-size:13px;color:#5b8700;">Read review &nearr;</a>
+        </div>
+        <div class="q-rating-card">
+          <div>
+            <div style="font-weight:800;font-size:20px;">6+ Years Production Delivery</div>
+            <div style="font-size:13.5px;color:var(--muted);margin-top:4px;">Trusted by 9 brand partners across eCommerce, public sector &amp; 3D studios.</div>
+          </div>
+          <a href="./portfolio/" style="font-weight:700;font-size:13px;color:#5b8700;">View work &nearr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. FAQ Accordion -->
   
-  <section class="wrap home-shelf reveal">
-    <div class="cta-banner">
+  <section class="q-sec">
+    <div class="wrap q-faq-split reveal">
       <div>
-        <div class="mono" style="font-size:12px;font-weight:700;margin-bottom:6px;">LET’S BUILD SOMETHING USEFUL</div>
-        <h2>Your next chapter starts with a good conversation.</h2>
-        <p style="margin-top:8px;font-size:15px;max-width:52ch;">Tell us what you are working toward. We will help you explore the right next step.</p>
+        <div class="q-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v7.2l5.1-5.1 1.4 1.4L14.4 11H22v2h-7.6l5.1 5.1-1.4 1.4L13 14.4V22h-2v-7.6l-5.1 5.1-1.4-1.4L9.6 13H2v-2h7.6L4.5 5.9l1.4-1.4L11 9.6V2z"/></svg> You Ask We Answer</div>
+        <h2 class="q-sec-title" style="text-align:left;">A few things you might be wondering.</h2>
+        <p style="margin-top:14px;color:var(--muted);">Some useful details about our services, collaboration and getting started.</p>
+        <div style="margin-top:24px;border-radius:18px;overflow:hidden;border:1px solid var(--line);">
+          <img src="./assets/images/p3.webp" alt="Digoer Studio" style="width:100%;aspect-ratio:16/10;object-fit:cover;" />
+        </div>
       </div>
-      <a href="./start-project/" class="top-cta" style="height:48px;padding:0 26px;font-size:14px;">Start a project <span class="arrow-glide">&nearr;</span></a>
+      <div class="q-faq-list">
+        <div class="q-faq-item is-open"><button class="q-faq-q" type="button">What services does Digoer provide? <span class="q-faq-plus">&ndash;</span></button><div class="q-faq-a">We support businesses with WordPress and Shopify development, digital marketing, graphic design, email marketing and cybersecurity.</div></div>
+        <div class="q-faq-item"><button class="q-faq-q" type="button">Can I hire Digoer for just one service? <span class="q-faq-plus">+</span></button><div class="q-faq-a">Yes. You can start with a single service or discuss a combination of services based on your goals and priorities.</div></div>
+        <div class="q-faq-item"><button class="q-faq-q" type="button">How does a project usually begin? <span class="q-faq-plus">+</span></button><div class="q-faq-a">We start by understanding your business, audience, requirements and goals. From there, we discuss a suitable scope and next steps.</div></div>
+        <div class="q-faq-item"><button class="q-faq-q" type="button">Do you work with businesses outside Lithuania? <span class="q-faq-plus">+</span></button><div class="q-faq-a">We can discuss projects with businesses in different locations. Contact us with your location and project details to confirm fit.</div></div>
+        <div class="q-faq-item"><button class="q-faq-q" type="button">How much do your services cost? <span class="q-faq-plus">+</span></button><div class="q-faq-a">Pricing depends on the scope, complexity and requirements. Share a brief overview and we can discuss an appropriate proposal.</div></div>
+        <div class="q-faq-item"><button class="q-faq-q" type="button">How can I get started? <span class="q-faq-plus">+</span></button><div class="q-faq-a">Email hello@digoer.com with a short description of what you need.</div></div>
+      </div>
     </div>
   </section>
 
-  <section class="wrap home-shelf reveal">
-    <div class="shelf-head">
-      <div>
-        <div class="kicker">FROM THE JOURNAL</div>
-        <h2>Ideas for your next digital move.</h2>
-        <p class="shelf-sub">Practical notes on design, e-commerce, and looking after your website.</p>
+  <!-- 11. Latest Blogs -->
+  <section class="q-sec q-sec--cream">
+    <div class="wrap reveal">
+      <div class="q-sec-head">
+        <div class="q-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v7.2l5.1-5.1 1.4 1.4L14.4 11H22v2h-7.6l5.1 5.1-1.4 1.4L13 14.4V22h-2v-7.6l-5.1 5.1-1.4-1.4L9.6 13H2v-2h7.6L4.5 5.9l1.4-1.4L11 9.6V2z"/></svg> From the Journal</div>
+        <h2 class="q-sec-title">Ideas for your next digital move.</h2>
       </div>
-      <a href="./blog/" class="more-link">Explore all articles <span class="arrow-glide">&nearr;</span></a>
-    </div>
-    <div class="rail-grid-3">
-      <article class="tile">
-        <a href="./blog/graphic-design-that-works/" class="art"><img src="./assets/images/j1.jpg" alt="Graphic design illustration showing a silhouetted figure against a full moon" /></a>
-        <div class="tile-meta">Design &middot; 02 Nov &middot; 2 min read</div>
-        <h3 class="tile-t"><a href="./blog/graphic-design-that-works/">What is Graphic Design? A Comprehensive Guide</a></h3>
-        <p class="tile-a">A clear look at how visual choices help a brand communicate, build recognition, and make information easier to understand.</p>
-        <a href="./blog/graphic-design-that-works/" style="font-size:13px;font-weight:600;">Read article <span class="arrow-glide">&nearr;</span></a>
-      </article>
-      <article class="tile">
-        <a href="./blog/shopify-or-wordpress-for-your-store/" class="art"><img src="./assets/images/j2.png" alt="Illustration comparing two online storefront layouts" /></a>
-        <div class="tile-meta">E-commerce &middot; 14 Sep &middot; 2 min read</div>
-        <h3 class="tile-t"><a href="./blog/shopify-or-wordpress-for-your-store/">Shopify or WordPress: Which Fits Your Online Store?</a></h3>
-        <p class="tile-a">A practical way to compare the two platforms by looking at your team, workflow, content needs, and plans for growth.</p>
-        <a href="./blog/shopify-or-wordpress-for-your-store/" style="font-size:13px;font-weight:600;">Read article <span class="arrow-glide">&nearr;</span></a>
-      </article>
-      <article class="tile">
-        <a href="./blog/website-backup-basics/" class="art"><img src="./assets/images/j3.png" alt="Illustration of a website backup and a verified restore" /></a>
-        <div class="tile-meta">Website care &middot; 20 May &middot; 2 min read</div>
-        <h3 class="tile-t"><a href="./blog/website-backup-basics/">A Practical Guide to Website Backups</a></h3>
-        <p class="tile-a">What to include in a backup routine, how to store copies safely, and why a restore check belongs in the plan.</p>
-        <a href="./blog/website-backup-basics/" style="font-size:13px;font-weight:600;">Read article <span class="arrow-glide">&nearr;</span></a>
-      </article>
+      <div class="q-blog-grid">
+        <article class="q-blog-card">
+          <a href="./blog/graphic-design-that-works/" class="q-blog-thumb"><img src="./assets/images/j1.jpg" alt="What is Graphic Design?" /></a>
+          <div class="q-blog-body">
+            <span class="mono" style="font-size:12px;color:var(--muted);">Design &middot; 02 Nov &middot; 2 min read</span>
+            <h3 style="font-family:var(--display);font-size:19px;"><a href="./blog/graphic-design-that-works/">What is Graphic Design? A Comprehensive Guide</a></h3>
+            <p style="font-size:13.5px;color:var(--muted);">A clear look at how visual choices help a brand communicate, build recognition, and make information easier to understand.</p>
+          </div>
+        </article>
+        <article class="q-blog-card">
+          <a href="./blog/shopify-or-wordpress-for-your-store/" class="q-blog-thumb"><img src="./assets/images/j2.png" alt="Shopify or WordPress" /></a>
+          <div class="q-blog-body">
+            <span class="mono" style="font-size:12px;color:var(--muted);">E-commerce &middot; 14 Sep &middot; 2 min read</span>
+            <h3 style="font-family:var(--display);font-size:19px;"><a href="./blog/shopify-or-wordpress-for-your-store/">Shopify or WordPress: Which Fits Your Online Store?</a></h3>
+            <p style="font-size:13.5px;color:var(--muted);">A practical way to compare the two platforms by looking at your team, workflow, content needs, and plans for growth.</p>
+          </div>
+        </article>
+        <article class="q-blog-card">
+          <a href="./blog/website-backup-basics/" class="q-blog-thumb"><img src="./assets/images/j3.png" alt="Website Backups" /></a>
+          <div class="q-blog-body">
+            <span class="mono" style="font-size:12px;color:var(--muted);">Website care &middot; 20 May &middot; 2 min read</span>
+            <h3 style="font-family:var(--display);font-size:19px;"><a href="./blog/website-backup-basics/">A Practical Guide to Website Backups</a></h3>
+            <p style="font-size:13.5px;color:var(--muted);">What to include in a backup routine, how to store copies safely, and why a restore check belongs in the plan.</p>
+          </div>
+        </article>
+      </div>
+      <div style="text-align:center;margin-top:32px;">
+        <a href="./blog/" class="q-btn-lime" style="background:var(--olive);color:var(--lime);">Explore all articles &nearr;</a>
+      </div>
     </div>
   </section></main>
 
-  <footer class="nf">
+  <footer class="q-footer">
     <div class="wrap">
-      <div class="nf-top">
-        <div>
-          <a href="./" class="logo" style="color:#ffffff;">
-            <span>digoer.</span>
-            <span class="logo-dot" style="border-color:#050507;"></span>
-          </a>
-          <div class="nf-tag">Digital strategy. Creative execution. Technology built for growth.</div>
-          <div class="nf-social">
-            <a href="https://www.linkedin.com/company/digoer/" target="_blank" rel="noopener">Linkedin</a>
-            <a href="https://www.facebook.com/digoer.pro" target="_blank" rel="noopener">Facebook</a>
-            <a href="https://www.instagram.com/digoer.pro" target="_blank" rel="noopener">Instagram</a>
-            <a href="https://www.youtube.com/@Digoer" target="_blank" rel="noopener">Youtube</a>
-          </div>
+      <div class="q-office-grid">
+        <div class="q-office-card">
+          <strong>Lithuania &amp; Europe Delivery</strong>
+          <p>Remote-first studio supporting brands across Europe &amp; worldwide</p>
+          <a href="tel:+37060035026">+370 600 35026</a>
         </div>
-        <nav class="nf-cols" aria-label="Footer">
-          <div>
-            <b>Explore</b>
-            <a href="./about/">About us</a>
-            <a href="./services/">Services</a>
-            <a href="./portfolio/">Portfolio</a>
-            <a href="./blog/">Blog &amp; insights</a>
-            <a href="./contact/">Contact</a>
-          </div>
-          <div>
-            <b>Start</b>
-            <a href="./start-project/">Start a project</a>
-            <a href="./reviews/vitali-b/">Client Reviews</a>
-            <a href="./privacy-policy/">Privacy Policy</a>
-            <a href="./terms-and-conditions/">Terms &amp; Conditions</a>
-          </div>
-          <div>
-            <b>Get in touch</b>
-            <a href="mailto:hello@digoer.com">hello@digoer.com</a>
-            <a href="tel:+37060035026">+370 600 35026</a>
-          </div>
-        </nav>
+        <div class="q-office-card">
+          <strong>Global Digital Desk</strong>
+          <p>Direct team communication for WordPress, Shopify, AI &amp; Browser Tools</p>
+          <a href="mailto:hello@digoer.com">hello@digoer.com</a>
+        </div>
       </div>
-      <div class="nf-legal">
-        <span>&copy; Digoer. All rights reserved.</span>
-        <div style="display:flex;gap:16px;">
+
+      <div class="q-footer-cols">
+        <div class="q-footer-col">
+          <b>Services</b>
+          <a href="./services/">WordPress Development</a>
+          <a href="./services/">Shopify Development</a>
+          <a href="./services/">Digital Marketing</a>
+          <a href="./services/">Graphics Design</a>
+          <a href="./services/">Email Marketing</a>
+          <a href="./services/">Cyber Security</a>
+        </div>
+        <div class="q-footer-col">
+          <b>Navigate</b>
+          <a href="./portfolio/">Portfolio</a>
+          <a href="./about/">About Us</a>
+          <a href="./tools/">Free Browser Tools</a>
+          <a href="./blog/">Blog &amp; Insights</a>
+          <a href="./reviews/vitali-b/">Client Reviews</a>
+        </div>
+        <div class="q-footer-col">
+          <b>Start</b>
+          <a href="./start-project/">Start a project</a>
+          <a href="./contact/">Contact Us</a>
           <a href="./privacy-policy/">Privacy Policy</a>
           <a href="./terms-and-conditions/">Terms &amp; Conditions</a>
         </div>
+        <div class="q-footer-col">
+          <b>Social &amp; Connect</b>
+          <a href="https://www.linkedin.com/company/digoer/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.facebook.com/digoer.pro" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.instagram.com/digoer.pro" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.youtube.com/@Digoer" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </div>
+
+      <div class="q-ai-strip">
+        <span style="font-weight:700;font-size:13.5px;">Ask AI About Digoer (AEO / llms.txt ready):</span>
+        <div class="q-ai-pills">
+          <a href="https://chatgpt.com/?q=Tell+me+about+digoer.com+digital+agency" target="_blank" rel="noopener">ChatGPT</a>
+          <a href="https://claude.ai/new?q=Tell+me+about+digoer.com+digital+agency" target="_blank" rel="noopener">Claude</a>
+          <a href="https://www.perplexity.ai/search?q=digoer.com+services" target="_blank" rel="noopener">Perplexity</a>
+          <a href="./llms.txt">llms.txt &nearr;</a>
+        </div>
+      </div>
+
+      <div class="q-footer-bottom">
+        <span>&copy; Digoer. All rights reserved. &middot; Digital strategy. Creative execution. Technology built for growth.</span>
+        <a href="./start-project/" class="q-btn-lime" style="height:40px;padding:0 20px;font-size:13.5px;">Discuss Your Project &nearr;</a>
       </div>
     </div>
   </footer>
 
-  <nav class="tabbar" aria-label="Mobile quick menu">
-    <a href="./" class="is-active">Home</a>
-    <a href="./about/">About</a>
-    <a href="./services/">Services</a>
-    <a href="./portfolio/">Portfolio</a>
-    <a href="./contact/">Contact</a>
-  </nav>
+  <a href="./start-project/" class="q-float-chat" aria-label="Discuss Your Project">
+    <span class="q-float-dot"></span>
+    <span>Discuss Your Project</span>
+  </a>
 
   <script src="./assets/app.js"></script>
 </body>
