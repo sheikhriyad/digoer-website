@@ -11,7 +11,7 @@
 - Cyber Security: Security-minded setup and practical safeguards.
 
 ## Free Browser Tools
-- PDF Converter Studio (`/pdf-tools/`): Word to PDF, PDF to Word, Merge, and Unicode Bangla DOCX conversion.
+- PDF Converter Studio (`/pdf-tools/`): Word to PDF, PDF to Word, Merge, and clean multi-language DOCX conversion.
 - Image Compressor & Converter (`/image-tools/`): Exact KB compression and WebP/PNG/JPG/AVIF/ICO conversion.
 - Temporary File Share (`/file-share/`): QR links, password protection, and expiry control.
 
