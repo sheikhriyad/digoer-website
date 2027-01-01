@@ -74,7 +74,7 @@
 
   // 5. Tactile Click Ripple Animation on ALL buttons, cards & links
   document.addEventListener('click', function (e) {
-    var target = e.target.closest('button, .q-btn-lime, .q-btn-darkpill, .q-btn-outline, .q-cap-card, .q-case-card, .q-tech-card, .q-flag-pill, .q-pin, .q-icon-btn');
+    var target = e.target.closest('button, .q-btn-lime, .q-btn-darkpill, .q-btn-outline, .q-cap-card, .q-case-card, .q-tech-card, .q-flag-pill, .q-pin, .q-icon-btn, .q-filter-pill, .q-sel-btn');
     if (!target) return;
     target.classList.add('q-ripple-host');
     var rect = target.getBoundingClientRect();
@@ -186,7 +186,7 @@
     });
   });
 
-  // Portfolio Filter
+  // Portfolio Filter + Blog Search/Filter + Services Numbered Selector + Copy Link
   document.querySelectorAll('[data-pf]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       document.querySelectorAll('[data-pf]').forEach(function (x) { x.classList.remove('is-active'); });
@@ -195,6 +195,73 @@
       document.querySelectorAll('#portGrid [data-pcat]').forEach(function (c) {
         c.style.display = (f === 'all' || c.getAttribute('data-pcat') === f) ? '' : 'none';
       });
+    });
+  });
+
+  // Services Page Numbered Selector (syncs #wp, #sh, #dm, #gd, #em, #cs hash)
+  var selBtns = document.querySelectorAll('.q-sel-btn');
+  var selPanels = document.querySelectorAll('.q-sel-panel[data-srv-panel]');
+  function activateServiceTab(key) {
+    if (!key) return;
+    var found = false;
+    selBtns.forEach(function (b) {
+      var m = b.getAttribute('data-srv-tab') === key;
+      if (m) found = true;
+      b.classList.toggle('is-active', m);
+    });
+    if (!found) return;
+    selPanels.forEach(function (p) {
+      p.classList.toggle('is-hidden', p.getAttribute('data-srv-panel') !== key);
+    });
+  }
+  selBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var k = btn.getAttribute('data-srv-tab');
+      activateServiceTab(k);
+      try { history.replaceState(null, '', '#' + k); } catch (_) {}
+    });
+  });
+  if (selBtns.length) {
+    var initHash = (window.location.hash || '').replace('#', '');
+    if (initHash) activateServiceTab(initHash);
+    window.addEventListener('hashchange', function () {
+      activateServiceTab((window.location.hash || '').replace('#', ''));
+    });
+  }
+
+  // Blog Index Filter & Live Search
+  var blogSearch = document.getElementById('blogSearch');
+  var blogCount = document.getElementById('blogCount');
+  var activeBcat = 'all';
+  function filterBlog() {
+    var q = (blogSearch ? blogSearch.value : '').trim().toLowerCase();
+    var shown = 0;
+    document.querySelectorAll('#blogGrid [data-bcat]').forEach(function (card) {
+      var catOk = activeBcat === 'all' || card.getAttribute('data-bcat') === activeBcat;
+      var txtOk = !q || card.textContent.toLowerCase().indexOf(q) !== -1;
+      var vis = catOk && txtOk;
+      card.style.display = vis ? '' : 'none';
+      if (vis) shown++;
+    });
+    if (blogCount) blogCount.textContent = shown + (shown === 1 ? ' article' : ' articles');
+  }
+  document.querySelectorAll('[data-bcat-btn]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('[data-bcat-btn]').forEach(function (b) { b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      activeBcat = btn.getAttribute('data-bcat-btn');
+      filterBlog();
+    });
+  });
+  if (blogSearch) blogSearch.addEventListener('input', filterBlog);
+
+  // Copy link button on blog posts
+  document.querySelectorAll('[data-copy-link]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (navigator.clipboard) navigator.clipboard.writeText(window.location.href).catch(function () {});
+      var orig = btn.textContent;
+      btn.textContent = 'Link copied \u2713';
+      setTimeout(function () { btn.textContent = orig; }, 1800);
     });
   });
 
