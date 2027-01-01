@@ -479,6 +479,8 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
 .q-pin:nth-of-type(4) { animation-delay: -3.1s; animation-duration: 6.5s; }
 .q-pin:nth-of-type(5) { animation-delay: -4.0s; animation-duration: 5.9s; }
 .q-pin:nth-of-type(6) { animation-delay: -4.8s; animation-duration: 6.3s; }
+.q-pin:nth-of-type(7) { animation-delay: -1.7s; animation-duration: 6.0s; }
+.q-pin:nth-of-type(8) { animation-delay: -3.5s; animation-duration: 5.7s; }
 
 .q-flag-svg {
   width: 20px; height: 20px; border-radius: 50%; flex-shrink: 0;
