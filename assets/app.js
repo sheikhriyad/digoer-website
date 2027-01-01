@@ -18,7 +18,7 @@
       var vis = window.innerWidth < 640 ? 2 : 5;
       var max = Math.max(0, brands.length - vis);
       bIdx = bIdx > max ? 0 : (bIdx < 0 ? max : bIdx);
-      pTrack.style.transform = 'translateX(-' + (bIdx * 162) + 'px)';
+      pTrack.style.transform = 'translateX(-' + (bIdx * 188) + 'px)';
       if (pCounter) pCounter.textContent = String(bIdx + 1).padStart(2, '0') + ' / ' + String(brands.length).padStart(2, '0');
     }
     var prev = document.getElementById('brandPrev');
@@ -123,7 +123,9 @@
   document.querySelectorAll('.faq-q').forEach(function (qBtn) {
     qBtn.addEventListener('click', function () {
       var item = qBtn.closest('.faq-item');
-      item.classList.toggle('is-open');
+      var open = item.classList.toggle('is-open');
+      var ic = qBtn.querySelector('.faq-icon');
+      if (ic) ic.textContent = open ? '–' : '+';
     });
   });
 
