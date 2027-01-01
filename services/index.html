@@ -84,8 +84,47 @@
         <div class="q-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v7.2l5.1-5.1 1.4 1.4L14.4 11H22v2h-7.6l5.1 5.1-1.4 1.4L13 14.4V22h-2v-7.6l-5.1 5.1-1.4-1.4L9.6 13H2v-2h7.6L4.5 5.9l1.4-1.4L11 9.6V2z"/></svg> You Ask We Answer</div>
         <h2 class="q-sec-title" style="text-align:left;">A few things you might be wondering.</h2>
         <p style="margin-top:14px;color:var(--muted);">Some useful details about our services, collaboration and getting started.</p>
-        <div style="margin-top:24px;border-radius:18px;overflow:hidden;border:1px solid var(--line);">
-          <img src="../assets/images/faq-qa.jpg?v=2" alt="Digoer agency specialist answering a client's questions illustration" style="width:100%;aspect-ratio:16/10;object-fit:cover;object-position:center center;" />
+        <div class="q-faq-visual" aria-label="Client question and Digoer agency specialist answer diagram">
+          <svg class="q-faq-diagram" viewBox="0 0 460 230" role="img" aria-label="You ask, Digoer answers vector icon diagram">
+            <!-- Left Node: Client Person Icon -->
+            <circle cx="114" cy="128" r="52" fill="#ffffff" stroke="var(--line)" stroke-width="1.5"/>
+            <circle cx="114" cy="112" r="14" fill="var(--cream)" stroke="var(--ink)" stroke-width="2.2"/>
+            <path d="M90 153c0-13 11-22 24-22s24 9 24 22" fill="var(--cream)" stroke="var(--ink)" stroke-width="2.2" stroke-linecap="round"/>
+            <text x="114" y="200" text-anchor="middle" font-family="var(--sans)" font-size="11.5" font-weight="700" fill="var(--muted)">YOU ASK</text>
+            <!-- Floating Question Icon -->
+            <g class="q-faq-badge-float">
+              <rect x="142" y="54" width="38" height="38" rx="12" fill="#ffffff" stroke="var(--lime-border)" stroke-width="1.6"/>
+              <path d="M157 68a4.5 4.5 0 0 1 8.5 2c0 2.7-4 3.4-4 6M161.5 81v.5" fill="none" stroke="var(--accent-text)" stroke-width="2.2" stroke-linecap="round"/>
+            </g>
+
+            <!-- Center Automated Flow Arc -->
+            <path id="qFaqArc" d="M174 128 C210 94, 250 162, 286 128" fill="none" stroke="var(--lime-border)" stroke-width="2.2" stroke-dasharray="5 5"/>
+            <circle r="9" fill="var(--lime)" opacity="0.35">
+              <animateMotion dur="3.4s" repeatCount="indefinite" path="M174 128 C210 94, 250 162, 286 128"/>
+            </circle>
+            <circle r="4.5" fill="var(--olive)" stroke="var(--lime)" stroke-width="2">
+              <animateMotion dur="3.4s" repeatCount="indefinite" path="M174 128 C210 94, 250 162, 286 128"/>
+            </circle>
+
+            <!-- Right Node: Agency Specialist Person Icon -->
+            <circle cx="346" cy="128" r="52" fill="var(--olive)" stroke="var(--lime-border)" stroke-width="2"/>
+            <circle cx="346" cy="112" r="14" fill="none" stroke="var(--lime)" stroke-width="2.2"/>
+            <path d="M322 153c0-13 11-22 24-22s24 9 24 22" fill="none" stroke="var(--lime)" stroke-width="2.2" stroke-linecap="round"/>
+            <text x="346" y="200" text-anchor="middle" font-family="var(--sans)" font-size="11.5" font-weight="700" fill="var(--ink)">WE ANSWER</text>
+            <!-- Floating Answer UI Card Icon -->
+            <g class="q-faq-badge-float-2">
+              <rect x="272" y="42" width="114" height="40" rx="12" fill="#ffffff" stroke="var(--line)" stroke-width="1.5"/>
+              <circle cx="292" cy="62" r="10" fill="var(--lime)"/>
+              <path d="M287.5 62l3 3 6-6" fill="none" stroke="var(--olive)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="310" y="55" width="56" height="5" rx="2.5" fill="var(--ink)"/>
+              <rect x="310" y="65" width="38" height="4" rx="2" fill="var(--muted)" opacity="0.45"/>
+            </g>
+          </svg>
+          <div class="q-faq-meta">
+            <span class="q-faq-chip"><span class="q-faq-chip-dot"></span>Direct Team Reply</span>
+            <span class="q-faq-chip"><span class="q-faq-chip-dot"></span>Clear Scope</span>
+            <span class="q-faq-chip"><span class="q-faq-chip-dot"></span>Practical Advice</span>
+          </div>
         </div>
       </div>
       <div class="q-faq-list">

@@ -509,8 +509,33 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
 }
 .q-stars { display: inline-flex; gap: 3px; color: #f59e0b; font-size: 15px; line-height: 1; }
 
-/* FAQ Accordion */
+/* FAQ Accordion & Bespoke Vector Icon Visual */
 .q-faq-split { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.2fr); gap: 36px; align-items: start; }
+.q-faq-visual {
+  margin-top: 24px; border-radius: 20px; padding: 18px 16px 14px;
+  background-color: var(--cream);
+  background-image: radial-gradient(color-mix(in srgb, var(--muted) 22%, transparent) 1.3px, transparent 1.3px);
+  background-size: 18px 18px;
+  border: 1px solid var(--line);
+  display: flex; flex-direction: column; gap: 10px;
+}
+.q-faq-diagram { width: 100%; height: auto; display: block; }
+@keyframes qFaqFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-4px); }
+}
+.q-faq-badge-float { animation: qFaqFloat 4.2s ease-in-out infinite; }
+.q-faq-badge-float-2 { animation: qFaqFloat 4.6s ease-in-out infinite -1.8s; }
+.q-faq-meta {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;
+  padding-top: 6px; border-top: 1px solid var(--line);
+}
+.q-faq-chip {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 5px 11px; border-radius: 999px; background: #ffffff; border: 1px solid var(--line);
+  font-size: 12px; font-weight: 700; color: var(--ink);
+}
+.q-faq-chip-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--lime-border); }
 .q-faq-list { border-top: 1px solid var(--line); }
 .q-faq-item { border-bottom: 1px solid var(--line); }
 .q-faq-q {
