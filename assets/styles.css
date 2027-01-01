@@ -481,23 +481,23 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
 .q-wind-card h3 { font-family: var(--display); font-size: 18.5px; font-weight: 800; color: var(--ink); }
 .q-wind-card p { font-size: 13px; color: var(--muted); line-height: 1.5; }
 
-/* Free Browser Tools Automated Keyframes Pipeline Showcase */
+/* Free Browser Tools Showcase (3 Tools) */
 .q-tools-stage { position: relative; margin-top: 8px; }
 .q-tools-rail {
-  position: relative; height: 4px; margin: 0 12.5%;
+  position: relative; height: 4px; margin: 0 16.66%;
   background: var(--line); border-radius: 999px; overflow: hidden;
   transform: translateY(22px); z-index: 1;
 }
 .q-tools-rail::after {
   content: ""; position: absolute; top: 0; left: -32%; width: 32%; height: 100%;
   background: linear-gradient(90deg, transparent, var(--lime-border), var(--lime), transparent);
-  animation: qToolsStream 8s linear infinite;
+  animation: qToolsStream 6s linear infinite;
 }
 @keyframes qToolsStream { from { left: -32%; } to { left: 105%; } }
 
 .q-tools-grid {
   position: relative; z-index: 2;
-  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px;
 }
 .q-tool-step {
   display: flex; flex-direction: column; align-items: center; gap: 18px; text-decoration: none;
@@ -507,14 +507,14 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
   background: #ffffff; border: 2px solid var(--line);
   font-family: var(--display); font-size: 13.5px; font-weight: 800; color: var(--muted);
   display: grid; place-items: center;
-  animation: qToolsNodeAuto 8s ease-in-out infinite;
+  animation: qToolsNodeAuto 6s ease-in-out infinite;
   transition: transform 0.2s, background 0.2s, color 0.2s;
 }
 .q-tool-card {
   width: 100%; flex: 1; padding: 24px 20px; border-radius: 20px;
   background: #ffffff; border: 1.5px solid var(--line);
   display: flex; flex-direction: column; gap: 12px;
-  animation: qToolsCardAuto 8s ease-in-out infinite;
+  animation: qToolsCardAuto 6s ease-in-out infinite;
   transition: transform 0.25s var(--ease), border-color 0.2s, box-shadow 0.25s;
 }
 .q-tool-step:hover .q-tool-card {
@@ -523,25 +523,24 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
 }
 .q-tool-step:nth-child(2) .q-tool-node, .q-tool-step:nth-child(2) .q-tool-card { animation-delay: 2s; }
 .q-tool-step:nth-child(3) .q-tool-node, .q-tool-step:nth-child(3) .q-tool-card { animation-delay: 4s; }
-.q-tool-step:nth-child(4) .q-tool-node, .q-tool-step:nth-child(4) .q-tool-card { animation-delay: 6s; }
 
 @keyframes qToolsNodeAuto {
-  0%, 24% {
+  0%, 30% {
     background: var(--olive); border-color: var(--lime-border); color: var(--lime);
     transform: scale(1.12); box-shadow: 0 0 0 7px color-mix(in srgb, var(--lime) 30%, transparent);
   }
-  28%, 100% {
+  35%, 100% {
     background: #ffffff; border-color: var(--line); color: var(--muted);
     transform: scale(1); box-shadow: none;
   }
 }
 @keyframes qToolsCardAuto {
-  0%, 24% {
+  0%, 30% {
     border-color: var(--lime-border);
     box-shadow: 0 20px 38px -22px rgba(0, 0, 0, 0.18);
     transform: translateY(-4px);
   }
-  28%, 100% {
+  35%, 100% {
     border-color: var(--line);
     box-shadow: none;
     transform: translateY(0);
