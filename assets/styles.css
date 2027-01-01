@@ -224,23 +224,28 @@ button, input, textarea, select { font: inherit; color: inherit; }
   font-weight: 800; line-height: 1.12; letter-spacing: -0.025em;
 }
 
-/* 3. Partner Grid (Crisp Bordered Hairline Grid matching Qtec Step 4 Shot 4) */
+/* 3. Partner Grid (Crisp 3x3 Symmetric Grid for 9 Real Logos) */
 .q-logo-grid {
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 960px; margin: 0 auto;
   border-top: 1px solid var(--line); border-left: 1px solid var(--line);
 }
 .q-logo-cell {
-  height: 108px; padding: 20px; background: #ffffff;
+  height: 104px; padding: 20px; background: #ffffff;
   border-right: 1px solid var(--line); border-bottom: 1px solid var(--line);
   display: flex; align-items: center; justify-content: center;
   transition: background 0.2s;
 }
 .q-logo-cell img {
-  max-height: 52px; max-width: 132px; object-fit: contain;
-  filter: grayscale(35%); opacity: 0.9; transition: filter 0.25s, transform 0.25s, opacity 0.25s;
+  max-height: 52px; max-width: 140px; object-fit: contain;
+  filter: grayscale(25%); opacity: 0.92; transition: filter 0.25s, transform 0.25s, opacity 0.25s;
+}
+.q-logo-cell img[src*="brand-8-oebag"] {
+  filter: invert(0.92) contrast(1.2);
 }
 .q-logo-cell:hover { background: var(--cream); }
 .q-logo-cell:hover img { filter: grayscale(0%); opacity: 1; transform: scale(1.06); }
+.q-logo-cell:hover img[src*="brand-8-oebag"] { filter: invert(0.92) contrast(1.2); }
 
 /* 4. Interactive Split Accordion ("What we do" Services 01-06) */
 .q-split-services {
@@ -393,7 +398,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .q-blog-body { padding: 20px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
 
 /* 12. Dark Architectural Qtec Footer (#11120e) */
-.q-footer { background: var(--footer-bg); color: #ffffff; padding: 64px 0 36px; border-top: 1px solid var(--dark-line); }
+.q-footer { background: var(--footer-bg); color: #ffffff; padding: 64px 0 88px; border-top: 1px solid var(--dark-line); }
 .q-office-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-bottom: 44px; }
 .q-office-card {
   padding: 24px; border-radius: 18px; background: rgba(255, 255, 255, 0.03); border: 1px solid var(--dark-line);
@@ -454,7 +459,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
 @media (max-width: 960px) {
   .q-nav, .q-btn-outline { display: none; }
   .q-menu-toggle { display: grid; }
-  .q-collage { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .q-collage, .q-logo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .q-split-services, .q-cap-grid, .q-cases-grid, .q-roi-row, .q-ratings-row, .q-faq-split, .q-blog-grid, .q-office-grid, .q-footer-cols {
     grid-template-columns: 1fr;
   }

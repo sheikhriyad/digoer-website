@@ -136,7 +136,15 @@
     });
   });
 
-  // Scroll reveal
+  // Scroll reveal & hide floating chat pill when footer is reached
+  var fChat = document.querySelector('.q-float-chat');
+  var fFooter = document.querySelector('.q-footer');
+  if (fChat && fFooter && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) {
+      fChat.style.opacity = entries[0].isIntersecting ? '0' : '1';
+      fChat.style.pointerEvents = entries[0].isIntersecting ? 'none' : 'auto';
+    }, { threshold: 0.15 }).observe(fFooter);
+  }
   var obs = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) { if (e.isIntersecting) e.target.classList.add('is-in'); });
   }, { threshold: 0.08 });
