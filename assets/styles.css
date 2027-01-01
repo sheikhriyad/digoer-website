@@ -481,103 +481,104 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
 .q-wind-card h3 { font-family: var(--display); font-size: 18.5px; font-weight: 800; color: var(--ink); }
 .q-wind-card p { font-size: 13px; color: var(--muted); line-height: 1.5; }
 
-/* Free Browser Tools Showcase (3 Tools) */
-.q-tools-stage { position: relative; margin-top: 8px; }
-.q-tools-rail {
-  position: relative; height: 4px; margin: 0 16.66%;
-  background: var(--line); border-radius: 999px; overflow: hidden;
-  transform: translateY(22px); z-index: 1;
+/* Option B: Asymmetrical Bento Grid for Digoer Browser Studio */
+.q-bento-grid {
+  display: grid; grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+  gap: 20px; align-items: stretch;
 }
-.q-tools-rail::after {
-  content: ""; position: absolute; top: 0; left: -32%; width: 32%; height: 100%;
-  background: linear-gradient(90deg, transparent, var(--lime-border), var(--lime), transparent);
-  animation: qToolsStream 6s linear infinite;
+.q-bento-hero {
+  border-radius: 24px; padding: 34px;
+  background: var(--olive); color: #ffffff;
+  border: 1px solid color-mix(in srgb, var(--lime) 24%, transparent);
+  display: flex; flex-direction: column; justify-content: space-between; gap: 22px;
+  box-shadow: 0 28px 54px -26px rgba(0, 0, 0, 0.45);
 }
-@keyframes qToolsStream { from { left: -32%; } to { left: 105%; } }
+.q-bento-badge {
+  align-self: flex-start; padding: 5px 12px; border-radius: 999px;
+  background: var(--lime); color: var(--olive);
+  font-family: var(--mono); font-size: 11px; font-weight: 800; letter-spacing: 0.05em;
+}
+.q-bento-hero h3 {
+  font-family: var(--display); font-size: clamp(26px, 2.8vw, 34px); font-weight: 800;
+  letter-spacing: -0.02em; color: #ffffff; margin-top: 10px;
+}
+.q-bento-hero p { font-size: 14.5px; color: rgba(255, 255, 255, 0.76); margin-top: 6px; }
 
-.q-tools-grid {
-  position: relative; z-index: 2;
-  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px;
+.q-bento-demo {
+  border-radius: 18px; padding: 18px;
+  background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex; flex-direction: column; gap: 14px;
 }
-.q-tool-step {
-  display: flex; flex-direction: column; align-items: center; gap: 18px; text-decoration: none;
+.q-bento-demo-top {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
 }
-.q-tool-node {
-  width: 44px; height: 44px; border-radius: 50%;
-  background: #ffffff; border: 2px solid var(--line);
-  font-family: var(--display); font-size: 13.5px; font-weight: 800; color: var(--muted);
-  display: grid; place-items: center;
-  animation: qToolsNodeAuto 6s ease-in-out infinite;
-  transition: transform 0.2s, background 0.2s, color 0.2s;
+.q-bento-status {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-size: 12px; font-weight: 700; color: var(--lime);
 }
-.q-tool-card {
-  width: 100%; flex: 1; padding: 24px 20px; border-radius: 20px;
-  background: #ffffff; border: 1.5px solid var(--line);
-  display: flex; flex-direction: column; gap: 12px;
-  animation: qToolsCardAuto 6s ease-in-out infinite;
+.q-bento-dot {
+  width: 8px; height: 8px; border-radius: 50%; background: var(--lime);
+  animation: qBentoPulse 1.8s ease-in-out infinite;
+}
+@keyframes qBentoPulse { 0%, 100% { opacity: 0.45; transform: scale(0.85); } 50% { opacity: 1; transform: scale(1.2); } }
+
+.q-bento-progress {
+  height: 7px; border-radius: 999px; background: rgba(255, 255, 255, 0.1); overflow: hidden;
+}
+.q-bento-fill {
+  height: 100%; width: 40%; border-radius: 999px; background: var(--lime);
+  animation: qBentoBar 3s ease-in-out infinite;
+}
+@keyframes qBentoBar { 0% { width: 22%; } 55% { width: 92%; } 100% { width: 22%; } }
+
+.q-bento-qr-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 14px;
+  padding: 12px 14px; border-radius: 14px;
+  background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.q-qr-box {
+  width: 48px; height: 48px; padding: 6px; border-radius: 10px;
+  background: #ffffff; color: var(--olive); flex: none;
+}
+
+.q-bento-stack { display: flex; flex-direction: column; gap: 20px; }
+.q-bento-card {
+  flex: 1; border-radius: 24px; padding: 26px 28px;
+  background: #ffffff; border: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between; gap: 20px;
+  text-decoration: none;
   transition: transform 0.25s var(--ease), border-color 0.2s, box-shadow 0.25s;
 }
-.q-tool-step:hover .q-tool-card {
-  transform: translateY(-6px) !important; border-color: var(--lime-border);
-  box-shadow: 0 22px 42px -20px rgba(0, 0, 0, 0.2);
+.q-bento-card:hover {
+  transform: translateY(-4px); border-color: var(--lime-border);
+  box-shadow: 0 22px 44px -22px rgba(0, 0, 0, 0.16);
 }
-.q-tool-step:nth-child(2) .q-tool-node, .q-tool-step:nth-child(2) .q-tool-card { animation-delay: 2s; }
-.q-tool-step:nth-child(3) .q-tool-node, .q-tool-step:nth-child(3) .q-tool-card { animation-delay: 4s; }
+.q-bento-card-info { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.q-bento-tag { font-family: var(--mono); font-size: 11px; font-weight: 700; color: var(--accent-text); }
+.q-bento-card h3 { font-family: var(--display); font-size: 21px; font-weight: 800; color: var(--ink); }
+.q-bento-card p { font-size: 13.5px; color: var(--muted); line-height: 1.5; }
+.q-bento-open { font-size: 13px; font-weight: 700; color: var(--accent-text); margin-top: 4px; display: inline-flex; align-items: center; gap: 4px; }
 
-@keyframes qToolsNodeAuto {
-  0%, 30% {
-    background: var(--olive); border-color: var(--lime-border); color: var(--lime);
-    transform: scale(1.12); box-shadow: 0 0 0 7px color-mix(in srgb, var(--lime) 30%, transparent);
-  }
-  35%, 100% {
-    background: #ffffff; border-color: var(--line); color: var(--muted);
-    transform: scale(1); box-shadow: none;
-  }
+.q-bento-widget {
+  flex: none; width: 174px; padding: 14px; border-radius: 16px;
+  background: var(--cream); border: 1px solid var(--line);
+  display: flex; flex-direction: column; gap: 9px;
 }
-@keyframes qToolsCardAuto {
-  0%, 30% {
-    border-color: var(--lime-border);
-    box-shadow: 0 20px 38px -22px rgba(0, 0, 0, 0.18);
-    transform: translateY(-4px);
-  }
-  35%, 100% {
-    border-color: var(--line);
-    box-shadow: none;
-    transform: translateY(0);
-  }
+.q-bento-widget-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 6px;
+  font-size: 12px; font-weight: 700; color: var(--ink);
 }
-
-.q-tool-ico {
-  width: 56px; height: 56px; border-radius: 16px;
-  background: var(--lime-soft); border: 1px solid color-mix(in srgb, var(--lime-border) 45%, transparent);
-  display: grid; place-items: center; position: relative; overflow: hidden;
+.q-bento-mini-bar { height: 5px; border-radius: 999px; background: var(--line); overflow: hidden; }
+.q-bento-mini-fill {
+  height: 100%; width: 45%; border-radius: 999px; background: var(--lime-border);
+  animation: qBentoBar 2.8s ease-in-out infinite -0.8s;
 }
-.q-tool-ico svg { width: 30px; height: 30px; }
-@keyframes qScanBeam {
-  0%, 100% { transform: translateY(-10px); opacity: 0.3; }
-  50% { transform: translateY(10px); opacity: 1; }
+.q-size-pill {
+  padding: 4px 10px; border-radius: 999px; background: var(--lime); color: var(--olive);
+  font-size: 12px; font-weight: 800; white-space: nowrap;
+  animation: qFloatSoft 2.8s ease-in-out infinite;
 }
-@keyframes qDocSwap {
-  0%, 100% { transform: translateX(0px); }
-  50% { transform: translateX(3px); }
-}
-@keyframes qCompIn {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(0.84); }
-}
-@keyframes qWaveArc {
-  0%, 100% { opacity: 0.3; transform: scale(0.85); }
-  50% { opacity: 1; transform: scale(1.06); }
-}
-.q-anim-scan { animation: qScanBeam 2.4s ease-in-out infinite; }
-.q-anim-doc { animation: qDocSwap 2.2s ease-in-out infinite; }
-.q-anim-comp { transform-box: fill-box; transform-origin: center; animation: qCompIn 2s ease-in-out infinite; }
-.q-anim-wave { transform-box: fill-box; transform-origin: center; animation: qWaveArc 2s ease-in-out infinite; }
-
-.q-tool-code { font-family: var(--mono); font-size: 11px; font-weight: 700; color: var(--accent-text); }
-.q-tool-card h3 { font-family: var(--display); font-size: 19px; font-weight: 800; color: var(--ink); line-height: 1.25; }
-.q-tool-card p { font-size: 13.5px; color: var(--muted); line-height: 1.55; flex: 1; }
-.q-tool-link { font-size: 13px; font-weight: 700; color: var(--accent-text); display: inline-flex; align-items: center; gap: 4px; }
+@keyframes qFloatSoft { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
 
 /* Qtec-Style Borderless Dotted World Map + Keyframe Floating Circular Flag Pills */
 .q-map-wrap {
@@ -783,10 +784,9 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
   .q-nav, .q-btn-outline { display: none; }
   .q-menu-toggle { display: grid; }
   .q-collage, .q-logo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .q-split-services, .q-cap-grid, .q-cases-grid, .q-tools-grid, .q-faq-split, .q-blog-grid, .q-office-grid, .q-footer-cols { grid-template-columns: 1fr; }
-  .q-tools-rail { display: none; }
-  .q-tool-step { flex-direction: row; align-items: stretch; gap: 14px; }
-  .q-tool-node { margin-top: 16px; flex: none; }
+  .q-split-services, .q-cap-grid, .q-cases-grid, .q-bento-grid, .q-faq-split, .q-blog-grid, .q-office-grid, .q-footer-cols { grid-template-columns: 1fr; }
+  .q-bento-card { flex-direction: column; align-items: flex-start; }
+  .q-bento-widget { width: 100%; }
   .q-cs-sec { height: auto !important; padding: 56px 0; }
   .q-cs-sticky { position: static; height: auto; display: block; overflow: visible; }
   .q-cs-grid { grid-template-columns: 1fr; row-gap: 28px; }
