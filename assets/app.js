@@ -218,6 +218,35 @@
     });
   });
 
+  // Sticky Horizontal Scroll Case Studies Rail (Qtec-matched scroll pin)
+  var csSec = document.getElementById('qCaseStudies');
+  var csStack = document.getElementById('qCsStack');
+  var csVp = document.getElementById('qCsViewport');
+  if (csSec && csStack && csVp) {
+    var csMaxShift = 0;
+    function layoutCaseStudies() {
+      if (window.innerWidth < 961) {
+        csSec.style.height = '';
+        csStack.style.transform = '';
+        csMaxShift = 0;
+        return;
+      }
+      var rightSpace = Math.max(420, window.innerWidth - csVp.getBoundingClientRect().left - 48);
+      csMaxShift = Math.max(0, csStack.scrollWidth - rightSpace);
+      csSec.style.height = (window.innerHeight + csMaxShift) + 'px';
+      syncCaseStudiesScroll();
+    }
+    function syncCaseStudiesScroll() {
+      if (window.innerWidth < 961 || csMaxShift <= 0) return;
+      var rect = csSec.getBoundingClientRect();
+      var p = Math.min(1, Math.max(0, -rect.top / csMaxShift));
+      csStack.style.transform = 'translate3d(' + (-p * csMaxShift).toFixed(1) + 'px, 0, 0)';
+    }
+    window.addEventListener('resize', layoutCaseStudies, { passive: true });
+    window.addEventListener('scroll', function () { requestAnimationFrame(syncCaseStudiesScroll); }, { passive: true });
+    layoutCaseStudies();
+  }
+
   // Scroll reveal & hide floating chat pill over footer
   var fChat = document.querySelector('.q-float-chat');
   var fFooter = document.querySelector('.q-footer');
