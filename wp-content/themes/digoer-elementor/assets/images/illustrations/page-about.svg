@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="150" viewBox="0 0 420 150" fill="none">
+<style>
+.line{fill:none;stroke:#e2ead7;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.gold{fill:#f4cf77}.sage{fill:#a8c09c}.dark{stroke:#3a5944;stroke-width:2;stroke-linecap:round}
+@media(prefers-reduced-motion:no-preference){.float{animation:float 5s ease-in-out infinite}.reply{animation:reply 5s ease-in-out infinite}.orbit{animation:dash 8s linear infinite}}
+@keyframes float{50%{transform:translateY(-6px)}}@keyframes reply{50%{transform:translateY(4px)}}@keyframes dash{to{stroke-dashoffset:-48}}
+</style>
+<rect x="1" y="1" width="418" height="148" rx="15" fill="#26372e" stroke="#6b826e"/>
+<path class="orbit" d="M23 110c59 0 46-73 89-73m207 80c38 0 38-70 77-70" stroke="#91a88b" stroke-dasharray="4 8"/>
+<circle cx="23" cy="110" r="3" fill="#f4cf77"/><circle cx="396" cy="47" r="3" fill="#f4cf77"/>
+<g class="float"><circle cx="142" cy="61" r="15" class="gold"/><path d="M111 111c3-20 14-30 31-30s28 10 31 30" class="line"/><circle cx="214" cy="52" r="19" class="sage"/><path d="M176 111c3-23 16-37 38-37s35 14 38 37" class="line"/><circle cx="285" cy="61" r="15" class="gold"/><path d="M255 111c3-20 14-30 30-30s28 10 31 30" class="line"/></g>
+</svg>

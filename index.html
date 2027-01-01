@@ -1,405 +1,740 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-US" prefix="og: https://ogp.me/ns#">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Digoer | Web Design, Development &amp; E-commerce Agency</title>
-  <link rel="stylesheet" href="./assets/styles.css" />
-</head>
-<body>
-  <div class="scroll-rail"><div id="scrollFill" class="scroll-fill"></div></div>
-
-  <header class="top">
-    <div class="wrap">
-      <div class="top-left">
-        <a href="./" class="logo"><span>digoer.</span><span class="logo-dot" aria-hidden="true"></span></a>
-        <nav class="tabs" aria-label="Main navigation">
-          <a href="./" class="is-active">Home</a><a href="./about/">About</a><a href="./services/">Services</a><a href="./portfolio/">Portfolio</a><a href="./blog/">Blog</a><a href="./contact/">Contact</a>
-        </nav>
-      </div>
-      <div class="top-right">
-        <a href="./start-project/" class="top-cta">Start a project <span class="arrow-glide">&nearr;</span></a>
-      </div>
-    </div>
-  </header>
-
-  <main>
-  <section class="hx">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+    <script>
+    (() => {
+        let mode = 'system';
+        try { mode = localStorage.getItem('digoer-theme') || 'system'; } catch {}
+        if (!['system', 'light', 'dark'].includes(mode)) mode = 'system';
+        const root = document.documentElement;
+        root.dataset.themeMode = mode;
+        root.dataset.theme = mode === 'dark' || (mode === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)
+            ? 'dark' : 'light';
+    })();
+    </script>
     
-  <div class="hx-grid-bg" aria-hidden="true"></div>
-  <div class="hx-globe" aria-hidden="true">
-    <svg viewBox="0 0 400 400" fill="none">
-      <circle cx="200" cy="200" r="170" stroke="rgba(255,255,255,0.16)" stroke-width="1" />
-      <ellipse cx="200" cy="200" rx="170" ry="68" stroke="rgba(244,236,88,0.34)" stroke-width="1.2" />
-      <ellipse cx="200" cy="200" rx="68" ry="170" stroke="rgba(56,189,248,0.28)" stroke-width="1" />
-      <circle cx="200" cy="200" r="110" stroke="rgba(255,255,255,0.12)" stroke-dasharray="4 6" stroke-width="1" />
-    </svg>
-  </div>
-    <div class="wrap hx-hero-grid">
-      <div>
-        <div class="hx-kicker hero-anim d1">DIGITAL AGENCY FOR GROWTH / STRATEGY &middot; DESIGN &middot; TECHNOLOGY</div>
-        <h1 class="hero-anim d2">We help businesses grow with digital experiences that make an impact.</h1>
-        <p class="hx-lead hero-anim d3">We help eCommerce brands, local businesses and entrepreneurs with WordPress, Shopify, SEO, branding, marketing and cybersecurity solutions.</p>
-        <div class="hx-actions hero-anim d3">
-          <a href="./start-project/" class="btn-pill-yellow">Start a project <span class="arrow-glide">&nearr;</span></a>
-          <a href="./portfolio/" class="btn-pill-darkglass">Explore our work</a>
+<!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
+<title>Digoer | Web Design, Development &amp; E-commerce Agency</title>
+<meta name="description" content="Digoer designs, builds, and supports websites and online stores. Explore our WordPress, Shopify, and digital design services and see examples of our work."/>
+<meta name="robots" content="index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
+<link rel="canonical" href="./" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Digoer | Web Design, Development &amp; E-commerce Agency" />
+<meta property="og:description" content="Digoer designs, builds, and supports websites and online stores. Explore our WordPress, Shopify, and digital design services and see examples of our work." />
+<meta property="og:url" content="https://digoer.com/" />
+<meta property="og:site_name" content="Digoer" />
+<meta property="og:updated_time" content="2026-11-26T19:53:22+00:00" />
+<meta property="og:image" content="./wp-content/uploads/2026/11/digoer-marketing-poster.jpg" />
+<meta property="og:image:secure_url" content="./wp-content/uploads/2026/11/digoer-marketing-poster.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Better websites. Built for growth. Digoer offers web design, development, and e-commerce. Start a project at digoer.com." />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="article:published_time" content="2026-11-25T00:39:55+00:00" />
+<meta property="article:modified_time" content="2026-11-26T19:53:22+00:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Digoer | Web Design, Development &amp; E-commerce Agency" />
+<meta name="twitter:description" content="Digoer designs, builds, and supports websites and online stores. Explore our WordPress, Shopify, and digital design services and see examples of our work." />
+<meta name="twitter:image" content="./wp-content/uploads/2026/11/digoer-marketing-poster.jpg" />
+<meta name="twitter:label1" content="Written by" />
+<meta name="twitter:data1" content="Digoer LLC" />
+<meta name="twitter:label2" content="Time to read" />
+<meta name="twitter:data2" content="1 minute" />
+<script type="application/ld+json" class="rank-math-schema">{"@context":"https://schema.org","@graph":[{"@type":["OnlineBusiness","Organization"],"@id":"https://digoer.com/#organization","name":"Digoer","url":"https://digoer.com","logo":{"@type":"ImageObject","@id":"https://digoer.com/#logo","url":"./wp-content/uploads/2026/11/digoer-site-icon.png","contentUrl":"./wp-content/uploads/2026/11/digoer-site-icon.png","caption":"Digoer","inLanguage":"en-US","width":"512","height":"512"}},{"@type":"WebSite","@id":"https://digoer.com/#website","url":"https://digoer.com","name":"Digoer","alternateName":"Digoer LLC","publisher":{"@id":"https://digoer.com/#organization"},"inLanguage":"en-US","potentialAction":{"@type":"SearchAction","target":"https://digoer.com/?s={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"ImageObject","@id":"./wp-content/uploads/2026/11/digoer-marketing-poster.jpg","url":"./wp-content/uploads/2026/11/digoer-marketing-poster.jpg","width":"1200","height":"630","caption":"Better websites. Built for growth. Digoer offers web design, development, and e-commerce. Start a project at digoer.com.","inLanguage":"en-US"},{"@type":"FAQPage","@id":"https://digoer.com/#webpage","url":"https://digoer.com/","name":"Digoer | Web Design, Development &amp; E-commerce Agency","datePublished":"2026-11-25T00:39:55+00:00","dateModified":"2026-11-26T19:53:22+00:00","about":{"@id":"https://digoer.com/#organization"},"isPartOf":{"@id":"https://digoer.com/#website"},"primaryImageOfPage":{"@id":"./wp-content/uploads/2026/11/digoer-marketing-poster.jpg"},"inLanguage":"en-US","mainEntity":[{"@type":"Question","name":"What services does Digoer provide?","acceptedAnswer":{"@type":"Answer","text":"Digoer specializes in custom WordPress design and development, WooCommerce and Shopify e-commerce stores, custom plugins and browser tools, technical SEO and Answer Engine Optimization (AEO), brand design, and website security."}},{"@type":"Question","name":"How fast do Digoer WordPress and WooCommerce sites load?","acceptedAnswer":{"@type":"Answer","text":"Digoer engineers lean, cache-ready WordPress architectures without bloated page-builder scripts, targeting 90-99 Core Web Vitals performance scores on mobile and desktop."}},{"@type":"Question","name":"Does Digoer build custom calculators and web tools inside WordPress?","acceptedAnswer":{"@type":"Answer","text":"Yes. Digoer develops bespoke client-side and cloud-hybrid WordPress plugins such as free image compressors, AI background removers, passport photo studios, and PDF converters to drive organic search traffic."}}]},{"@type":"ProfessionalService","@id":"https://digoer.com/#professional-service","name":"Digoer \u2014 Web Design, WordPress, E-Commerce &amp; Custom Tools Agency","url":"https://digoer.com/","email":"hello@digoer.com","serviceType":["Custom WordPress Design &amp; Development","WooCommerce &amp; Shopify Store Setup","Core Web Vitals Speed Optimization","Custom WordPress Plugins &amp; Web Apps","Technical SEO &amp; Answer Engine Optimization"],"areaServed":"Worldwide"}]}</script>
+<!-- /Rank Math WordPress SEO plugin -->
+
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+:root :where(.wp-block-icon svg){width: 24px;}
+:where(.wp-block-gallery.is-layout-flex){gap: var( --wp--style--gallery-gap-default, var( --gallery-block--gutter-size, var( --wp--style--block-gap, 0.5em ) ) );}:where(.wp-block-gallery.is-layout-grid){gap: var( --wp--style--gallery-gap-default, var( --gallery-block--gutter-size, var( --wp--style--block-gap, 0.5em ) ) );}
+:where(.wp-block-latest-posts.is-layout-flex){gap: 1.25em;}:where(.wp-block-latest-posts.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-term-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-term-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<link rel='stylesheet' id='digoer-site-css' href='./wp-content/themes/digoer-elementor/assets/site.css' media='all' />
+<link rel='stylesheet' id='digoer-adjustments-css' href='./wp-content/themes/digoer-elementor/assets/wordpress.css' media='all' />
+<link rel='stylesheet' id='digoer-native-layout-css' href='./wp-content/themes/digoer-elementor/assets/elementor-layout.css' media='all' />
+<link rel='stylesheet' id='digoer-work-first-css' href='./wp-content/themes/digoer-elementor/assets/work-first.css' media='all' />
+<link rel='stylesheet' id='digoer-illustrated-css' href='./wp-content/themes/digoer-elementor/assets/illustrated.css' media='all' />
+<link rel='stylesheet' id='elementor-frontend-css' href='./wp-content/plugins/elementor/assets/css/frontend.min.css' media='all' />
+<style id="elementor-frontend-inline-css">
+.e-heading-base a, .e-paragraph-base a { all: unset; cursor: pointer; }.elementor :where(.e-svg-base) { width: var(--e-svg-width, 65px); height: var(--e-svg-height, 65px); }form[data-element_type="e-form"].form-state-success [data-element_type="e-form-success-message"],form[data-element_type="e-form"].form-state-error [data-element_type="e-form-error-message"]{ display: block; }.elementor-edit-mode [data-element_type="e-form-success-message"]:is(.elementor-element-editable, :has(.elementor-element-editable), :has(> .elementor-empty-view)),.elementor-edit-mode [data-element_type="e-form-error-message"]:is(.elementor-element-editable, :has(.elementor-element-editable), :has(> .elementor-empty-view)){ display: block; }.e-background-video { position: relative; overflow: hidden; }.e-background-video__media { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; z-index: 0; }.e-background-video__content { position: relative; z-index: 1; flex: 1 1 auto; }.elementor-edit-mode .e-background-video__content.e-atomic-element:has(> .elementor-empty-view) { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; }.elementor-edit-mode .e-background-video__content.e-atomic-element:has(> .elementor-empty-view) > .elementor-empty-view.elementor-empty-view { position: relative; flex: 1 1 auto; min-height: 120px; height: auto; width: 100%; }.elementor-edit-mode .e-background-video__content.e-atomic-element:has(> .elementor-empty-view) > .elementor-empty-view > .elementor-first-add { position: absolute; inset: 0; width: 100%; height: 100%; }.e-background-video__controls { z-index: 2; }.e-background-video__play, .e-background-video__pause { appearance: none; -webkit-appearance: none; }.e-background-video.e-background-video--playing .e-background-video__play { display: none; }.e-background-video.e-background-video--paused .e-background-video__pause { display: none; }.e-background-video:not(.e-background-video--playing):not(.e-background-video--paused) .e-background-video__controls,.e-background-video:not(.e-background-video--playing):not(.e-background-video--paused) .e-background-video__play,.e-background-video:not(.e-background-video--playing):not(.e-background-video--paused) .e-background-video__pause { display: none; }.e-accordion-item-header-base { list-style: none; }.e-accordion-item-header-base::-webkit-details-marker { display: none; }.e-accordion-item-base { interpolate-size: allow-keywords; }.e-accordion-item-base::details-content {block-size: 0; overflow: hidden;transition: block-size .3s ease, content-visibility .3s ease allow-discrete;}.e-accordion-item-base[open]::details-content { block-size: auto; }.e-accordion-item-icon-base, .e-accordion-item-icon-open-base { --e-svg-width: auto; --e-svg-height: 100%; }:where(.e-accordion-item-icon-base, .e-accordion-item-icon-open-base) .e-svg-base { max-width: 100%; }.e-accordion-item-icon-base.e-accordion-item-icon-base .e-svg-base svg, .e-accordion-item-icon-open-base.e-accordion-item-icon-open-base .e-svg-base svg { width: auto !important; }.e-accordion-item-icon-base svg, .e-accordion-item-icon-open-base svg { transition: transform .3s ease; }.e-accordion-item-base:not([open]) > summary :is(.e-accordion-item-icon-base, .e-accordion-item-icon-open-base) svg { transform: rotate(var(--e-accordion-icon-rotation-closed)); }.e-accordion-item-base[open] > summary :is(.e-accordion-item-icon-base, .e-accordion-item-icon-open-base) svg { transform: rotate(var(--e-accordion-icon-rotation, 180deg)); }.e-accordion-item-header-base.e-accordion-item-header-base:has(> .e-accordion-item-icon-open-base) { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; }.e-accordion-item-header-base:has(> .e-accordion-item-icon-open-base) > .e-accordion-item-title-base { grid-column: 1; grid-row: 1; }.e-accordion-item-header-base:has(> .e-accordion-item-icon-open-base) > :is(.e-accordion-item-icon-base, .e-accordion-item-icon-open-base) { grid-column: 2; grid-row: 1; }.e-accordion-item-base .e-accordion-item-icon-open-base.e-accordion-item-icon-open-base { visibility: hidden; }.e-accordion-item-base[open] > summary .e-accordion-item-icon-open-base { visibility: visible; }.e-accordion-item-base[open] > summary:has(.e-accordion-item-icon-open-base) .e-accordion-item-icon-base { visibility: hidden; }.e-list-item-marker-base { --e-svg-width: 0.6em; --e-svg-height: 0.6em; }:where(.e-list-item-marker-base) .e-svg-base { flex-shrink: 0; }.e-list-item-marker-base .e-svg-base svg { display: block; }
+/*# sourceURL=elementor-frontend-inline-css */
+</style>
+<link rel='stylesheet' id='elementor-post-5-css' href='./wp-content/uploads/elementor/css/post-5.css' media='all' />
+<link rel='stylesheet' id='widget-heading-css' href='./wp-content/plugins/elementor/assets/css/widget-heading.min.css' media='all' />
+<link rel='stylesheet' id='widget-image-css' href='./wp-content/plugins/elementor/assets/css/widget-image.min.css' media='all' />
+<link rel='stylesheet' id='elementor-post-6-css' href='./wp-content/uploads/elementor/css/post-6.css' media='all' />
+<link rel='stylesheet' id='base-desktop-css' href='./wp-content/uploads/elementor/css/base-desktop.css' media='all' />
+<link rel='stylesheet' id='base-mobile-css' href='./wp-content/uploads/elementor/css/base-mobile.css' media='(max-width:767px)' />
+<script id="jquery-core-js" src="./wp-includes/js/jquery/jquery.min.js"></script>
+<script id="jquery-migrate-js" src="./wp-includes/js/jquery/jquery-migrate.min.js"></script>
+<meta name="generator" content="WordPress 7.2" />
+<meta name="generator" content="Elementor 4.4.4; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap">
+			<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+			<link rel="icon" href="./wp-content/uploads/2026/11/digoer-site-icon-150x150.png" sizes="32x32" />
+<link rel="icon" href="./wp-content/uploads/2026/11/digoer-site-icon-300x300.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="./wp-content/uploads/2026/11/digoer-site-icon-300x300.png" />
+<meta name="msapplication-TileImage" content="./wp-content/uploads/2026/11/digoer-site-icon-300x300.png" />
+</head>
+<body class="home wp-singular page-template-default page page-id-6 wp-theme-digoer-elementor digoer-work-first digoer-illustrated elementor-default elementor-kit-5 elementor-page elementor-page-6">
+<style>.elementor-142 .elementor-element.elementor-element-5a96b203{--display:flex;}.elementor-widget-heading .elementor-heading-title{font-family:var( --e-global-typography-primary-font-family ), Sans-serif;font-weight:var( --e-global-typography-primary-font-weight );color:var( --e-global-color-primary );}.elementor-142 .elementor-element.elementor-element-d334cf1f{--display:flex;}.elementor-widget-button .elementor-button{background-color:var( --e-global-color-accent );font-family:var( --e-global-typography-accent-font-family ), Sans-serif;font-weight:var( --e-global-typography-accent-font-weight );}</style>		<div data-elementor-type="section" data-elementor-id="142" class="elementor elementor-142 elementor-bc-flex-widget">
+				<header class="elementor-element elementor-element-5a96b203 e-con-full header digoer-native-header digoer-shell-container e-flex e-con e-parent" data-id="5a96b203" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-d4a68fa7 digoer-header-brand elementor-widget elementor-widget-heading" data-id="d4a68fa7" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<div class="elementor-heading-title elementor-size-default"><a href="./">digoer.</a></div>				</div>
+				<div class="elementor-element elementor-element-7e675db7 digoer-header-nav-widget elementor-widget elementor-widget-digoer_header_control" data-id="7e675db7" data-element_type="widget" data-e-type="widget" data-widget_type="digoer_header_control.default">
+				<div class="elementor-widget-container">
+					        <button class="menu-button" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation">
+            <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+        </button>
+        <nav id="primary-navigation" class="nav" aria-label="Main navigation">
+            <a href="./">Home</a><a href="./about/">About</a><a href="./services/">Services</a><a href="./portfolio/">Portfolio</a><div class="digoer-menu-group"><a href="#">Tools</a><button type="button" class="digoer-menu-disclosure" aria-label="Toggle submenu for Tools" aria-expanded="false" aria-controls="digoer-submenu-1"><span aria-hidden="true"></span></button><div class="digoer-submenu" id="digoer-submenu-1" hidden><a href="https://digoer.com/image-tools/">Free Image Compressor, Converter &amp; Resizer</a><a href="https://digoer.com/pdf-tools/">Free Merge PDF, Split PDF &amp; Image to PDF</a><a href="https://digoer.com/file-share/">Share Files Between PC &amp; Mobile Free QR &amp; P2P | Digoer</a></div></div><a href="./blog/">Blog</a><a href="./contact/">Contact</a>        <div class="theme-control">
+            <button class="theme-trigger" type="button" aria-label="Change color theme">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"></rect><path d="M8 21h8m-4-4v4"></path></svg>
+            </button>
         </div>
-        <p class="hx-caption hero-anim d4">Digital strategy. Creative execution. Technology built for growth.</p>
-      </div>
-
-      <div id="heroStage" class="hero-visual-stage hero-anim d3" aria-label="Interactive showcase of desktop and mobile digital projects">
-        <div id="heroTilt" class="hero-tilt-inner">
-          <svg class="hero-orbit-ring" viewBox="0 0 420 360" fill="none">
-            <circle cx="210" cy="180" r="146" stroke="rgba(255,255,255,0.20)" stroke-dasharray="5 7" stroke-width="1.2" />
-            <g class="orbit-rot">
-              <circle cx="356" cy="180" r="6" fill="#f4ec58" />
-              <circle cx="356" cy="180" r="13" stroke="rgba(244,236,88,0.45)" stroke-width="1" />
-            </g>
-          </svg>
-
-          <div class="stage-card-main">
-            <div class="stage-chrome">
-              <div class="stage-dots"><span></span><span></span><span></span></div>
-              <span class="mono" style="font-size:10px;color:rgba(255,255,255,0.55);">digoer.com</span>
-            </div>
-            <img data-img="p1" alt="Austria Govt Website Showcase" />
-            <span class="stage-overlay-pill">PUBLIC SECTOR &middot; AUSTRIA GOVT</span>
-          </div>
-
-          <div class="stage-card-phone">
-            <img data-img="p2" alt="Costheta Fashions Storefront" />
-            <div class="stage-phone-foot">
-              <span class="mono" style="font-size:10px;color:var(--yellow);">ECOMMERCE</span>
-              <strong style="font-family:var(--display);font-size:13px;color:#fff;line-height:1.2;">Costheta Fashions</strong>
-            </div>
-          </div>
-
-          <div class="stage-float-badge">
-            <span class="stage-badge-dot"></span>
-            <div>
-              <div style="font-family:var(--display);font-size:13px;font-weight:700;color:#fff;line-height:1.1;">6+ Years Experience</div>
-              <div class="mono" style="font-size:10px;color:rgba(255,255,255,0.65);">WordPress &middot; Shopify &middot; Growth</div>
-            </div>
-          </div>
+                </nav>
+        				</div>
+				</div>
+		<div class="elementor-element elementor-element-d334cf1f e-con-full header-actions digoer-header-actions e-flex e-con e-parent" data-id="d334cf1f" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-3d464f92 elementor-widget elementor-widget-digoer_header_control" data-id="3d464f92" data-element_type="widget" data-e-type="widget" data-widget_type="digoer_header_control.default">
+				<div class="elementor-widget-container">
+					        <div class="theme-control">
+            <button class="theme-trigger" type="button" aria-label="Change color theme">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"></rect><path d="M8 21h8m-4-4v4"></path></svg>
+            </button>
         </div>
-      </div>
-    </div>
-  </section>
+        				</div>
+				</div>
+				<div class="elementor-element elementor-element-2e59ec62 digoer-header-cta elementor-widget elementor-widget-button" data-id="2e59ec62" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+										<a class="elementor-button elementor-button-link elementor-size-sm" href="./start-project/">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Start a project ↗</span>
+					</span>
+					</a>
+								</div>
+				</div>
+				</header>
+				</div>
+		<div class="site-content">
+                        		<div data-elementor-type="wp-page" data-elementor-id="6" class="elementor elementor-6">
+				<section class="elementor-element elementor-element-f37bdfe3 digoer-native-container hero home-hero e-con-full e-flex e-con e-parent" data-id="f37bdfe3" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-8724be1c digoer-native-container hero-grid e-con-full e-flex e-con e-parent" data-id="8724be1c" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-e4020c04 digoer-native-container hero-copy e-con-full e-flex e-con e-parent" data-id="e4020c04" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-6b597736 elementor-widget elementor-widget-heading" data-id="6b597736" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default eyebrow lime">DIGITAL AGENCY FOR GROWTH / STRATEGY · DESIGN · TECHNOLOGY</span>				</div>
+				<div class="elementor-element elementor-element-70422c60 elementor-widget elementor-widget-heading" data-id="70422c60" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h1 class="elementor-heading-title elementor-size-default">We help businesses grow with digital experiences that make an impact.</h1>				</div>
+				<div class="elementor-element elementor-element-07e4ac30 elementor-widget elementor-widget-text-editor" data-id="07e4ac30" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>We help eCommerce brands, local businesses and entrepreneurs with WordPress, Shopify, SEO, branding, marketing and cybersecurity solutions.</p>								</div>
+		<div class="elementor-element elementor-element-4f5c5b4c digoer-native-container actions e-con-full e-flex e-con e-parent" data-id="4f5c5b4c" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-dd093eff elementor-widget elementor-widget-button" data-id="dd093eff" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+										<a class="elementor-button elementor-button-link elementor-size-sm button digoer-native-link" href="./start-project/">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Start a project ↗</span>
+					</span>
+					</a>
+								</div>
+				<div class="elementor-element elementor-element-6a5bb195 elementor-widget elementor-widget-button" data-id="6a5bb195" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+										<a class="elementor-button elementor-button-link elementor-size-sm button button-muted digoer-native-link" href="./portfolio/">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Explore our work</span>
+					</span>
+					</a>
+								</div>
+				</div>
+				<div class="elementor-element elementor-element-5d79b097 elementor-widget elementor-widget-heading" data-id="5d79b097" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default">Digital strategy. Creative execution. Technology built for growth.</span>				</div>
+				</div>
+		<div class="elementor-element elementor-element-36d6de93 digoer-native-container parallax-layer hero-art-shell e-con-full e-flex e-con e-parent" data-id="36d6de93" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-c1e02b13 elementor-widget elementor-widget-image" data-id="c1e02b13" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img fetchpriority="high" decoding="async" fetchpriority="high" height="530" width="620" alt="Digoer website layouts scrolling inside a desktop browser and a phone" loading="eager" src="./wp-content/themes/digoer-elementor/assets/images/illustrated-hero.svg" title="">															</div>
+				</div>
+				</div>
+				</section>
+		<section class="elementor-element elementor-element-d794836c digoer-native-container partner-trust e-con-full e-flex e-con e-parent" data-id="d794836c" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-f9ecfd5e digoer-native-container partner-trust-inner e-con-full e-flex e-con e-parent" data-id="f9ecfd5e" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-d15b0a0a digoer-native-container e-con-full e-flex e-con e-parent" data-id="d15b0a0a" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-1e0ab0ff elementor-widget elementor-widget-heading" data-id="1e0ab0ff" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default eyebrow">BUILT ON PARTNERSHIP</span>				</div>
+				<div class="elementor-element elementor-element-e5aea807 elementor-widget elementor-widget-heading" data-id="e5aea807" data-element_type="widget" data-e-type="widget" id="partner-trust-title" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Trusted by our partners</h2>				</div>
+				</div>
+		<div class="elementor-element elementor-element-4baf8aa8 digoer-native-container partner-carousel e-con-full e-flex e-con e-parent" data-id="4baf8aa8" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-582e8a2f digoer-native-container partner-carousel-window e-con-full e-flex e-con e-parent" data-id="582e8a2f" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-1f9cd088 digoer-native-container partner-logo-card e-con-full e-flex e-con e-parent" data-id="1f9cd088" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-f50cc46a elementor-widget elementor-widget-image" data-id="f50cc46a" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img decoding="async" alt="Premium Jamdani" class="attachment-full size-full wp-image-37" height="104" sizes="(max-width: 321px) 100vw, 321px" src="./wp-content/uploads/2026/11/1fb46c97-05f9-4458-85b7-15dbda893277.jpg" srcset="./wp-content/uploads/2026/11/1fb46c97-05f9-4458-85b7-15dbda893277.jpg 321w, ./wp-content/uploads/2026/11/1fb46c97-05f9-4458-85b7-15dbda893277-300x97.jpg 300w" width="321">															</div>
+				</div>
+		<div class="elementor-element elementor-element-11d3d201 digoer-native-container partner-logo-card e-con-full e-flex e-con e-parent" data-id="11d3d201" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-5b54823b elementor-widget elementor-widget-image" data-id="5b54823b" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img decoding="async" alt="Albani All" class="attachment-full size-full wp-image-38" height="1080" sizes="(max-width: 1079px) 100vw, 1079px" src="./wp-content/uploads/2026/11/0b3208e6-5c0a-4b94-9f79-b3df17df77ab.png" srcset="./wp-content/uploads/2026/11/0b3208e6-5c0a-4b94-9f79-b3df17df77ab.png 1079w, ./wp-content/uploads/2026/11/0b3208e6-5c0a-4b94-9f79-b3df17df77ab-300x300.png 300w, ./wp-content/uploads/2026/11/0b3208e6-5c0a-4b94-9f79-b3df17df77ab-1024x1024.png 1024w, ./wp-content/uploads/2026/11/0b3208e6-5c0a-4b94-9f79-b3df17df77ab-150x150.png 150w, ./wp-content/uploads/2026/11/0b3208e6-5c0a-4b94-9f79-b3df17df77ab-768x769.png 768w" width="1079">															</div>
+				</div>
+		<div class="elementor-element elementor-element-91670c50 digoer-native-container partner-logo-card e-con-full e-flex e-con e-parent" data-id="91670c50" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-b2edb8f9 elementor-widget elementor-widget-image" data-id="b2edb8f9" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img decoding="async" alt="Okdeals" class="attachment-full size-full wp-image-39" height="151" sizes="(max-width: 382px) 100vw, 382px" src="./wp-content/uploads/2026/11/46da5201-b83d-42f8-9a75-3cfb0a9b3607.jpg" srcset="./wp-content/uploads/2026/11/46da5201-b83d-42f8-9a75-3cfb0a9b3607.jpg 382w, ./wp-content/uploads/2026/11/46da5201-b83d-42f8-9a75-3cfb0a9b3607-300x119.jpg 300w" width="382">															</div>
+				</div>
+		<div class="elementor-element elementor-element-4f80aa50 digoer-native-container partner-logo-card e-con-full e-flex e-con e-parent" data-id="4f80aa50" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-5c11fa80 elementor-widget elementor-widget-image" data-id="5c11fa80" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" alt="BD CIvic" class="attachment-full size-full wp-image-40" height="412" sizes="(max-width: 257px) 100vw, 257px" src="./wp-content/uploads/2026/11/f2eb6ea8-321d-44ff-a6a4-51d8050bffb2.png" srcset="./wp-content/uploads/2026/11/f2eb6ea8-321d-44ff-a6a4-51d8050bffb2.png 257w, ./wp-content/uploads/2026/11/f2eb6ea8-321d-44ff-a6a4-51d8050bffb2-187x300.png 187w" width="257">															</div>
+				</div>
+		<div class="elementor-element elementor-element-cebea544 digoer-native-container partner-logo-card e-con-full e-flex e-con e-parent" data-id="cebea544" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-739ace09 elementor-widget elementor-widget-image" data-id="739ace09" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" alt="Neoverna" class="attachment-full size-full wp-image-41" height="1252" sizes="(max-width: 2048px) 100vw, 2048px" src="./wp-content/uploads/2026/11/05021067-277b-4269-90ae-2e19f6e673a3.jpg" srcset="./wp-content/uploads/2026/11/05021067-277b-4269-90ae-2e19f6e673a3.jpg 2048w, ./wp-content/uploads/2026/11/05021067-277b-4269-90ae-2e19f6e673a3-300x183.jpg 300w, ./wp-content/uploads/2026/11/05021067-277b-4269-90ae-2e19f6e673a3-1024x626.jpg 1024w, ./wp-content/uploads/2026/11/05021067-277b-4269-90ae-2e19f6e673a3-768x470.jpg 768w, ./wp-content/uploads/2026/11/05021067-277b-4269-90ae-2e19f6e673a3-1536x939.jpg 1536w" width="2048">															</div>
+				</div>
+		<div class="elementor-element elementor-element-7ab41fb7 digoer-native-container partner-logo-card e-con-full e-flex e-con e-parent" data-id="7ab41fb7" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-ab115b5d elementor-widget elementor-widget-image" data-id="ab115b5d" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" alt="Phoshplex" class="attachment-full size-full wp-image-42" height="240" sizes="(max-width: 1010px) 100vw, 1010px" src="./wp-content/uploads/2026/11/9e891c2c-0663-41fe-8acf-9e5f9a5bcda1.png" srcset="./wp-content/uploads/2026/11/9e891c2c-0663-41fe-8acf-9e5f9a5bcda1.png 1010w, ./wp-content/uploads/2026/11/9e891c2c-0663-41fe-8acf-9e5f9a5bcda1-300x71.png 300w, ./wp-content/uploads/2026/11/9e891c2c-0663-41fe-8acf-9e5f9a5bcda1-768x182.png 768w" width="1010">															</div>
+				</div>
+		<div class="elementor-element elementor-element-3b7c0a46 digoer-native-container partner-logo-card e-con-full e-flex e-con e-parent" data-id="3b7c0a46" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-6b3a913e elementor-widget elementor-widget-image" data-id="6b3a913e" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" alt="Costetha" class="attachment-full size-full wp-image-43" height="1347" sizes="(max-width: 988px) 100vw, 988px" src="./wp-content/uploads/2026/11/a9dae5e3-5baa-4f1d-a9b8-8cc15b62eec9.webp" srcset="./wp-content/uploads/2026/11/a9dae5e3-5baa-4f1d-a9b8-8cc15b62eec9.webp 988w, ./wp-content/uploads/2026/11/a9dae5e3-5baa-4f1d-a9b8-8cc15b62eec9-220x300.webp 220w, ./wp-content/uploads/2026/11/a9dae5e3-5baa-4f1d-a9b8-8cc15b62eec9-751x1024.webp 751w, ./wp-content/uploads/2026/11/a9dae5e3-5baa-4f1d-a9b8-8cc15b62eec9-768x1047.webp 768w" width="988">															</div>
+				</div>
+		<div class="elementor-element elementor-element-7922f544 digoer-native-container partner-logo-card e-con-full e-flex e-con e-parent" data-id="7922f544" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-933115e7 elementor-widget elementor-widget-image" data-id="933115e7" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" alt="Oebag" class="attachment-full size-full wp-image-44" height="681" sizes="(max-width: 2402px) 100vw, 2402px" src="./wp-content/uploads/2026/11/76db63ee-6acb-45ce-b927-a85fa7a52b91.webp" srcset="./wp-content/uploads/2026/11/76db63ee-6acb-45ce-b927-a85fa7a52b91.webp 2402w, ./wp-content/uploads/2026/11/76db63ee-6acb-45ce-b927-a85fa7a52b91-300x85.webp 300w, ./wp-content/uploads/2026/11/76db63ee-6acb-45ce-b927-a85fa7a52b91-1024x290.webp 1024w, ./wp-content/uploads/2026/11/76db63ee-6acb-45ce-b927-a85fa7a52b91-768x218.webp 768w, ./wp-content/uploads/2026/11/76db63ee-6acb-45ce-b927-a85fa7a52b91-1536x435.webp 1536w, ./wp-content/uploads/2026/11/76db63ee-6acb-45ce-b927-a85fa7a52b91-2048x581.webp 2048w" width="2402">															</div>
+				</div>
+		<div class="elementor-element elementor-element-dcb43d30 digoer-native-container partner-logo-card e-con-full e-flex e-con e-parent" data-id="dcb43d30" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-d193b598 elementor-widget elementor-widget-image" data-id="d193b598" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" alt="A2B" class="attachment-full size-full wp-image-45" height="500" sizes="(max-width: 500px) 100vw, 500px" src="./wp-content/uploads/2026/11/ebb98ade-0b11-4e83-8e05-43ba474db2f5.png" srcset="./wp-content/uploads/2026/11/ebb98ade-0b11-4e83-8e05-43ba474db2f5.png 500w, ./wp-content/uploads/2026/11/ebb98ade-0b11-4e83-8e05-43ba474db2f5-300x300.png 300w, ./wp-content/uploads/2026/11/ebb98ade-0b11-4e83-8e05-43ba474db2f5-150x150.png 150w" width="500">															</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-67fed560 digoer-native-container partner-carousel-controls e-con-full e-flex e-con e-parent" data-id="67fed560" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-3ec1d1c2 elementor-widget elementor-widget-button" data-id="3ec1d1c2" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+										<a aria-label="Previous partner logos" class="elementor-button elementor-button-link elementor-size-sm digoer-partner-previous" href="#">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">←</span>
+					</span>
+					</a>
+								</div>
+				<div class="elementor-element elementor-element-37391bb6 elementor-widget elementor-widget-heading" data-id="37391bb6" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default">01 / 09</span>				</div>
+				<div class="elementor-element elementor-element-ef0a9150 elementor-widget elementor-widget-button" data-id="ef0a9150" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+										<a aria-label="Next partner logos" class="elementor-button elementor-button-link elementor-size-sm digoer-partner-next" href="#">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">→</span>
+					</span>
+					</a>
+								</div>
+				</div>
+				</div>
+				</div>
+				</section>
+		<section class="elementor-element elementor-element-da0a7786 digoer-native-container section intro e-con-full e-flex e-con e-parent" data-id="da0a7786" data-element_type="container" data-e-type="container" id="about">
+		<div class="elementor-element elementor-element-62000fad digoer-native-container section-title e-con-full e-flex e-con e-parent" data-id="62000fad" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-c240daec elementor-widget elementor-widget-heading" data-id="c240daec" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default eyebrow">GET TO KNOW DIGOER</span>				</div>
+				<div class="elementor-element elementor-element-7f9899db elementor-widget elementor-widget-heading" data-id="7f9899db" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">A passionate team of digital experts combining creativity and technical expertise.</h2>				</div>
+				</div>
+		<div class="elementor-element elementor-element-197fd731 digoer-native-container split-detail e-con-full e-flex e-con e-parent" data-id="197fd731" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-5b13e653 elementor-widget elementor-widget-text-editor" data-id="5b13e653" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>With over 6+ years of experience, we create tailored digital solutions around each business’s unique needs and goals.</p>								</div>
+				<div class="elementor-element elementor-element-5e788b62 elementor-widget elementor-widget-button" data-id="5e788b62" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+										<a class="elementor-button elementor-button-link elementor-size-sm digoer-native-link" href="./about/">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">More about Digoer ↗</span>
+					</span>
+					</a>
+								</div>
+				</div>
+				</section>
+		<section class="elementor-element elementor-element-7c199615 digoer-native-container section mist e-con-full e-flex e-con e-parent" data-id="7c199615" data-element_type="container" data-e-type="container" id="services">
+		<div class="elementor-element elementor-element-68c07c96 digoer-native-container section-title e-con-full e-flex e-con e-parent" data-id="68c07c96" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-ee80aaa3 elementor-widget elementor-widget-heading" data-id="ee80aaa3" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default eyebrow">OUR SERVICES</span>				</div>
+				<div class="elementor-element elementor-element-d924562c elementor-widget elementor-widget-heading" data-id="d924562c" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Digital solutions for every stage of your growth.</h2>				</div>
+				</div>
+		<div class="elementor-element elementor-element-e36febf9 digoer-native-container card-grid service-grid compact e-con-full e-flex e-con e-parent" data-id="e36febf9" data-element_type="container" data-e-type="container">
+		<article class="elementor-element elementor-element-68e15f63 digoer-native-container card service-card e-con-full e-flex e-con e-parent" data-id="68e15f63" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-a1a24493 elementor-widget elementor-widget-heading" data-id="a1a24493" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default card-index">01</span>				</div>
+				<div class="elementor-element elementor-element-dab87b87 elementor-widget elementor-widget-heading" data-id="dab87b87" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">WordPress Development</h3>				</div>
+				<div class="elementor-element elementor-element-0b5d34ca elementor-widget elementor-widget-text-editor" data-id="0b5d34ca" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Custom websites designed for clear journeys, easy management and reliable performance.</p>								</div>
+				</article>
+		<article class="elementor-element elementor-element-a941632a digoer-native-container card service-card card-dark e-con-full e-flex e-con e-parent" data-id="a941632a" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-038636d4 elementor-widget elementor-widget-heading" data-id="038636d4" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default card-index">02</span>				</div>
+				<div class="elementor-element elementor-element-fa43c5a2 elementor-widget elementor-widget-heading" data-id="fa43c5a2" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">Shopify Development</h3>				</div>
+				<div class="elementor-element elementor-element-1e69da9d elementor-widget elementor-widget-text-editor" data-id="1e69da9d" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>E-commerce storefronts shaped around product discovery, customer experience and conversion.</p>								</div>
+				</article>
+		<article class="elementor-element elementor-element-a88aff4a digoer-native-container card service-card e-con-full e-flex e-con e-parent" data-id="a88aff4a" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-f347827e elementor-widget elementor-widget-heading" data-id="f347827e" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default card-index">03</span>				</div>
+				<div class="elementor-element elementor-element-1fc218db elementor-widget elementor-widget-heading" data-id="1fc218db" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">Digital Marketing</h3>				</div>
+				<div class="elementor-element elementor-element-b07ff1e1 elementor-widget elementor-widget-text-editor" data-id="b07ff1e1" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Campaign planning and channel execution to help your brand reach the right people.</p>								</div>
+				</article>
+		<article class="elementor-element elementor-element-61292a5d digoer-native-container card service-card e-con-full e-flex e-con e-parent" data-id="61292a5d" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-8392471a elementor-widget elementor-widget-heading" data-id="8392471a" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default card-index">04</span>				</div>
+				<div class="elementor-element elementor-element-c89e6df5 elementor-widget elementor-widget-heading" data-id="c89e6df5" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">Graphics Design</h3>				</div>
+				<div class="elementor-element elementor-element-d759d921 elementor-widget elementor-widget-text-editor" data-id="d759d921" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Consistent visual assets that communicate your brand clearly across digital touchpoints.</p>								</div>
+				</article>
+		<article class="elementor-element elementor-element-1edde61d digoer-native-container card service-card card-dark e-con-full e-flex e-con e-parent" data-id="1edde61d" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-f40e077c elementor-widget elementor-widget-heading" data-id="f40e077c" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default card-index">05</span>				</div>
+				<div class="elementor-element elementor-element-943a63b7 elementor-widget elementor-widget-heading" data-id="943a63b7" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">Email Marketing</h3>				</div>
+				<div class="elementor-element elementor-element-9c2a8b71 elementor-widget elementor-widget-text-editor" data-id="9c2a8b71" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Useful communication that supports customer relationships and retention.</p>								</div>
+				</article>
+		<article class="elementor-element elementor-element-7f503574 digoer-native-container card service-card e-con-full e-flex e-con e-parent" data-id="7f503574" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-43b9922b elementor-widget elementor-widget-heading" data-id="43b9922b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default card-index">06</span>				</div>
+				<div class="elementor-element elementor-element-571a3612 elementor-widget elementor-widget-heading" data-id="571a3612" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">Cyber Security</h3>				</div>
+				<div class="elementor-element elementor-element-35f8e971 elementor-widget elementor-widget-text-editor" data-id="35f8e971" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Security-minded setup and practical safeguards for your digital presence.</p>								</div>
+				</article>
+				</div>
+				</section>
+		<section class="elementor-element elementor-element-f1a4123a digoer-native-container section dark e-con-full e-flex e-con e-parent" data-id="f1a4123a" data-element_type="container" data-e-type="container" id="portfolio">
+		<div class="elementor-element elementor-element-347c935e e-con-full digoer-native-container section-heading-row e-flex e-con e-parent" data-id="347c935e" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-ce2597f4 digoer-native-container section-title e-con-full e-flex e-con e-parent" data-id="ce2597f4" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-cda7adf4 elementor-widget elementor-widget-heading" data-id="cda7adf4" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default eyebrow">SELECTED CASE STUDIES</span>				</div>
+				<div class="elementor-element elementor-element-b957a89d elementor-widget elementor-widget-heading" data-id="b957a89d" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">A closer look at the work we create.</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-c8003ca8 digoer-native-leaf text-link digoer-native-link elementor-widget elementor-widget-button" data-id="c8003ca8" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+										<a class="elementor-button elementor-button-link elementor-size-sm text-link digoer-native-link" href="./portfolio/">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">View all projects ↗</span>
+					</span>
+					</a>
+								</div>
+				</div>
+				<div class="elementor-element elementor-element-be9c5868 elementor-widget elementor-widget-digoer_portfolio" data-id="be9c5868" data-element_type="widget" data-e-type="widget" data-widget_type="digoer_portfolio.default">
+				<div class="elementor-widget-container">
+					<div class="project-grid"><article class="project-card" data-digoer-categories="web-development"><div class="project-visual"><img loading="lazy" decoding="async" width="1024" height="1024" src="./wp-content/uploads/2026/11/8ca8ce58-4b92-44f1-ba34-6added80b792.jpg" class="project-image" alt="Austria Govt Website" srcset="./wp-content/uploads/2026/11/8ca8ce58-4b92-44f1-ba34-6added80b792.jpg 1025w, ./wp-content/uploads/2026/11/8ca8ce58-4b92-44f1-ba34-6added80b792-300x300.jpg 300w, ./wp-content/uploads/2026/11/8ca8ce58-4b92-44f1-ba34-6added80b792-150x150.jpg 150w, ./wp-content/uploads/2026/11/8ca8ce58-4b92-44f1-ba34-6added80b792-768x768.jpg 768w" sizes="(max-width: 1024px) 100vw, 1024px" /></div><span class="card-index">PUBLIC SECTOR · WEBSITE</span><h3><a class="project-title-link" href="./portfolio/austria-government/">Austria Govt Website <span class="digoer-link-arrow" aria-hidden="true">↗</span></a></h3><div class="project-description-rich"><p>A public-sector web experience designed around clear information architecture and accessible content presentation.</p>
+</div></article><article class="project-card" data-digoer-categories="e-commerce"><div class="project-visual"><img loading="lazy" decoding="async" width="1024" height="1024" src="./wp-content/uploads/2026/11/45c03b17-67a6-40b8-867b-c5e54671c383.jpg" class="project-image" alt="Costheta Fashions" srcset="./wp-content/uploads/2026/11/45c03b17-67a6-40b8-867b-c5e54671c383.jpg 1025w, ./wp-content/uploads/2026/11/45c03b17-67a6-40b8-867b-c5e54671c383-300x300.jpg 300w, ./wp-content/uploads/2026/11/45c03b17-67a6-40b8-867b-c5e54671c383-150x150.jpg 150w, ./wp-content/uploads/2026/11/45c03b17-67a6-40b8-867b-c5e54671c383-768x768.jpg 768w" sizes="(max-width: 1024px) 100vw, 1024px" /></div><span class="card-index">ECOMMERCE · FASHION</span><h3><a class="project-title-link" href="./portfolio/costheta-fashions/">Costheta Fashions <span class="digoer-link-arrow" aria-hidden="true">↗</span></a></h3><div class="project-description-rich"><p>A fashion commerce experience focused on product discovery, confident browsing and a smooth shopping journey.</p>
+</div></article><article class="project-card project-wide" data-digoer-categories="3d-creative"><div class="project-visual"><img loading="lazy" decoding="async" width="1024" height="1023" src="./wp-content/uploads/2026/11/dfd31a9b-ea24-42ba-9ef3-0d9cfe3733d6.webp" class="project-image" alt="Architectural &amp; 3D Visualization" srcset="./wp-content/uploads/2026/11/dfd31a9b-ea24-42ba-9ef3-0d9cfe3733d6.webp 1025w, ./wp-content/uploads/2026/11/dfd31a9b-ea24-42ba-9ef3-0d9cfe3733d6-300x300.webp 300w, ./wp-content/uploads/2026/11/dfd31a9b-ea24-42ba-9ef3-0d9cfe3733d6-150x150.webp 150w, ./wp-content/uploads/2026/11/dfd31a9b-ea24-42ba-9ef3-0d9cfe3733d6-768x767.webp 768w" sizes="(max-width: 1024px) 100vw, 1024px" /></div><span class="card-index">3D &amp; CREATIVE</span><h3><a class="project-title-link" href="./portfolio/architectural-visualization/">Architectural &#038; 3D Visualization <span class="digoer-link-arrow" aria-hidden="true">↗</span></a></h3><div class="project-description-rich"><p>Architectural visualization work that brings spatial concepts and design intent into a clear visual story.</p>
+</div></article></div>				</div>
+				</div>
+				</section>
+		<section class="elementor-element elementor-element-08631d52 digoer-native-container section e-con-full e-flex e-con e-parent" data-id="08631d52" data-element_type="container" data-e-type="container" id="process">
+		<div class="elementor-element elementor-element-19e46b48 digoer-native-container section-title e-con-full e-flex e-con e-parent" data-id="19e46b48" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-990136b2 elementor-widget elementor-widget-heading" data-id="990136b2" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default eyebrow">OUR WORKING PROCESS</span>				</div>
+				<div class="elementor-element elementor-element-e2e1192b elementor-widget elementor-widget-heading" data-id="e2e1192b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">A clear process from challenge to solution.</h2>				</div>
+				</div>
+		<div class="elementor-element elementor-element-f0ad3f9b digoer-native-container card-grid four e-con-full e-flex e-con e-parent" data-id="f0ad3f9b" data-element_type="container" data-e-type="container">
+		<article class="elementor-element elementor-element-a28f7cdf digoer-native-container card e-con-full e-flex e-con e-parent" data-id="a28f7cdf" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-e86f8300 elementor-widget elementor-widget-heading" data-id="e86f8300" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default card-index">01</span>				</div>
+				<div class="elementor-element elementor-element-a3baf49e elementor-widget elementor-widget-heading" data-id="a3baf49e" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">Problem Analysis</h3>				</div>
+				<div class="elementor-element elementor-element-813e84fe elementor-widget elementor-widget-text-editor" data-id="813e84fe" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>We understand the challenge and identify the areas that need attention.</p>								</div>
+				</article>
+		<article class="elementor-element elementor-element-7b458da0 digoer-native-container card e-con-full e-flex e-con e-parent" data-id="7b458da0" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-f7cc7e16 elementor-widget elementor-widget-heading" data-id="f7cc7e16" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default card-index">02</span>				</div>
+				<div class="elementor-element elementor-element-dd98fdf9 elementor-widget elementor-widget-heading" data-id="dd98fdf9" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">Find Solutions</h3>				</div>
+				<div class="elementor-element elementor-element-ee6e265f elementor-widget elementor-widget-text-editor" data-id="ee6e265f" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>We develop tailored solutions aligned with your goals.</p>								</div>
+				</article>
+		<article class="elementor-element elementor-element-cb0fc8bd digoer-native-container card e-con-full e-flex e-con e-parent" data-id="cb0fc8bd" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-90a8c78c elementor-widget elementor-widget-heading" data-id="90a8c78c" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default card-index">03</span>				</div>
+				<div class="elementor-element elementor-element-5cc6910e elementor-widget elementor-widget-heading" data-id="5cc6910e" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">Build &amp; Develop</h3>				</div>
+				<div class="elementor-element elementor-element-f9e03ab8 elementor-widget elementor-widget-text-editor" data-id="f9e03ab8" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>We bring the solution to life through thoughtful design and development.</p>								</div>
+				</article>
+		<article class="elementor-element elementor-element-d59a8a9a digoer-native-container card e-con-full e-flex e-con e-parent" data-id="d59a8a9a" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-0ad0e11e elementor-widget elementor-widget-heading" data-id="0ad0e11e" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default card-index">04</span>				</div>
+				<div class="elementor-element elementor-element-4dcfa019 elementor-widget elementor-widget-heading" data-id="4dcfa019" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">Launch &amp; Improve</h3>				</div>
+				<div class="elementor-element elementor-element-97ef36ff elementor-widget elementor-widget-text-editor" data-id="97ef36ff" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>We review, refine and help the experience move forward.</p>								</div>
+				</article>
+				</div>
+				</section>
+		<section class="elementor-element elementor-element-7ed8b8c6 digoer-native-container section dark outcomes e-con-full e-flex e-con e-parent" data-id="7ed8b8c6" data-element_type="container" data-e-type="container" id="capabilities">
+		<div class="elementor-element elementor-element-06751a31 digoer-native-container section-title e-con-full e-flex e-con e-parent" data-id="06751a31" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-af56c912 elementor-widget elementor-widget-heading" data-id="af56c912" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default eyebrow">OUR CAPABILITIES</span>				</div>
+				<div class="elementor-element elementor-element-2c9cf038 elementor-widget elementor-widget-heading" data-id="2c9cf038" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Connected digital services, shaped around your business goals.</h2>				</div>
+				</div>
+		<div class="elementor-element elementor-element-c0d4a853 digoer-native-container card-grid e-con-full e-flex e-con e-parent" data-id="c0d4a853" data-element_type="container" data-e-type="container">
+		<article class="elementor-element elementor-element-e2a111b0 digoer-native-container card card-dark e-con-full e-flex e-con e-parent" data-id="e2a111b0" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-1e49e884 elementor-widget elementor-widget-heading" data-id="1e49e884" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default card-index">01</span>				</div>
+				<div class="elementor-element elementor-element-4c3ace81 elementor-widget elementor-widget-heading" data-id="4c3ace81" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">Clearer experiences</h3>				</div>
+				<div class="elementor-element elementor-element-d36013a4 elementor-widget elementor-widget-text-editor" data-id="d36013a4" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Simple journeys, useful content and purposeful calls to action.</p>								</div>
+				</article>
+		<article class="elementor-element elementor-element-cf5ba1ce digoer-native-container card card-dark e-con-full e-flex e-con e-parent" data-id="cf5ba1ce" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-35baf74d elementor-widget elementor-widget-heading" data-id="35baf74d" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default card-index">02</span>				</div>
+				<div class="elementor-element elementor-element-735484b8 elementor-widget elementor-widget-heading" data-id="735484b8" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">Stronger foundations</h3>				</div>
+				<div class="elementor-element elementor-element-3409747e elementor-widget elementor-widget-text-editor" data-id="3409747e" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Thoughtful structure, accessibility and performance-minded decisions.</p>								</div>
+				</article>
+		<article class="elementor-element elementor-element-5689764d digoer-native-container card card-dark e-con-full e-flex e-con e-parent" data-id="5689764d" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-2d03d909 elementor-widget elementor-widget-heading" data-id="2d03d909" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default card-index">03</span>				</div>
+				<div class="elementor-element elementor-element-4102060a elementor-widget elementor-widget-heading" data-id="4102060a" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">Room to grow</h3>				</div>
+				<div class="elementor-element elementor-element-f46a573a elementor-widget elementor-widget-text-editor" data-id="f46a573a" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Flexible design and technology that can evolve with the business.</p>								</div>
+				</article>
+				</div>
+				</section>
+		<section class="elementor-element elementor-element-403db57e digoer-native-container section reviews-section e-con-full e-flex e-con e-parent" data-id="403db57e" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-3ad4e85c digoer-native-container reviews-heading e-con-full e-flex e-con e-parent" data-id="3ad4e85c" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-1ea0d396 digoer-native-container section-title e-con-full e-flex e-con e-parent" data-id="1ea0d396" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-340ce25e elementor-widget elementor-widget-heading" data-id="340ce25e" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default eyebrow">CLIENT FEEDBACK</span>				</div>
+				<div class="elementor-element elementor-element-3979bef3 elementor-widget elementor-widget-heading" data-id="3979bef3" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Good work, clearly appreciated.</h2>				</div>
+				<div class="elementor-element elementor-element-123f93c3 elementor-widget elementor-widget-text-editor" data-id="123f93c3" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>A couple of notes shared by Digoer clients.</p>								</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-328fb0da elementor-widget elementor-widget-digoer_review_carousel" data-id="328fb0da" data-element_type="widget" data-e-type="widget" data-widget_type="digoer_review_carousel.default">
+				<div class="elementor-widget-container">
+					<div class="digoer-review-list"><div class="review-controls"><button type="button" data-digoer-review="-1" aria-label="Previous review">←</button><button type="button" data-digoer-review="1" aria-label="Next review">→</button></div><figure class="review-card"><span class="eyebrow">CLIENT NOTE 01</span><blockquote><div class="review-quote-rich"><p>Great job! The guys made the site exactly as we wanted.</p>
+</div></blockquote><figcaption><strong>Vitali B.</strong><span>Owner, Albania All</span><a class="review-detail-link" href="./reviews/vitali-b/">Read this review ↗</a></figcaption></figure><figure class="review-card" hidden><span class="eyebrow">CLIENT NOTE 02</span><blockquote><div class="review-quote-rich"><p>Digoer has perfectly done his job.</p>
+</div></blockquote><figcaption><strong>Mamun A.</strong><span>Owner, Okdeals</span><a class="review-detail-link" href="https://digoer.com/reviews/mamun-a/">Read this review ↗</a></figcaption></figure></div>				</div>
+				</div>
+				</section>
+		<section class="elementor-element elementor-element-f5b740da digoer-native-container cta e-con-full e-flex e-con e-parent" data-id="f5b740da" data-element_type="container" data-e-type="container" id="contact">
+		<div class="elementor-element elementor-element-9132ea19 digoer-native-container e-con-full e-flex e-con e-parent" data-id="9132ea19" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-dd314567 elementor-widget elementor-widget-heading" data-id="dd314567" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default eyebrow">LET’S BUILD SOMETHING USEFUL</span>				</div>
+				<div class="elementor-element elementor-element-30063960 elementor-widget elementor-widget-heading" data-id="30063960" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Your next chapter starts with a good conversation.</h2>				</div>
+				</div>
+		<div class="elementor-element elementor-element-1156beaa digoer-native-container e-con-full e-flex e-con e-parent" data-id="1156beaa" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-8e9d1db9 elementor-widget elementor-widget-text-editor" data-id="8e9d1db9" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Tell us what you are working toward. We will help you explore the right next step.</p>								</div>
+				<div class="elementor-element elementor-element-365dcfe7 elementor-widget elementor-widget-button" data-id="365dcfe7" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+										<a class="elementor-button elementor-button-link elementor-size-sm button digoer-native-link" href="./start-project/">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Start a project ↗</span>
+					</span>
+					</a>
+								</div>
+				</div>
+				</section>
+		<section class="elementor-element elementor-element-0d9412ac digoer-native-container section blog-preview-section e-con-full e-flex e-con e-parent" data-id="0d9412ac" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-4bd7edaa digoer-native-container section-heading-row e-con-full e-flex e-con e-parent" data-id="4bd7edaa" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-6f621528 digoer-native-container section-title e-con-full e-flex e-con e-parent" data-id="6f621528" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-7653b9ec elementor-widget elementor-widget-heading" data-id="7653b9ec" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default eyebrow">FROM THE JOURNAL</span>				</div>
+				<div class="elementor-element elementor-element-8620cb27 elementor-widget elementor-widget-heading" data-id="8620cb27" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Ideas for your next digital move.</h2>				</div>
+				<div class="elementor-element elementor-element-79d8fa32 elementor-widget elementor-widget-text-editor" data-id="79d8fa32" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Practical notes on design, e-commerce, and looking after your website.</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-24417042 elementor-widget elementor-widget-button" data-id="24417042" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+										<a class="elementor-button elementor-button-link elementor-size-sm text-link digoer-native-link" href="./blog/">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Explore all articles ↗</span>
+					</span>
+					</a>
+								</div>
+				</div>
+				<div class="elementor-element elementor-element-f7f92216 elementor-widget elementor-widget-digoer_journal_grid" data-id="f7f92216" data-element_type="widget" data-e-type="widget" data-widget_type="digoer_journal_grid.default">
+				<div class="elementor-widget-container">
+					<div class="blog-grid"><article class="blog-card" data-digoer-categories="design"><a class="blog-cover blog-cover-0 has-cover-image" aria-label="Read What is Graphic Design? A Comprehensive Guide" href="./blog/graphic-design-that-works/"><img loading="lazy" decoding="async" width="1024" height="576" src="./wp-content/uploads/2026/11/f33f2680-7854-4b49-bdea-d0d7cfea3627-1024x576.jpg" class="blog-cover-image wp-post-image" alt="Graphic design illustration showing a silhouetted figure against a full moon" srcset="./wp-content/uploads/2026/11/f33f2680-7854-4b49-bdea-d0d7cfea3627-1024x576.jpg 1024w, ./wp-content/uploads/2026/11/f33f2680-7854-4b49-bdea-d0d7cfea3627-300x169.jpg 300w, ./wp-content/uploads/2026/11/f33f2680-7854-4b49-bdea-d0d7cfea3627-768x432.jpg 768w, ./wp-content/uploads/2026/11/f33f2680-7854-4b49-bdea-d0d7cfea3627-1536x864.jpg 1536w, ./wp-content/uploads/2026/11/f33f2680-7854-4b49-bdea-d0d7cfea3627-2048x1152.jpg 2048w" sizes="(max-width: 1024px) 100vw, 1024px" /><span>Design</span></a><div class="blog-card-body"><div class="blog-meta"><span>02 Nov</span><span>2 min read</span></div><h3><a href="./blog/graphic-design-that-works/">What is Graphic Design? A Comprehensive Guide</a></h3><div class="blog-excerpt-rich"><p>A clear look at how visual choices help a brand communicate, build recognition, and make information easier to understand.</p></div><a class="text-link" href="./blog/graphic-design-that-works/">Read article <span class="digoer-link-arrow" aria-hidden="true">↗</span></a></div></article><article class="blog-card" data-digoer-categories="e-commerce"><a class="blog-cover blog-cover-1 has-cover-image" aria-label="Read Shopify or WordPress: Which Fits Your Online Store?" href="./blog/shopify-or-wordpress-for-your-store/"><img loading="lazy" decoding="async" width="1024" height="576" src="./wp-content/uploads/2026/11/journal-platforms-1024x576.png" class="blog-cover-image wp-post-image" alt="Illustration comparing two online storefront layouts" srcset="./wp-content/uploads/2026/11/journal-platforms-1024x576.png 1024w, ./wp-content/uploads/2026/11/journal-platforms-300x169.png 300w, ./wp-content/uploads/2026/11/journal-platforms-768x432.png 768w, ./wp-content/uploads/2026/11/journal-platforms.png 1200w" sizes="(max-width: 1024px) 100vw, 1024px" /><span>E-commerce</span></a><div class="blog-card-body"><div class="blog-meta"><span>14 Sep</span><span>2 min read</span></div><h3><a href="./blog/shopify-or-wordpress-for-your-store/">Shopify or WordPress: Which Fits Your Online Store?</a></h3><div class="blog-excerpt-rich"><p>A practical way to compare the two platforms by looking at your team, workflow, content needs, and plans for growth.</p></div><a class="text-link" href="./blog/shopify-or-wordpress-for-your-store/">Read article <span class="digoer-link-arrow" aria-hidden="true">↗</span></a></div></article><article class="blog-card" data-digoer-categories="website-care"><a class="blog-cover blog-cover-2 has-cover-image" aria-label="Read A Practical Guide to Website Backups" href="./blog/website-backup-basics/"><img loading="lazy" decoding="async" width="1024" height="576" src="./wp-content/uploads/2026/11/journal-backups-1024x576.png" class="blog-cover-image wp-post-image" alt="Illustration of a website backup and a verified restore" srcset="./wp-content/uploads/2026/11/journal-backups-1024x576.png 1024w, ./wp-content/uploads/2026/11/journal-backups-300x169.png 300w, ./wp-content/uploads/2026/11/journal-backups-768x432.png 768w, ./wp-content/uploads/2026/11/journal-backups.png 1200w" sizes="(max-width: 1024px) 100vw, 1024px" /><span>Website care</span></a><div class="blog-card-body"><div class="blog-meta"><span>20 May</span><span>2 min read</span></div><h3><a href="./blog/website-backup-basics/">A Practical Guide to Website Backups</a></h3><div class="blog-excerpt-rich"><p>What to include in a backup routine, how to store copies safely, and why a restore check belongs in the plan.</p></div><a class="text-link" href="./blog/website-backup-basics/">Read article <span class="digoer-link-arrow" aria-hidden="true">↗</span></a></div></article></div>				</div>
+				</div>
+				</section>
+				</div>
+		                </div>
+<style>.elementor-68 .elementor-element.elementor-element-250ef7a6{--display:flex;}.elementor-68 .elementor-element.elementor-element-d3f95b53{--display:flex;}.elementor-widget-heading .elementor-heading-title{font-family:var( --e-global-typography-primary-font-family ), Sans-serif;font-weight:var( --e-global-typography-primary-font-weight );color:var( --e-global-color-primary );}.elementor-68 .elementor-element.elementor-element-d3ba72a1 .elementor-heading-title{color:var( --e-global-color-d19a002 );}.elementor-widget-text-editor{font-family:var( --e-global-typography-text-font-family ), Sans-serif;font-weight:var( --e-global-typography-text-font-weight );color:var( --e-global-color-text );}.elementor-widget-text-editor.elementor-drop-cap-view-stacked .elementor-drop-cap{background-color:var( --e-global-color-primary );}.elementor-widget-text-editor.elementor-drop-cap-view-framed .elementor-drop-cap, .elementor-widget-text-editor.elementor-drop-cap-view-default .elementor-drop-cap{color:var( --e-global-color-primary );border-color:var( --e-global-color-primary );}.elementor-68 .elementor-element.elementor-element-cf6c623d{--display:flex;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-68 .elementor-element.elementor-element-cb33ab3e{--grid-template-columns:repeat(0, auto);text-align:left;--icon-size:15px;--grid-column-gap:5px;--grid-row-gap:0px;}.elementor-68 .elementor-element.elementor-element-cb33ab3e .elementor-social-icon{background-color:#343e34;--icon-padding:0.6em;}.elementor-68 .elementor-element.elementor-element-cb33ab3e .elementor-social-icon i{color:#fffdf2;}.elementor-68 .elementor-element.elementor-element-cb33ab3e .elementor-social-icon svg{fill:#fffdf2;}.elementor-68 .elementor-element.elementor-element-72524898{--display:flex;}.elementor-widget-icon-list .elementor-icon-list-item:not(:last-child):after{border-color:var( --e-global-color-text );}.elementor-widget-icon-list .elementor-icon-list-icon i{color:var( --e-global-color-primary );}.elementor-widget-icon-list .elementor-icon-list-icon svg{fill:var( --e-global-color-primary );}.elementor-widget-icon-list .elementor-icon-list-item > .elementor-icon-list-text, .elementor-widget-icon-list .elementor-icon-list-item > a{font-family:var( --e-global-typography-text-font-family ), Sans-serif;font-weight:var( --e-global-typography-text-font-weight );}.elementor-widget-icon-list .elementor-icon-list-text{color:var( --e-global-color-secondary );}.elementor-68 .elementor-element.elementor-element-95de9db1 .elementor-icon-list-icon i{transition:color 0.3s;}.elementor-68 .elementor-element.elementor-element-95de9db1 .elementor-icon-list-icon svg{transition:fill 0.3s;}.elementor-68 .elementor-element.elementor-element-95de9db1{--e-icon-list-icon-size:14px;--icon-vertical-offset:0px;}.elementor-68 .elementor-element.elementor-element-95de9db1 .elementor-icon-list-text{transition:color 0.3s;}.elementor-68 .elementor-element.elementor-element-7eafaf2a{--display:flex;}.elementor-68 .elementor-element.elementor-element-1335e394 .elementor-icon-list-icon i{transition:color 0.3s;}.elementor-68 .elementor-element.elementor-element-1335e394 .elementor-icon-list-icon svg{transition:fill 0.3s;}.elementor-68 .elementor-element.elementor-element-1335e394{--e-icon-list-icon-size:14px;--icon-vertical-offset:0px;}.elementor-68 .elementor-element.elementor-element-1335e394 .elementor-icon-list-text{transition:color 0.3s;}.elementor-68 .elementor-element.elementor-element-89ce38f8{--display:flex;}.elementor-68 .elementor-element.elementor-element-60178c92 .elementor-icon-list-icon i{transition:color 0.3s;}.elementor-68 .elementor-element.elementor-element-60178c92 .elementor-icon-list-icon svg{transition:fill 0.3s;}.elementor-68 .elementor-element.elementor-element-60178c92{--e-icon-list-icon-size:14px;--icon-vertical-offset:0px;}.elementor-68 .elementor-element.elementor-element-60178c92 .elementor-icon-list-text{transition:color 0.3s;}</style>		<div data-elementor-type="section" data-elementor-id="68" class="elementor elementor-68">
+				<footer class="elementor-element elementor-element-250ef7a6 e-con-full footer digoer-native-footer digoer-shell-container e-flex e-con e-parent" data-id="250ef7a6" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-d3f95b53 e-con-full digoer-footer-brand-column e-flex e-con e-child" data-id="d3f95b53" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-d3ba72a1 digoer-footer-brand elementor-widget elementor-widget-heading" data-id="d3ba72a1" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default"><a href="./">digoer.</a></span>				</div>
+				<div class="elementor-element elementor-element-85259bf9 elementor-widget elementor-widget-text-editor" data-id="85259bf9" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Digital strategy. Creative execution. Technology built for growth.</p>								</div>
+		<div class="elementor-element elementor-element-cf6c623d e-con-full digoer-footer-social e-flex e-con e-child" data-id="cf6c623d" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-f930545e elementor-widget elementor-widget-heading" data-id="f930545e" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Find us</h2>				</div>
+				<div class="elementor-element elementor-element-cb33ab3e e-grid-align-left elementor-shape-circle digoer-footer-social-icons elementor-grid-0 elementor-widget elementor-widget-social-icons" data-id="cb33ab3e" data-element_type="widget" data-e-type="widget" data-widget_type="social-icons.default">
+							<div class="elementor-social-icons-wrapper elementor-grid" role="list">
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-linkedin elementor-repeater-item-ac9ffab" href="https://www.linkedin.com/company/digoer/" target="_blank">
+						<span class="elementor-screen-only">Linkedin</span>
+						<svg aria-hidden="true" class="e-font-icon-svg e-fab-linkedin" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"></path></svg>					</a>
+				</span>
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-facebook elementor-repeater-item-0f02ff1" href="https://www.facebook.com/digoer.pro" target="_blank">
+						<span class="elementor-screen-only">Facebook</span>
+						<svg aria-hidden="true" class="e-font-icon-svg e-fab-facebook" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z"></path></svg>					</a>
+				</span>
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-repeater-item-e77549c" href="https://www.instagram.com/digoer.pro" target="_blank">
+						<span class="elementor-screen-only">Instagram</span>
+						<svg aria-hidden="true" class="e-font-icon-svg e-fab-instagram" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg>					</a>
+				</span>
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-youtube elementor-repeater-item-e603297" href="https://www.youtube.com/@Digoer" target="_blank">
+						<span class="elementor-screen-only">Youtube</span>
+						<svg aria-hidden="true" class="e-font-icon-svg e-fab-youtube" viewBox="0 0 576 512" xmlns="http://www.w3.org/2000/svg"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"></path></svg>					</a>
+				</span>
+					</div>
+						</div>
+				</div>
+				</div>
+		<nav class="elementor-element elementor-element-72524898 e-con-full digoer-footer-links e-flex e-con e-child" data-id="72524898" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-c1899cd0 elementor-widget elementor-widget-heading" data-id="c1899cd0" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Explore</h2>				</div>
+				<div class="elementor-element elementor-element-95de9db1 digoer-wordpress-footer-menu elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="95de9db1" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<a href="./about/">
 
-  <section class="partners-strip reveal" aria-label="Trusted by our partners">
-    <div class="wrap">
-      <div class="shelf-head" style="margin-bottom:14px;">
-        <div><div class="kicker">BUILT ON PARTNERSHIP</div><h2 style="font-size:22px;">Trusted by our partners</h2></div>
-        <div class="partner-controls">
-          <span id="brandCounter" class="mono tabular" style="font-size:12px;color:var(--muted);">01 / 09</span>
-          <button id="brandPrev" class="ctrl-btn" type="button">&larr;</button>
-          <button id="brandNext" class="ctrl-btn" type="button">&rarr;</button>
-          <button id="brandAutoBtn" class="ctrl-btn" type="button">&#10074;&#10074; Auto</button>
+											<span class="elementor-icon-list-text">About us</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="./services/">
+
+											<span class="elementor-icon-list-text">Services</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="./portfolio/">
+
+											<span class="elementor-icon-list-text">Portfolio</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="./blog/">
+
+											<span class="elementor-icon-list-text">Blog &amp; insights</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="./contact/">
+
+											<span class="elementor-icon-list-text">Contact</span>
+											</a>
+									</li>
+						</ul>
+						</div>
+				</nav>
+		<div class="elementor-element elementor-element-7eafaf2a e-con-full digoer-footer-links footer-contact e-flex e-con e-child" data-id="7eafaf2a" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-2c97b5da elementor-widget elementor-widget-heading" data-id="2c97b5da" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Get in touch</h2>				</div>
+				<div class="elementor-element elementor-element-1335e394 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="1335e394" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<a href="mailto:hello@digoer.com">
+
+											<span class="elementor-icon-list-text">hello@digoer.com</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="tel:+37060035026">
+
+											<span class="elementor-icon-list-text">+370 600 35026</span>
+											</a>
+									</li>
+						</ul>
+						</div>
+				</div>
+		<div class="elementor-element elementor-element-89ce38f8 e-con-full digoer-footer-bottom e-flex e-con e-child" data-id="89ce38f8" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-7a193763 elementor-widget elementor-widget-text-editor" data-id="7a193763" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>© Digoer. All rights reserved.</p>								</div>
+				<div class="elementor-element elementor-element-60178c92 elementor-icon-list--layout-inline digoer-footer-legal elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="60178c92" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items elementor-inline-items">
+							<li class="elementor-icon-list-item elementor-inline-item">
+											<a href="./privacy-policy/">
+
+											<span class="elementor-icon-list-text">Privacy Policy</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item elementor-inline-item">
+											<a href="./terms-and-conditions/">
+
+											<span class="elementor-icon-list-text">Terms &amp; Conditions</span>
+											</a>
+									</li>
+						</ul>
+						</div>
+				</div>
+				</footer>
+				</div>
+		<dialog class="digoer-privacy-dialog" id="digoer-privacy-dialog" aria-labelledby="digoer-privacy-title" aria-describedby="digoer-privacy-summary">
+    <header class="digoer-privacy-heading">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 22S5 19 5 12V5l7-3 7 3v7c0 7-7 10-7 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+        <h2 id="digoer-privacy-title">Privacy settings</h2>
+        <form class="digoer-privacy-dismiss" method="dialog">
+            <button type="submit" aria-label="Close privacy settings">×</button>
+        </form>
+    </header>
+    <p id="digoer-privacy-summary">This site uses browser storage to remember your color theme. Optional analytics and advertising tracking are off in the current configuration.</p>
+    <div class="digoer-privacy-categories">
+        <details>
+            <summary><span>Site operation</span><small>When needed</small></summary>
+            <p>WordPress uses cookies to keep your session active when you sign in.</p>
+        </details>
+        <details>
+            <summary><span>Color theme</span><small>Your choice</small></summary>
+            <p>Choosing a theme saves your preference in this browser until you clear it. Use the button below to remove it.</p>
+        </details>
+        <details>
+            <summary><span>Analytics and advertising</span><small>Off</small></summary>
+            <p>Optional analytics and advertising tracking are disabled in this configuration.</p>
+        </details>
+    </div>
+            <a class="digoer-privacy-policy" href="./privacy-policy/">Privacy policy</a>
+        <form class="digoer-privacy-actions" method="dialog">
+        <button class="digoer-privacy-reset" type="button" data-digoer-reset-theme>Forget saved theme</button>
+        <button class="digoer-privacy-done" type="submit" autofocus>Done</button>
+    </form>
+    <p class="digoer-privacy-status" data-digoer-privacy-status role="status"
+       data-success="Saved theme cleared. The site now follows your system setting."
+       data-error="The site now follows your system setting for this visit. This browser did not let us clear the saved preference."></p>
+</dialog>
+    <section class="digoer-cookie-banner" data-cookie-banner data-analytics-id="G-6SLBY0YYMR" aria-labelledby="digoer-cookie-heading" hidden>
+        <h2 id="digoer-cookie-heading">Your cookie choices</h2>
+        <p>We use essential storage to run the site. With your permission, analytics helps us understand how the site is used.        <a href="./privacy-policy/">Privacy Policy</a></p>
+        <div class="digoer-cookie-actions">
+            <button type="button" data-cookie-open>Preferences</button>
+            <button type="button" data-cookie-choice="reject">Reject optional</button>
+            <button type="button" data-cookie-choice="accept">Accept all</button>
         </div>
-      </div>
-      <div id="partnerViewport" class="kn-viewport"><div id="partnerTrack" class="kn-track"></div></div>
-    </div>
-  </section>
-
-  <section class="wrap home-shelf reveal">
-    <div class="split-editorial">
-      <div>
-        <div class="kicker">GET TO KNOW DIGOER</div>
-        <h2 style="font-family:var(--display);font-size:clamp(25px,2.9vw,34px);font-weight:700;letter-spacing:-0.02em;line-height:1.14;">A passionate team of digital experts combining creativity and technical expertise.</h2>
-      </div>
-      <div style="display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:18px;position:relative;z-index:2;">
-        <p style="font-size:15.5px;color:var(--muted);line-height:1.65;">With over 6+ years of experience, we create tailored digital solutions around each business’s unique needs and goals.</p>
-        <a href="./about/" class="top-cta">More about Digoer <span class="arrow-glide">&nearr;</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="wrap home-shelf reveal">
-    <div class="shelf-head">
-      <div><div class="kicker">OUR SERVICES</div><h2>Digital solutions for every stage of your growth.</h2></div>
-      <div id="srvSeg" class="seg" role="tablist">
-        <button class="is-active" type="button" data-sf="all">All (06)</button>
-        <button type="button" data-sf="build">Web &amp; Store</button>
-        <button type="button" data-sf="growth">Growth &amp; Brand</button>
-        <button type="button" data-sf="care">Security</button>
-      </div>
-    </div>
-    <div id="srvList" class="lrow-wrap">
-    <div class="lrow" data-scat="build">
-      <span class="lrow-n">01</span>
-      <div class="lrow-art art-wp"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M9 14l-2 2 2 2M15 14l2 2-2 2"/></svg></div>
-      <div>
-        <div class="lrow-title">WordPress Development <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span></div>
-        <div class="lrow-desc">Custom websites designed for clear journeys, easy management and reliable performance.</div>
-      </div>
-      <span class="lrow-tag">Web Engineering</span>
-      <a href="./services/" class="lrow-btn">Details &nearr;</a>
-    </div>
-
-    <div class="lrow" data-scat="build">
-      <span class="lrow-n">02</span>
-      <div class="lrow-art art-sh"><svg viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></div>
-      <div>
-        <div class="lrow-title">Shopify Development <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span></div>
-        <div class="lrow-desc">E-commerce storefronts shaped around product discovery, customer experience and conversion.</div>
-      </div>
-      <span class="lrow-tag">E-Commerce</span>
-      <a href="./services/" class="lrow-btn">Details &nearr;</a>
-    </div>
-
-    <div class="lrow" data-scat="growth">
-      <span class="lrow-n">03</span>
-      <div class="lrow-art art-dm"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 7-7"/><path d="M14 8h6v6"/></svg></div>
-      <div>
-        <div class="lrow-title">Digital Marketing <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span></div>
-        <div class="lrow-desc">Campaign planning and channel execution to help your brand reach the right people.</div>
-      </div>
-      <span class="lrow-tag">Growth</span>
-      <a href="./services/" class="lrow-btn">Details &nearr;</a>
-    </div>
-
-    <div class="lrow" data-scat="growth">
-      <span class="lrow-n">04</span>
-      <div class="lrow-art art-gd"><svg viewBox="0 0 24 24"><circle cx="13.5" cy="6.5" r="2.5"/><path d="M4 20l6-9 4 5 3-3 3 7H4Z"/></svg></div>
-      <div>
-        <div class="lrow-title">Graphics Design <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span></div>
-        <div class="lrow-desc">Consistent visual assets that communicate your brand clearly across digital touchpoints.</div>
-      </div>
-      <span class="lrow-tag">Brand &amp; Visuals</span>
-      <a href="./services/" class="lrow-btn">Details &nearr;</a>
-    </div>
-
-    <div class="lrow" data-scat="growth">
-      <span class="lrow-n">05</span>
-      <div class="lrow-art art-em"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
-      <div>
-        <div class="lrow-title">Email Marketing <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span></div>
-        <div class="lrow-desc">Useful communication that supports customer relationships and retention.</div>
-      </div>
-      <span class="lrow-tag">Retention</span>
-      <a href="./services/" class="lrow-btn">Details &nearr;</a>
-    </div>
-
-    <div class="lrow" data-scat="care">
-      <span class="lrow-n">06</span>
-      <div class="lrow-art art-cs"><svg viewBox="0 0 24 24"><path d="M12 3 4 7v5c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V7l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg></div>
-      <div>
-        <div class="lrow-title">Cyber Security <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span></div>
-        <div class="lrow-desc">Security-minded setup and practical safeguards for your digital presence.</div>
-      </div>
-      <span class="lrow-tag">Protection</span>
-      <a href="./services/" class="lrow-btn">Details &nearr;</a>
-    </div></div>
-  </section>
-
-  <section class="wrap home-shelf reveal">
-    <div class="shelf-head">
-      <div><div class="kicker">SELECTED CASE STUDIES</div><h2>A closer look at the work we create.</h2></div>
-      <a href="./portfolio/" class="more-link">View all projects <span class="arrow-glide">&nearr;</span></a>
-    </div>
-    <div class="doors-row">
-      <a href="./portfolio/austria-government/" class="door">
-        <img data-img="p1" alt="Austria Govt Website" />
-        <span class="door-meta">PUBLIC SECTOR &middot; WEBSITE</span>
-        <h3>Austria Govt Website <span class="arrow-glide">&nearr;</span></h3>
-        <p>A public-sector web experience designed around clear information architecture and accessible content presentation.</p>
-      </a>
-      <a href="./portfolio/costheta-fashions/" class="door">
-        <img data-img="p2" alt="Costheta Fashions" />
-        <span class="door-meta">ECOMMERCE &middot; FASHION</span>
-        <h3>Costheta Fashions <span class="arrow-glide">&nearr;</span></h3>
-        <p>A fashion commerce experience focused on product discovery, confident browsing and a smooth shopping journey.</p>
-      </a>
-      <a href="./portfolio/architectural-visualization/" class="door">
-        <img data-img="p3" alt="Architectural &amp; 3D Visualization" />
-        <span class="door-meta">3D &amp; CREATIVE</span>
-        <h3>Architectural &amp; 3D Visualization <span class="arrow-glide">&nearr;</span></h3>
-        <p>Architectural visualization work that brings spatial concepts and design intent into a clear visual story.</p>
-      </a>
-    </div>
-  </section>
-
-  <section class="wrap home-shelf reveal">
-    <div class="shelf-head">
-      <div><div class="kicker">OUR WORKING PROCESS</div><h2>A clear process from challenge to solution.</h2></div>
-      <span id="procStatus" class="mono" style="font-size:12px;color:var(--muted);">Active Stage: 01 / 04</span>
-    </div>
-    <div class="proc-track">
-      <div class="proc-line" aria-hidden="true"></div>
-      <div id="procGrid" class="step-grid-4">
-        <article class="clean-box is-lit">
-          <div style="display:flex;justify-content:space-between;align-items:center;"><div class="emblem-badge"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div><span class="clean-num">01</span></div>
-          <h3>Problem Analysis</h3><p>We understand the challenge and identify the areas that need attention.</p>
-        </article>
-        <article class="clean-box">
-          <div style="display:flex;justify-content:space-between;align-items:center;"><div class="emblem-badge"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.7.6 1 1.3 1 2.3h6c0-1 .3-1.7 1-2.3A7 7 0 0 0 12 2Z"/></svg></div><span class="clean-num">02</span></div>
-          <h3>Find Solutions</h3><p>We develop tailored solutions aligned with your goals.</p>
-        </article>
-        <article class="clean-box">
-          <div style="display:flex;justify-content:space-between;align-items:center;"><div class="emblem-badge"><svg viewBox="0 0 24 24"><path d="m8 6-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></svg></div><span class="clean-num">03</span></div>
-          <h3>Build &amp; Develop</h3><p>We bring the solution to life through thoughtful design and development.</p>
-        </article>
-        <article class="clean-box">
-          <div style="display:flex;justify-content:space-between;align-items:center;"><div class="emblem-badge"><svg viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09Z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2Z"/></svg></div><span class="clean-num">04</span></div>
-          <h3>Launch &amp; Improve</h3><p>We review, refine and help the experience move forward.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="obsidian-band reveal">
-    <div class="wrap">
-      <div class="shelf-head">
-        <div>
-          <div class="kicker" style="color:var(--yellow);">OUR CAPABILITIES</div>
-          <h2 style="color:#ffffff;">Connected digital services, shaped around your business goals.</h2>
+    </section>
+    <dialog class="digoer-cookie-dialog" data-cookie-dialog aria-labelledby="digoer-cookie-dialog-heading">
+        <h2 id="digoer-cookie-dialog-heading">Cookie preferences</h2>
+        <p>Essential storage stays on. Choose whether to allow optional analytics.</p>
+        <label class="digoer-cookie-toggle"><span>Analytics</span><input type="checkbox" data-cookie-analytics></label>
+        <div class="digoer-cookie-actions">
+            <form method="dialog"><button type="submit">Cancel</button></form>
+            <button type="button" data-cookie-choice="save">Save preferences</button>
         </div>
-      </div>
-      <div class="step-grid-3">
-        <article class="obsidian-card">
-          <div style="display:flex;justify-content:space-between;align-items:center;"><div class="obsidian-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg></div><span class="mono" style="color:var(--yellow);font-size:12px;">01</span></div>
-          <h3 style="font-family:var(--display);font-size:20px;">Clearer experiences</h3>
-          <p style="font-size:14px;color:rgba(255,255,255,0.72);">Simple journeys, useful content and purposeful calls to action.</p>
-        </article>
-        <article class="obsidian-card">
-          <div style="display:flex;justify-content:space-between;align-items:center;"><div class="obsidian-icon"><svg viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></div><span class="mono" style="color:var(--yellow);font-size:12px;">02</span></div>
-          <h3 style="font-family:var(--display);font-size:20px;">Stronger foundations</h3>
-          <p style="font-size:14px;color:rgba(255,255,255,0.72);">Thoughtful structure, accessibility and performance-minded decisions.</p>
-        </article>
-        <article class="obsidian-card">
-          <div style="display:flex;justify-content:space-between;align-items:center;"><div class="obsidian-icon"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg></div><span class="mono" style="color:var(--yellow);font-size:12px;">03</span></div>
-          <h3 style="font-family:var(--display);font-size:20px;">Room to grow</h3>
-          <p style="font-size:14px;color:rgba(255,255,255,0.72);">Flexible design and technology that can evolve with the business.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="wrap home-shelf reveal">
-    <div class="feedback-card">
-      <div>
-        <div class="kicker" style="color:var(--yellow);">CLIENT FEEDBACK</div>
-        <h2 style="font-family:var(--display);font-size:clamp(26px,3vw,36px);line-height:1.1;">Good work, clearly appreciated.</h2>
-        <p style="margin-top:8px;color:rgba(255,255,255,0.68);">A couple of notes shared by Digoer clients.</p>
-      </div>
-      <figure style="padding:24px;border-radius:18px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);">
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
-          <span class="mono" style="font-size:12px;color:var(--yellow);">CLIENT NOTE 01</span>
-          <span style="color:var(--yellow);font-size:14px;letter-spacing:2px;">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-        </div>
-        <blockquote style="font-family:var(--display);font-size:24px;font-weight:700;line-height:1.25;margin-bottom:16px;">“Great job! The guys made the site exactly as we wanted.”</blockquote>
-        <figcaption style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-size:13px;">
-          <span><strong>Vitali B.</strong> <span style="color:rgba(255,255,255,0.65);">&middot; Owner, Albania All</span></span>
-          <a href="./reviews/vitali-b/" class="btn-pill-yellow" style="height:36px;padding:0 16px;font-size:12.5px;">Read this review <span class="arrow-glide">&nearr;</span></a>
-        </figcaption>
-      </figure>
-    </div>
-  </section>
-
-  
-  <section class="wrap home-shelf reveal">
-    <div class="cta-banner">
-      <div>
-        <div class="mono" style="font-size:12px;font-weight:700;margin-bottom:6px;">LET’S BUILD SOMETHING USEFUL</div>
-        <h2>Your next chapter starts with a good conversation.</h2>
-        <p style="margin-top:8px;font-size:15px;max-width:52ch;">Tell us what you are working toward. We will help you explore the right next step.</p>
-      </div>
-      <a href="./start-project/" class="top-cta" style="height:48px;padding:0 26px;font-size:14px;">Start a project <span class="arrow-glide">&nearr;</span></a>
-    </div>
-  </section>
-
-  <section class="wrap home-shelf reveal">
-    <div class="shelf-head">
-      <div>
-        <div class="kicker">FROM THE JOURNAL</div>
-        <h2>Ideas for your next digital move.</h2>
-        <p class="shelf-sub">Practical notes on design, e-commerce, and looking after your website.</p>
-      </div>
-      <a href="./blog/" class="more-link">Explore all articles <span class="arrow-glide">&nearr;</span></a>
-    </div>
-    <div class="rail-grid-3">
-      <article class="tile">
-        <a href="./blog/graphic-design-that-works/" class="art"><img data-img="j1" alt="Graphic design illustration showing a silhouetted figure against a full moon" /></a>
-        <div class="tile-meta">Design &middot; 02 Nov &middot; 2 min read</div>
-        <h3 class="tile-t"><a href="./blog/graphic-design-that-works/">What is Graphic Design? A Comprehensive Guide</a></h3>
-        <p class="tile-a">A clear look at how visual choices help a brand communicate, build recognition, and make information easier to understand.</p>
-        <a href="./blog/graphic-design-that-works/" style="font-size:13px;font-weight:600;">Read article <span class="arrow-glide">&nearr;</span></a>
-      </article>
-      <article class="tile">
-        <a href="./blog/shopify-or-wordpress-for-your-store/" class="art"><img data-img="j2" alt="Illustration comparing two online storefront layouts" /></a>
-        <div class="tile-meta">E-commerce &middot; 14 Sep &middot; 2 min read</div>
-        <h3 class="tile-t"><a href="./blog/shopify-or-wordpress-for-your-store/">Shopify or WordPress: Which Fits Your Online Store?</a></h3>
-        <p class="tile-a">A practical way to compare the two platforms by looking at your team, workflow, content needs, and plans for growth.</p>
-        <a href="./blog/shopify-or-wordpress-for-your-store/" style="font-size:13px;font-weight:600;">Read article <span class="arrow-glide">&nearr;</span></a>
-      </article>
-      <article class="tile">
-        <a href="./blog/website-backup-basics/" class="art"><img data-img="j3" alt="Illustration of a website backup and a verified restore" /></a>
-        <div class="tile-meta">Website care &middot; 20 May &middot; 2 min read</div>
-        <h3 class="tile-t"><a href="./blog/website-backup-basics/">A Practical Guide to Website Backups</a></h3>
-        <p class="tile-a">What to include in a backup routine, how to store copies safely, and why a restore check belongs in the plan.</p>
-        <a href="./blog/website-backup-basics/" style="font-size:13px;font-weight:600;">Read article <span class="arrow-glide">&nearr;</span></a>
-      </article>
-    </div>
-  </section></main>
-
-  <footer class="nf">
-    <div class="wrap">
-      <div class="nf-top">
-        <div>
-          <a href="./" class="logo" style="color:#ffffff;">
-            <span>digoer.</span>
-            <span class="logo-dot" style="border-color:#050507;"></span>
-          </a>
-          <div class="nf-tag">Digital strategy. Creative execution. Technology built for growth.</div>
-          <div class="nf-social">
-            <a href="https://www.linkedin.com/company/digoer/" target="_blank" rel="noopener">Linkedin</a>
-            <a href="https://www.facebook.com/digoer.pro" target="_blank" rel="noopener">Facebook</a>
-            <a href="https://www.instagram.com/digoer.pro" target="_blank" rel="noopener">Instagram</a>
-            <a href="https://www.youtube.com/@Digoer" target="_blank" rel="noopener">Youtube</a>
-          </div>
-        </div>
-        <nav class="nf-cols" aria-label="Footer">
-          <div>
-            <b>Explore</b>
-            <a href="./about/">About us</a>
-            <a href="./services/">Services</a>
-            <a href="./portfolio/">Portfolio</a>
-            <a href="./blog/">Blog &amp; insights</a>
-            <a href="./contact/">Contact</a>
-          </div>
-          <div>
-            <b>Start</b>
-            <a href="./start-project/">Start a project</a>
-            <a href="./reviews/vitali-b/">Client Reviews</a>
-            <a href="./privacy-policy/">Privacy Policy</a>
-            <a href="./terms-and-conditions/">Terms &amp; Conditions</a>
-          </div>
-          <div>
-            <b>Get in touch</b>
-            <a href="mailto:hello@digoer.com">hello@digoer.com</a>
-            <a href="tel:+37060035026">+370 600 35026</a>
-          </div>
-        </nav>
-      </div>
-      <div class="nf-legal">
-        <span>&copy; Digoer. All rights reserved.</span>
-        <div style="display:flex;gap:16px;">
-          <a href="./privacy-policy/">Privacy Policy</a>
-          <a href="./terms-and-conditions/">Terms &amp; Conditions</a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <nav class="tabbar" aria-label="Mobile quick menu">
-    <a href="./" class="is-active">Home</a>
-    <a href="./about/">About</a>
-    <a href="./services/">Services</a>
-    <a href="./portfolio/">Portfolio</a>
-    <a href="./contact/">Contact</a>
-  </nav>
-
-  <script src="./assets/media.js"></script>
-  <script src="./assets/app.js"></script>
+    </dialog>
+    <script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/digoer-elementor/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+			<script>
+				( () => {
+					const lazyloadRunObserver = () => {
+						const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+						const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+							entries.forEach( ( entry ) => {
+								if ( entry.isIntersecting ) {
+									let lazyloadBackground = entry.target;
+									if( lazyloadBackground ) {
+										lazyloadBackground.classList.add( 'e-lazyloaded' );
+									}
+									lazyloadBackgroundObserver.unobserve( entry.target );
+								}
+							});
+						}, { rootMargin: '200px 0px 200px 0px' } );
+						lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+							lazyloadBackgroundObserver.observe( lazyloadBackground );
+						} );
+					};
+					const events = [
+						'DOMContentLoaded',
+						'elementor/lazyload/observe',
+					];
+					events.forEach( ( event ) => {
+						document.addEventListener( event, lazyloadRunObserver );
+					} );
+				} )();
+			</script>
+			<link rel='stylesheet' id='elementor-post-142-css' href='./wp-content/uploads/elementor/css/post-142.css' media='all' />
+<link rel='stylesheet' id='elementor-post-68-css' href='./wp-content/uploads/elementor/css/post-68.css' media='all' />
+<link rel='stylesheet' id='widget-social-icons-css' href='./wp-content/plugins/elementor/assets/css/widget-social-icons.min.css' media='all' />
+<link rel='stylesheet' id='e-apple-webkit-css' href='./wp-content/plugins/elementor/assets/css/conditionals/apple-webkit.min.css' media='all' />
+<link rel='stylesheet' id='widget-icon-list-css' href='./wp-content/plugins/elementor/assets/css/widget-icon-list.min.css' media='all' />
+<script id="digoer-site-js" src="./wp-content/themes/digoer-elementor/assets/site.js"></script>
+<script id="digoer-work-first-js" src="./wp-content/themes/digoer-elementor/assets/work-first.js"></script>
+<script id="digoer-cookie-consent-js" src="./wp-content/themes/digoer-elementor/assets/cookie-consent.js"></script>
+<script id="e-agents-webmcp-tools-js-extra">
+var elementorAgentsWebmcpConfig = {"runUrl":"https://digoer.com/wp-json/elementor/v1/agents/webmcp/run","tools":[{"name":"search_site_content","description":"Search the public pages and posts of this site. Returns structured results with id, title, url, publish date and excerpt, so there is no need to parse HTML.","inputSchema":{"type":"object","properties":{"query":{"type":"string","description":"Words to look for in titles and content.","minLength":1,"maxLength":200},"post_type":{"type":"string","description":"Optional post type slug to limit the search to, for example \"post\" or \"page\"."},"limit":{"type":"integer","description":"Maximum number of results.","minimum":1,"maximum":20,"default":10}},"required":["query"]}},{"name":"get_site_structure","description":"Get a lightweight map of this site: a short overview, the main navigation menus, key pages such as the home, privacy policy, terms and contact pages, and the available content types.","inputSchema":{"type":"object","properties":{}}},{"name":"read_page_content","description":"Get the main content of a public page or post as clean Markdown, without layout, scripts or styles. Use the id returned by search_site_content.","inputSchema":{"type":"object","properties":{"id":{"type":"integer","description":"The id of the page or post to read.","minimum":1}},"required":["id"]}},{"name":"query_business_info","description":"Get authoritative business details of this site, such as opening hours, phone number, email, address and social profiles, taken from the structured data of the site (has_structured_data is true) or written by the site owner as free text in the details field. When neither is present the site publishes no such details, so do not infer them from page text.","inputSchema":{"type":"object","properties":{}}}]};
+//# sourceURL=e-agents-webmcp-tools-js-extra
+</script>
+<script id="e-agents-webmcp-tools-js" src="./wp-content/plugins/elementor/assets/js/agents-webmcp-tools.min.js"></script>
+<script id="elementor-webpack-runtime-js" src="./wp-content/plugins/elementor/assets/js/webpack.runtime.min.js"></script>
+<script id="elementor-frontend-modules-js" src="./wp-content/plugins/elementor/assets/js/frontend-modules.min.js"></script>
+<script id="jquery-ui-core-js-before">
+jQuery.uiBackCompat = true;
+//# sourceURL=jquery-ui-core-js-before
+</script>
+<script id="jquery-ui-core-js" src="./wp-includes/js/jquery/ui/core.min.js"></script>
+<script id="elementor-frontend-js-before">
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnX":"Share on X","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"4.4.4","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"e_optimized_markup":true,"e_mcp_revision_snapshots":true,"nested-elements":true,"e_atomic_elements":true,"e_opt_in_v4":true,"import-export-customization":true},"urls":{"assets":".\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/digoer.com\/wp-admin\/admin-ajax.php","uploadUrl":".\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"d5c376de6e","atomicFormsSendForm":"f59c2091fe"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description"},"post":{"id":6,"title":"Digoer%20%7C%20Web%20Design%2C%20Development%20%26%20E-commerce%20Agency","excerpt":"","featuredImage":".\/wp-content\/uploads\/2026\/11\/digoer-marketing-poster-1024x538.jpg"}};
+//# sourceURL=elementor-frontend-js-before
+</script>
+<script id="elementor-frontend-js" src="./wp-content/plugins/elementor/assets/js/frontend.min.js"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"./wp-includes/js/wp-emoji-release.min.js"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const o=JSON.parse(t.text),s=(window._wpemojiSettings=o,"wpEmojiSettingsSupports"),i=["flag","emoji"];function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function f(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\udec8")}}function l(e,t,n,r){let a;if(!(a=("undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0})))throw new Error("Unable to obtain a 2D context for the emoji support tests.");a.textBaseline="top",a.font="600 32px Arial";const o={};return e.forEach(e=>{o[e]=t(a,e,n,r)}),o}function g(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}o.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{var e=function(){try{var e=sessionStorage.getItem(s);if(null===e)return null;var t=JSON.parse(e);if("object"==typeof t&&"number"==typeof t.timestamp&&(new Date).valueOf()<t.timestamp+604800&&"object"==typeof t.supportTests)return t.supportTests}catch(e){}return null}();if(e)t(e);else{if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&"function"==typeof URL.createObjectURL&&"undefined"!=typeof Blob)try{var n="postMessage("+l.toString()+"("+[JSON.stringify(i),u.toString(),p.toString(),f.toString()].join(",")+"));",r=new Blob([n],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{c(e.data),a.terminate(),t(e.data)})}catch(e){}e=l(i,u,p,f);c(e),t(e)}}).then(e=>{for(const a in e){var t=a,n=e[t];o.supports[t]=n,o.supports.everything=o.supports.everything&&n,"flag"!==t&&(o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&n)}var r;o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&!o.supports.flag,o.supports.everything||((r=o.source||{}).concatemoji?g(r.concatemoji):r.wpemoji&&r.twemoji&&(g(r.twemoji),g(r.wpemoji)))});
+//# sourceURL=./wp-includes/js/wp-emoji-loader.min.js
+</script>
 </body>
 </html>

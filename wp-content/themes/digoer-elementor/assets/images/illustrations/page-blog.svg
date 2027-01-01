@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="150" viewBox="0 0 420 150" fill="none">
+<style>
+.line{fill:none;stroke:#e2ead7;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.gold{fill:#f4cf77}.sage{fill:#a8c09c}.dark{stroke:#3a5944;stroke-width:2;stroke-linecap:round}
+@media(prefers-reduced-motion:no-preference){.float{animation:float 5s ease-in-out infinite}.reply{animation:reply 5s ease-in-out infinite}.orbit{animation:dash 8s linear infinite}}
+@keyframes float{50%{transform:translateY(-6px)}}@keyframes reply{50%{transform:translateY(4px)}}@keyframes dash{to{stroke-dashoffset:-48}}
+</style>
+<path class="orbit" d="M23 110c59 0 46-73 89-73m207 80c38 0 38-70 77-70" stroke="#91a88b" stroke-dasharray="4 8"/>
+<circle cx="23" cy="110" r="3" fill="#f4cf77"/><circle cx="396" cy="47" r="3" fill="#f4cf77"/>
+<path d="M205 50q-38-24-87-5v70q49-19 87 5 38-24 87-5V45q-49-19-87 5zm0 0v70" class="line"/><path d="M133 61q26-7 54 3m-54 15q26-7 54 3m-54 15q26-7 54 3m35-36q28-10 54-3m-54 21q28-10 54-3" class="line"/><path class="float gold" d="M255 34h17v45l-8-7-9 7z"/>
+</svg>
