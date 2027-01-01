@@ -258,18 +258,57 @@
     </div>
   </section>
 
-  <!-- 6. ROI Focused Results & Working Process 01-04 -->
+  <!-- 6. ROI Focused Results & Working Process Timeline 01 -> 04 -->
   <section class="q-sec">
     <div class="wrap reveal">
       <div class="q-sec-head">
         <div class="q-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v7.2l5.1-5.1 1.4 1.4L14.4 11H22v2h-7.6l5.1 5.1-1.4 1.4L13 14.4V22h-2v-7.6l-5.1 5.1-1.4-1.4L9.6 13H2v-2h7.6L4.5 5.9l1.4-1.4L11 9.6V2z"/></svg> ROI Focused Results</div>
         <h2 class="q-sec-title">A clear process from challenge to measurable growth.</h2>
       </div>
-      <div class="q-roi-list">
-        <div class="q-roi-row"><div class="q-roi-num">01</div><div><h3 style="font-family:var(--display);font-size:22px;">Problem Analysis</h3><p style="color:var(--muted);">We understand the challenge and identify the areas that need attention.</p></div></div>
-        <div class="q-roi-row"><div class="q-roi-num">02</div><div><h3 style="font-family:var(--display);font-size:22px;">Find Solutions</h3><p style="color:var(--muted);">We develop tailored solutions aligned with your goals.</p></div></div>
-        <div class="q-roi-row"><div class="q-roi-num">03</div><div><h3 style="font-family:var(--display);font-size:22px;">Build &amp; Develop</h3><p style="color:var(--muted);">We bring the solution to life through thoughtful design and development.</p></div></div>
-        <div class="q-roi-row"><div class="q-roi-num">04</div><div><h3 style="font-family:var(--display);font-size:22px;">Launch &amp; Improve</h3><p style="color:var(--muted);">We review, refine and help the experience move forward.</p></div></div>
+
+      <div id="qTimeline" class="q-tl-shell">
+        <div class="q-tl-rail" aria-hidden="true"><div id="qTlProgress" class="q-tl-progress"></div></div>
+        <div class="q-tl-grid">
+          <button type="button" class="q-tl-step is-active" data-step="0">
+            <span class="q-tl-node">01</span>
+            <span class="q-tl-card">
+              <span class="q-tl-tag">STEP 01 &middot; DISCOVER</span>
+              <h3>Problem Analysis</h3>
+              <p>We understand the challenge and identify the areas that need attention.</p>
+            </span>
+          </button>
+          <button type="button" class="q-tl-step" data-step="1">
+            <span class="q-tl-node">02</span>
+            <span class="q-tl-card">
+              <span class="q-tl-tag">STEP 02 &middot; STRATEGY</span>
+              <h3>Find Solutions</h3>
+              <p>We develop tailored solutions aligned with your goals.</p>
+            </span>
+          </button>
+          <button type="button" class="q-tl-step" data-step="2">
+            <span class="q-tl-node">03</span>
+            <span class="q-tl-card">
+              <span class="q-tl-tag">STEP 03 &middot; EXECUTE</span>
+              <h3>Build &amp; Develop</h3>
+              <p>We bring the solution to life through thoughtful design and development.</p>
+            </span>
+          </button>
+          <button type="button" class="q-tl-step" data-step="3">
+            <span class="q-tl-node">04</span>
+            <span class="q-tl-card">
+              <span class="q-tl-tag">STEP 04 &middot; SCALE</span>
+              <h3>Launch &amp; Improve</h3>
+              <p>We review, refine and help the experience move forward.</p>
+            </span>
+          </button>
+        </div>
+        <div class="q-tl-bar">
+          <div>
+            <strong id="qTlStageTag" style="font-family:var(--display);font-size:15px;color:var(--ink);">Step 01 Problem Analysis</strong>
+            <span id="qTlNextNote" style="display:block;font-size:13px;color:var(--muted);">Flows next &rarr; 02 Find Solutions</span>
+          </div>
+          <button id="qTlNextBtn" type="button" class="q-tl-btn">Next Step &rarr;</button>
+        </div>
       </div>
     </div>
   </section>

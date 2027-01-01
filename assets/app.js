@@ -74,7 +74,7 @@
 
   // 5. Tactile Click Ripple Animation on ALL buttons, cards & links
   document.addEventListener('click', function (e) {
-    var target = e.target.closest('button, .q-btn-lime, .q-btn-darkpill, .q-btn-outline, .q-cap-card, .q-case-card, .q-tech-card, .q-flag-pill, .q-pin, .q-icon-btn');
+    var target = e.target.closest('button, .q-btn-lime, .q-btn-darkpill, .q-btn-outline, .q-cap-card, .q-case-card, .q-tech-card, .q-flag-pill, .q-pin, .q-icon-btn, .q-tl-step, .q-tl-btn');
     if (!target) return;
     target.classList.add('q-ripple-host');
     var rect = target.getBoundingClientRect();
@@ -147,6 +147,57 @@
       }
     });
   });
+
+  // 6b. Interactive Step-by-Step ROI Timeline Flow (01 -> 02 -> 03 -> 04)
+  var tlShell = document.getElementById('qTimeline');
+  if (tlShell) {
+    var tlSteps = Array.prototype.slice.call(tlShell.querySelectorAll('.q-tl-step'));
+    var tlProg = document.getElementById('qTlProgress');
+    var tlStageTag = document.getElementById('qTlStageTag');
+    var tlNextNote = document.getElementById('qTlNextNote');
+    var tlNextBtn = document.getElementById('qTlNextBtn');
+    var tlLabels = ['01 Problem Analysis', '02 Find Solutions', '03 Build & Develop', '04 Launch & Improve'];
+    var tlIdx = 0;
+    var tlTimer = null;
+
+    function renderTimeline(idx) {
+      tlIdx = idx % tlSteps.length;
+      tlSteps.forEach(function (btn, i) {
+        btn.classList.toggle('is-active', i === tlIdx);
+        btn.classList.toggle('is-done', i < tlIdx);
+      });
+      if (tlProg) tlProg.style.width = ((tlIdx / (tlSteps.length - 1)) * 100) + '%';
+      if (tlStageTag) tlStageTag.textContent = 'Step ' + tlLabels[tlIdx];
+      if (tlNextNote) {
+        var nextI = (tlIdx + 1) % tlSteps.length;
+        tlNextNote.textContent = (tlIdx === tlSteps.length - 1)
+          ? 'Cycle repeats -> ' + tlLabels[0]
+          : 'Flows next -> ' + tlLabels[nextI];
+      }
+    }
+
+    function startTlAuto() {
+      clearInterval(tlTimer);
+      tlTimer = setInterval(function () { renderTimeline(tlIdx + 1); }, 3200);
+    }
+
+    tlSteps.forEach(function (btn, i) {
+      btn.addEventListener('click', function () {
+        renderTimeline(i);
+        clearInterval(tlTimer);
+      });
+    });
+    if (tlNextBtn) {
+      tlNextBtn.addEventListener('click', function () {
+        renderTimeline(tlIdx + 1);
+        clearInterval(tlTimer);
+      });
+    }
+    tlShell.addEventListener('mouseenter', function () { clearInterval(tlTimer); });
+    tlShell.addEventListener('mouseleave', startTlAuto);
+    renderTimeline(0);
+    startTlAuto();
+  }
 
   // 7. Interactive World Map Moving Flag Pins + Keyframe Strip Sync
   var mapTitle = document.getElementById('qMapCountry');
