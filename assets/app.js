@@ -1,14 +1,36 @@
 (function () {
-  // Sticky header transition on scroll
+  // 1. Live Multi-Palette Theme Switcher (persisted in localStorage)
+  var rootEl = document.documentElement;
+  var savedPalette = 'gold';
+  try { savedPalette = localStorage.getItem('digoer-palette') || 'gold'; } catch (_) {}
+  function setPalette(p) {
+    rootEl.setAttribute('data-palette', p);
+    try { localStorage.setItem('digoer-palette', p); } catch (_) {}
+    document.querySelectorAll('.q-swatch').forEach(function (btn) {
+      btn.classList.toggle('is-active', btn.getAttribute('data-pal') === p);
+    });
+  }
+  setPalette(savedPalette);
+  document.querySelectorAll('.q-swatch').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      setPalette(btn.getAttribute('data-pal'));
+    });
+  });
+
+  // 2. Sticky header transition on scroll
   var hdr = document.getElementById('qHeader');
   function syncHeader() {
     if (!hdr) return;
+    if (document.body.getAttribute('data-force-light-nav') === '1') {
+      hdr.classList.add('is-scrolled');
+      return;
+    }
     hdr.classList.toggle('is-scrolled', window.scrollY > 36);
   }
   window.addEventListener('scroll', syncHeader, { passive: true });
   syncHeader();
 
-  // Scroll progress rail
+  // 3. Scroll progress rail
   var fill = document.getElementById('scrollFill');
   function syncProgress() {
     if (!fill) return;
@@ -17,6 +39,28 @@
   }
   window.addEventListener('scroll', function () { requestAnimationFrame(syncProgress); }, { passive: true });
   syncProgress();
+
+  // 4. Mega Menu Reliable Hover + Click Handler (zero-gap issue solved!)
+  document.querySelectorAll('.q-nav-group').forEach(function (grp) {
+    var timer = null;
+    var trig = grp.querySelector('.q-nav-link');
+    grp.addEventListener('mouseenter', function () {
+      clearTimeout(timer);
+      document.querySelectorAll('.q-nav-group').forEach(function (g) { if (g !== grp) g.classList.remove('is-open'); });
+      grp.classList.add('is-open');
+    });
+    grp.addEventListener('mouseleave', function () {
+      timer = setTimeout(function () { grp.classList.remove('is-open'); }, 220);
+    });
+    if (trig) {
+      trig.addEventListener('click', function (e) {
+        if (!grp.classList.contains('is-open')) {
+          e.preventDefault();
+          grp.classList.add('is-open');
+        }
+      });
+    }
+  });
 
   // Mobile Menu Drawer
   var mBtn = document.getElementById('qMenuToggle');
@@ -28,11 +72,28 @@
     });
   }
 
-  // Qtec Interactive Services Split Accordion (01-06)
+  // 5. Tactile Click Ripple Animation on ALL buttons, cards & links
+  document.addEventListener('click', function (e) {
+    var target = e.target.closest('button, .q-btn-lime, .q-btn-darkpill, .q-btn-outline, .q-cap-card, .q-case-card, .q-tech-card, .q-flag-pill, .q-pin, .q-icon-btn');
+    if (!target) return;
+    target.classList.add('q-ripple-host');
+    var rect = target.getBoundingClientRect();
+    var size = Math.max(rect.width, rect.height);
+    var span = document.createElement('span');
+    span.className = 'q-ripple';
+    span.style.width = span.style.height = size + 'px';
+    span.style.left = (e.clientX - rect.left - size / 2) + 'px';
+    span.style.top = (e.clientY - rect.top - size / 2) + 'px';
+    target.appendChild(span);
+    setTimeout(function () { span.remove(); }, 600);
+  });
+
+  // 6. Interactive Services Split Accordion (01-06) + Panel Pop Animation
   var srvItems = document.querySelectorAll('.q-srv-item');
   var coreTitle = document.getElementById('qCoreTitle');
   var coreBullets = document.getElementById('qCoreBullets');
   var coreImg = document.getElementById('qCoreImg');
+  var corePanel = document.querySelector('.q-core-panel');
   var basePath = document.body.getAttribute('data-base') || './';
   var coreMap = {
     wp: {
@@ -78,11 +139,28 @@
         coreTitle.textContent = data.title;
         coreBullets.innerHTML = data.items.map(function (i) { return '<li>' + i + '</li>'; }).join('');
         coreImg.src = basePath + data.img;
+        if (corePanel) {
+          corePanel.classList.remove('is-pulse');
+          void corePanel.offsetWidth;
+          corePanel.classList.add('is-pulse');
+        }
       }
     });
   });
 
-  // Qtec Tech & Tools Interactive Tabs
+  // 7. Interactive World Map Country Pins
+  var mapTitle = document.getElementById('qMapCountry');
+  var mapNote = document.getElementById('qMapNote');
+  document.querySelectorAll('.q-pin').forEach(function (pin) {
+    pin.addEventListener('click', function () {
+      document.querySelectorAll('.q-pin').forEach(function (p) { p.classList.remove('is-active'); });
+      pin.classList.add('is-active');
+      if (mapTitle) mapTitle.textContent = pin.getAttribute('data-country');
+      if (mapNote) mapNote.textContent = pin.getAttribute('data-note');
+    });
+  });
+
+  // 8. Interactive Tech & Tools Tabs
   document.querySelectorAll('.q-tab').forEach(function (tab) {
     tab.addEventListener('click', function () {
       document.querySelectorAll('.q-tab').forEach(function (t) { t.classList.remove('is-active'); });
@@ -94,7 +172,7 @@
     });
   });
 
-  // Qtec FAQ Accordion
+  // 9. Interactive FAQ Accordion
   document.querySelectorAll('.q-faq-q').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var item = btn.closest('.q-faq-item');
@@ -104,7 +182,7 @@
     });
   });
 
-  // Portfolio Filter (/portfolio/)
+  // Portfolio Filter
   document.querySelectorAll('[data-pf]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       document.querySelectorAll('[data-pf]').forEach(function (x) { x.classList.remove('is-active'); });
@@ -116,7 +194,7 @@
     });
   });
 
-  // Form Chips & Static Preview Submit
+  // Form Chips & Preview Notice
   document.querySelectorAll('.q-chip-row').forEach(function (row) {
     row.querySelectorAll('.q-chip-opt').forEach(function (c) {
       c.addEventListener('click', function () {
@@ -136,14 +214,14 @@
     });
   });
 
-  // Scroll reveal & hide floating chat pill when footer is reached
+  // Scroll reveal & hide floating chat pill over footer
   var fChat = document.querySelector('.q-float-chat');
   var fFooter = document.querySelector('.q-footer');
   if (fChat && fFooter && 'IntersectionObserver' in window) {
     new IntersectionObserver(function (entries) {
       fChat.style.opacity = entries[0].isIntersecting ? '0' : '1';
       fChat.style.pointerEvents = entries[0].isIntersecting ? 'none' : 'auto';
-    }, { threshold: 0.15 }).observe(fFooter);
+    }, { threshold: 0.12 }).observe(fFooter);
   }
   var obs = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) { if (e.isIntersecting) e.target.classList.add('is-in'); });
