@@ -258,7 +258,7 @@
     </div>
   </section>
 
-  <!-- 6. ROI Focused Results & Working Process Timeline 01 -> 04 -->
+  <!-- 6. ROI Focused Results: Automated Winding Serpentine Timeline Path 01 -> 02 -> 03 -> 04 -->
   <section class="q-sec">
     <div class="wrap reveal">
       <div class="q-sec-head">
@@ -266,48 +266,48 @@
         <h2 class="q-sec-title">A clear process from challenge to measurable growth.</h2>
       </div>
 
-      <div id="qTimeline" class="q-tl-shell">
-        <div class="q-tl-rail" aria-hidden="true"><div id="qTlProgress" class="q-tl-progress"></div></div>
-        <div class="q-tl-grid">
-          <button type="button" class="q-tl-step is-active" data-step="0">
-            <span class="q-tl-node">01</span>
-            <span class="q-tl-card">
-              <span class="q-tl-tag">STEP 01 &middot; DISCOVER</span>
-              <h3>Problem Analysis</h3>
-              <p>We understand the challenge and identify the areas that need attention.</p>
-            </span>
-          </button>
-          <button type="button" class="q-tl-step" data-step="1">
-            <span class="q-tl-node">02</span>
-            <span class="q-tl-card">
-              <span class="q-tl-tag">STEP 02 &middot; STRATEGY</span>
-              <h3>Find Solutions</h3>
-              <p>We develop tailored solutions aligned with your goals.</p>
-            </span>
-          </button>
-          <button type="button" class="q-tl-step" data-step="2">
-            <span class="q-tl-node">03</span>
-            <span class="q-tl-card">
-              <span class="q-tl-tag">STEP 03 &middot; EXECUTE</span>
-              <h3>Build &amp; Develop</h3>
-              <p>We bring the solution to life through thoughtful design and development.</p>
-            </span>
-          </button>
-          <button type="button" class="q-tl-step" data-step="3">
-            <span class="q-tl-node">04</span>
-            <span class="q-tl-card">
-              <span class="q-tl-tag">STEP 04 &middot; SCALE</span>
-              <h3>Launch &amp; Improve</h3>
-              <p>We review, refine and help the experience move forward.</p>
-            </span>
-          </button>
+      <div class="q-wind-stage" aria-label="Automated 4-step growth timeline">
+        <svg class="q-wind-svg" viewBox="0 0 1120 490" preserveAspectRatio="none" aria-hidden="true">
+          <path id="qElomeloPath" class="q-wind-base" d="M 140 198 C 215 174, 245 312, 320 264 C 365 234, 380 294, 420 294 C 505 294, 515 176, 595 224 C 645 254, 660 198, 700 198 C 785 198, 795 312, 875 258 C 925 224, 940 294, 980 294 C 1030 294, 1065 248, 1095 236"/>
+          <path class="q-wind-glow" pathLength="100" d="M 140 198 C 215 174, 245 312, 320 264 C 365 234, 380 294, 420 294 C 505 294, 515 176, 595 224 C 645 254, 660 198, 700 198 C 785 198, 795 312, 875 258 C 925 224, 940 294, 980 294 C 1030 294, 1065 248, 1095 236"/>
+          <circle r="13" fill="var(--lime)" opacity="0.38">
+            <animateMotion dur="8s" repeatCount="indefinite" keyPoints="0;0.3;0.6;0.9;1" keyTimes="0;0.25;0.5;0.75;1" calcMode="linear">
+              <mpath href="#qElomeloPath"/>
+            </animateMotion>
+          </circle>
+          <circle r="7" fill="var(--olive)" stroke="var(--lime)" stroke-width="2.5">
+            <animateMotion dur="8s" repeatCount="indefinite" keyPoints="0;0.3;0.6;0.9;1" keyTimes="0;0.25;0.5;0.75;1" calcMode="linear">
+              <mpath href="#qElomeloPath"/>
+            </animateMotion>
+          </circle>
+        </svg>
+
+        <div class="q-wind-node q-wind-step-1" style="left:12.5%;top:40.4%;">01</div>
+        <div class="q-wind-card q-wind-step-1" style="left:1.5%;top:8px;">
+          <span class="q-wind-tag">01 &middot; DISCOVER</span>
+          <h3>Problem Analysis</h3>
+          <p>We understand the challenge and identify the areas that need attention.</p>
         </div>
-        <div class="q-tl-bar">
-          <div>
-            <strong id="qTlStageTag" style="font-family:var(--display);font-size:15px;color:var(--ink);">Step 01 Problem Analysis</strong>
-            <span id="qTlNextNote" style="display:block;font-size:13px;color:var(--muted);">Flows next &rarr; 02 Find Solutions</span>
-          </div>
-          <button id="qTlNextBtn" type="button" class="q-tl-btn">Next Step &rarr;</button>
+
+        <div class="q-wind-node q-wind-step-2" style="left:37.5%;top:60%;">02</div>
+        <div class="q-wind-card q-wind-step-2" style="left:26.5%;top:326px;">
+          <span class="q-wind-tag">02 &middot; STRATEGY</span>
+          <h3>Find Solutions</h3>
+          <p>We develop tailored solutions aligned with your goals.</p>
+        </div>
+
+        <div class="q-wind-node q-wind-step-3" style="left:62.5%;top:40.4%;">03</div>
+        <div class="q-wind-card q-wind-step-3" style="left:51.5%;top:8px;">
+          <span class="q-wind-tag">03 &middot; EXECUTE</span>
+          <h3>Build &amp; Develop</h3>
+          <p>We bring the solution to life through thoughtful design and development.</p>
+        </div>
+
+        <div class="q-wind-node q-wind-step-4" style="left:87.5%;top:60%;">04</div>
+        <div class="q-wind-card q-wind-step-4" style="left:76.5%;top:326px;">
+          <span class="q-wind-tag">04 &middot; SCALE</span>
+          <h3>Launch &amp; Improve</h3>
+          <p>We review, refine and help the experience move forward.</p>
         </div>
       </div>
     </div>
