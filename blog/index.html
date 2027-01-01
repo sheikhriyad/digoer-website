@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Design, E-commerce &amp; Website Care Blog | Digoer</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <div class="scroll-rail"><div id="scrollFill" class="scroll-fill"></div></div>
+
+  <header class="top">
+    <div class="wrap">
+      <div class="top-left">
+        <a href="../" class="logo"><span>digoer.</span><span class="logo-dot" aria-hidden="true"></span></a>
+        <nav class="tabs" aria-label="Main navigation">
+          <a href="../">Home</a><a href="../about/">About</a><a href="../services/">Services</a><a href="../portfolio/">Portfolio</a><a href="../blog/" class="is-active">Blog</a><a href="../contact/">Contact</a>
+        </nav>
+      </div>
+      <div class="top-right">
+        <a href="../start-project/" class="top-cta">Start a project <span class="arrow-glide">&nearr;</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+  <section class="hx hx-subpage">
+  <div class="hx-globe" aria-hidden="true">
+    <svg viewBox="0 0 400 400" fill="none">
+      <circle cx="200" cy="200" r="170" stroke="rgba(255,255,255,0.16)" stroke-width="1" />
+      <ellipse cx="200" cy="200" rx="170" ry="68" stroke="rgba(244,236,88,0.32)" stroke-width="1" />
+      <ellipse cx="200" cy="200" rx="68" ry="170" stroke="rgba(255,255,255,0.14)" stroke-width="1" />
+      <circle cx="200" cy="200" r="110" stroke="rgba(255,255,255,0.12)" stroke-dasharray="4 6" stroke-width="1" />
+    </svg>
+  </div><div class="wrap">
+    <div class="hx-kicker hero-anim d1">THE DIGOER JOURNAL</div>
+    <h1 class="hero-anim d2">Ideas to make digital work better.</h1>
+    <p class="hx-lead hero-anim d3">Straightforward guidance on design, online stores, and the technology behind your business. Useful thinking for the work ahead. Browse the latest articles by topic.</p>
+  </div></section>
+
+  <section class="wrap home-shelf reveal">
+    <div class="split-editorial" style="align-items:center;">
+      <div>
+        <div class="kicker">FEATURED ARTICLE</div>
+        <h2 style="font-family:var(--display);font-size:28px;margin-bottom:10px;"><a href="./graphic-design-that-works/">What is Graphic Design? A Comprehensive Guide</a></h2>
+        <p style="color:var(--muted);margin-bottom:16px;">A clear look at how visual choices help a brand communicate, build recognition, and make information easier to understand.</p>
+        <a href="./graphic-design-that-works/" class="top-cta">Read featured article <span class="arrow-glide">&nearr;</span></a>
+      </div>
+      <a href="./graphic-design-that-works/" style="border-radius:16px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/9;">
+        <img data-img="j1" alt="Graphic design illustration showing a silhouetted figure against a full moon" style="width:100%;height:100%;object-fit:cover;" />
+      </a>
+    </div>
+  </section>
+
+  <section class="wrap home-shelf reveal">
+    <div class="shelf-head">
+      <div>
+        <div class="kicker">LATEST ARTICLES</div>
+        <h2>All Journal Guides</h2>
+        <span id="blogCount" class="mono" style="font-size:12px;color:var(--muted);">3 articles</span>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+        <input id="blogSearch" class="field" type="search" placeholder="Enter a keyword" style="width:210px;padding:7px 14px;" />
+        <div id="blogCats" class="seg">
+          <button class="is-active" type="button" data-bf="all">All</button>
+          <button type="button" data-bf="design">Design</button>
+          <button type="button" data-bf="ecom">E-commerce</button>
+          <button type="button" data-bf="care">Website care</button>
+        </div>
+      </div>
+    </div>
+    <div id="blogArticles" class="rail-grid-3">
+      <article class="tile" data-bcat="design">
+        <a href="./graphic-design-that-works/" class="art"><img data-img="j1" alt="Graphic design illustration" /></a>
+        <div class="tile-meta">Design &middot; 02 Nov &middot; 2 min read</div>
+        <h3 class="tile-t"><a href="./graphic-design-that-works/">What is Graphic Design? A Comprehensive Guide</a></h3>
+        <p class="tile-a">A clear look at how visual choices help a brand communicate, build recognition, and make information easier to understand.</p>
+        <a href="./graphic-design-that-works/" style="font-size:13px;font-weight:600;">Read article &nearr;</a>
+      </article>
+      <article class="tile" data-bcat="ecom">
+        <a href="./shopify-or-wordpress-for-your-store/" class="art"><img data-img="j2" alt="Shopify vs WordPress illustration" /></a>
+        <div class="tile-meta">E-commerce &middot; 14 Sep &middot; 2 min read</div>
+        <h3 class="tile-t"><a href="./shopify-or-wordpress-for-your-store/">Shopify or WordPress: Which Fits Your Online Store?</a></h3>
+        <p class="tile-a">A practical way to compare the two platforms by looking at your team, workflow, content needs, and plans for growth.</p>
+        <a href="./shopify-or-wordpress-for-your-store/" style="font-size:13px;font-weight:600;">Read article &nearr;</a>
+      </article>
+      <article class="tile" data-bcat="care">
+        <a href="./website-backup-basics/" class="art"><img data-img="j3" alt="Website backups illustration" /></a>
+        <div class="tile-meta">Website care &middot; 20 May &middot; 2 min read</div>
+        <h3 class="tile-t"><a href="./website-backup-basics/">A Practical Guide to Website Backups</a></h3>
+        <p class="tile-a">What to include in a backup routine, how to store copies safely, and why a restore check belongs in the plan.</p>
+        <a href="./website-backup-basics/" style="font-size:13px;font-weight:600;">Read article &nearr;</a>
+      </article>
+    </div>
+  </section></main>
+
+  <footer class="nf">
+    <div class="wrap">
+      <div class="nf-top">
+        <div>
+          <a href="../" class="logo" style="color:#ffffff;">
+            <span>digoer.</span>
+            <span class="logo-dot" style="border-color:#050507;"></span>
+          </a>
+          <div class="nf-tag">Digital strategy. Creative execution. Technology built for growth.</div>
+          <div class="nf-social">
+            <a href="https://www.linkedin.com/company/digoer/" target="_blank" rel="noopener">Linkedin</a>
+            <a href="https://www.facebook.com/digoer.pro" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://www.instagram.com/digoer.pro" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.youtube.com/@Digoer" target="_blank" rel="noopener">Youtube</a>
+          </div>
+        </div>
+        <nav class="nf-cols" aria-label="Footer">
+          <div>
+            <b>Explore</b>
+            <a href="../about/">About us</a>
+            <a href="../services/">Services</a>
+            <a href="../portfolio/">Portfolio</a>
+            <a href="../blog/">Blog &amp; insights</a>
+            <a href="../contact/">Contact</a>
+          </div>
+          <div>
+            <b>Start</b>
+            <a href="../start-project/">Start a project</a>
+            <a href="../reviews/vitali-b/">Client Reviews</a>
+            <a href="../privacy-policy/">Privacy Policy</a>
+            <a href="../terms-and-conditions/">Terms &amp; Conditions</a>
+          </div>
+          <div>
+            <b>Get in touch</b>
+            <a href="mailto:hello@digoer.com">hello@digoer.com</a>
+            <a href="tel:+37060035026">+370 600 35026</a>
+          </div>
+        </nav>
+      </div>
+      <div class="nf-legal">
+        <span>&copy; Digoer. All rights reserved.</span>
+        <div style="display:flex;gap:16px;">
+          <a href="../privacy-policy/">Privacy Policy</a>
+          <a href="../terms-and-conditions/">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="tabbar" aria-label="Mobile quick menu">
+    <a href="../">Home</a>
+    <a href="../about/">About</a>
+    <a href="../services/">Services</a>
+    <a href="../portfolio/">Portfolio</a>
+    <a href="../contact/">Contact</a>
+  </nav>
+
+  <script src="../assets/media.js"></script>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
