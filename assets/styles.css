@@ -474,7 +474,7 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
 
 @keyframes qPinFloat {
   0%, 100% { transform: translate(-50%, -50%) translateY(0px); }
-  50% { transform: translate(-50%, -50%) translateY(-6px); }
+  50% { transform: translate(-50%, -50%) translateY(-5px); }
 }
 
 .q-pin {
@@ -485,7 +485,7 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
   font-family: var(--sans); font-size: 14px; font-weight: 500; line-height: 24px; letter-spacing: -0.28px;
   box-shadow: 0 6px 18px rgba(16, 26, 11, 0.12);
   white-space: nowrap; cursor: pointer;
-  animation: qPinFloat 5.6s ease-in-out infinite;
+  animation: qPinFloat 5.8s ease-in-out infinite;
   transition: background-color 0.2s, color 0.2s, box-shadow 0.2s;
 }
 .q-pin:nth-of-type(2) { animation-delay: -1.1s; animation-duration: 6.1s; }
@@ -501,7 +501,7 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
 .q-pin:hover, .q-pin.is-active {
   background-color: var(--olive); color: var(--lime);
   box-shadow: 0 10px 24px rgba(16, 26, 11, 0.22);
-  animation-play-state: paused; transform: translate(-50%, -50%) scale(1.06); z-index: 6;
+  z-index: 6;
 }
 
 .q-map-info {
