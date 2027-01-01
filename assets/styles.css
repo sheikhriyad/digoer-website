@@ -559,8 +559,7 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
   transition: transform 0.2s var(--ease), background 0.18s, color 0.18s, border-color 0.18s;
 }
 .q-footer .q-icon-btn:hover { background: var(--lime); color: var(--olive); border-color: var(--lime); transform: translateY(-2px); }
-.q-icon-btn svg { width: 18px; height: 18px; fill: currentColor; transition: fill 0.18s; }
-.q-footer .q-icon-btn:hover svg { fill: var(--olive); }
+.q-icon-btn svg { width: 18px; height: 18px; fill: currentColor; transition: fill 0.18s, stroke 0.18s; }
 
 .q-ai-strip {
   padding: 18px 22px; border-radius: 16px; background: rgba(255, 255, 255, 0.04); border: 1px solid var(--dark-line);
