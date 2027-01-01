@@ -1,11 +1,11 @@
 (function () {
-  // 1. Live Multi-Palette Theme Switcher (persisted in localStorage)
+  // 1. Live Multi-Palette Theme Switcher (persisted in localStorage, defaults to olive)
   var rootEl = document.documentElement;
-  var savedPalette = 'gold';
-  try { savedPalette = localStorage.getItem('digoer-palette') || 'gold'; } catch (_) {}
+  var savedPalette = 'olive';
+  try { savedPalette = localStorage.getItem('digoer-theme') || 'olive'; } catch (_) {}
   function setPalette(p) {
     rootEl.setAttribute('data-palette', p);
-    try { localStorage.setItem('digoer-palette', p); } catch (_) {}
+    try { localStorage.setItem('digoer-theme', p); } catch (_) {}
     document.querySelectorAll('.q-swatch').forEach(function (btn) {
       btn.classList.toggle('is-active', btn.getAttribute('data-pal') === p);
     });
