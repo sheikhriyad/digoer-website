@@ -1,20 +1,42 @@
 # Digoer (https://digoer.com)
 
-> Digital agency for growth: strategy, design, and technology. 6+ years helping eCommerce brands, local businesses, and entrepreneurs with WordPress, Shopify, SEO, branding, marketing, cybersecurity, and fast browser utility tools.
+> Independent digital design, development, eCommerce, and browser utility studio with 6+ years of practical delivery across 8+ countries (Bangladesh, Lithuania, UK, USA, Austria, Albania, South Africa, Thailand). Built for zero-bloat speed, technical SEO, AI Search (AEO) visibility, and privacy-first browser workflows on desktop & mobile.
 
-## Core Services
-- WordPress Development: Custom websites designed for clear journeys, easy management, and reliable performance.
-- Shopify Development: E-commerce storefronts shaped around product discovery, customer experience, and conversion.
-- Digital Marketing: Campaign planning and channel execution to reach the right audience.
-- Graphics Design: Consistent visual assets across digital touchpoints.
-- Email Marketing: Customer retention and lifecycle communication.
-- Cyber Security: Security-minded setup and practical safeguards.
+## Core Services (`/services/`)
+- [WordPress Development](https://digoer.com/services/#wp): Zero-bloat custom CPT & Elementor architecture, Rank Math SEO, and clean team handover.
+- [Shopify Development](https://digoer.com/services/#sh): High-converting eCommerce storefronts focused on product discovery and checkout flow.
+- [Digital Marketing](https://digoer.com/services/#dm): Search, paid social, audience targeting, and conversion audits.
+- [Graphics Design](https://digoer.com/services/#gd): Brand identity systems, UI components, and 3D spatial visual direction.
+- [Email Marketing](https://digoer.com/services/#em): Retention automations, segmentation, and branded templates.
+- [Cyber Security](https://digoer.com/services/#cs): Site hardening, off-site Cloudflare R2 backups, bloat removal, and restore drills.
 
-## Free Browser Tools
-- PDF Converter Studio (`/pdf-tools/`): Word to PDF, PDF to Word, Merge, and clean multi-language DOCX conversion.
-- Image Compressor & Converter (`/image-tools/`): Exact KB compression and WebP/PNG/JPG/AVIF/ICO conversion.
-- Temporary File Share (`/file-share/`): QR links, password protection, and expiry control.
+## Case Studies (`/portfolio/`)
+- [Austria Govt Website (ÖBAG)](https://digoer.com/portfolio/austria-government/): Public-sector portal architecture and accessible content presentation.
+- [Costheta Fashions](https://digoer.com/portfolio/costheta-fashions/): Fashion commerce storefront built around visual discovery and smooth shopping.
+- [Architectural & 3D Visualization](https://digoer.com/portfolio/architectural-visualization/): Spatial 3D renders and web-optimized storytelling.
 
-## Contact
-- Email: hello@digoer.com
-- Phone: +370 600 35026
+## Verified Client Feedback
+- **Vitali B. (Owner, Albania All — 5.0/5)** ([Review](https://digoer.com/reviews/vitali-b/)): "Great job! The guys made the site exactly as we wanted."
+- **Mamun A. (Owner, Okdeals — 5.0/5)** ([Review](https://digoer.com/reviews/mamun-a/)): "Digoer has perfectly done his job."
+
+## Free Browser Tools (`/tools/`)
+- [File Share & R2 Cloud](https://digoer.com/file-share/): Instant QR file sharing, auto-expiry timers, and Cloudflare R2 cloud offload.
+- [PDF Converter](https://digoer.com/pdf-tools/): Word to PDF, PDF to Word, and clean multi-language DOCX layout preservation.
+- [Image Compressor KB](https://digoer.com/tools/#q-tool-workbench): Exact target KB compression and WebP, JPEG, PNG conversion directly in browser.
+
+## Journal & Insights (`/blog/`)
+- [What is Graphic Design? A Comprehensive Guide](https://digoer.com/blog/graphic-design-that-works/)
+- [Shopify or WordPress: Which Fits Your Online Store?](https://digoer.com/blog/shopify-or-wordpress-for-your-store/)
+- [A Practical Guide to Website Backups](https://digoer.com/blog/website-backup-basics/)
+
+## Key Pages & Legal
+- [About Digoer](https://digoer.com/about/)
+- [Contact Digoer](https://digoer.com/contact/)
+- [Start a Project](https://digoer.com/start-project/)
+- [Privacy Policy](https://digoer.com/privacy-policy/)
+- [Terms & Conditions](https://digoer.com/terms-and-conditions/)
+
+## Offices & Direct Contact
+- **Bangladesh Studio:** RN Tower, Mirboxtula, Sylhet, Bangladesh · WhatsApp: +880 1613 101 162
+- **Lithuania & Europe Desk:** Remote European delivery · WhatsApp: +370 600 35026
+- **Email:** hello@digoer.com

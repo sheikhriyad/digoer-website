@@ -37,40 +37,8 @@
       { "text": "95+ Core Web Vitals", "lime": false }
     ]
   },
-  "team": [
-    {
-      "num": "01",
-      "name": "Sheikh Riyad",
-      "role": "Web Developer",
-      "aboutRole": "Web Developer & Architecture",
-      "initials": "SR",
-      "photo": "assets/images/sheikh-riyad.jpg"
-    },
-    {
-      "num": "02",
-      "name": "Jenifer M",
-      "role": "Graphics Designer",
-      "aboutRole": "Graphics Designer & Brand Systems",
-      "initials": "JM",
-      "photo": ""
-    },
-    {
-      "num": "03",
-      "name": "Jhonshon",
-      "role": "UI/UX Designer",
-      "aboutRole": "UI/UX Designer & Conversion Flow",
-      "initials": "JH",
-      "photo": ""
-    },
-    {
-      "num": "04",
-      "name": "Sydney Sweaty",
-      "role": "Digital Marketer",
-      "aboutRole": "Digital Marketer & Growth",
-      "initials": "SS",
-      "photo": ""
-    }
-  ],
+  "showTeam": false,
+  "team": [],
   "metrics": [
     { "value": "6+", "label": "Years of practical digital delivery" },
     { "value": "9", "label": "Partner brands supported worldwide" },

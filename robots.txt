@@ -3,13 +3,16 @@ Disallow: /wp-admin/
 Disallow: /admin/
 Allow: /wp-admin/admin-ajax.php
 
-Sitemap: https://digoer.com/sitemap_index.xml
+Sitemap: https://digoer.com/sitemap.xml
 
 # AI Search & Answer Engine Crawlers (AEO)
 User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
 Allow: /
 
 User-agent: PerplexityBot

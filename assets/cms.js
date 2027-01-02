@@ -110,8 +110,8 @@
       }
     }
 
-    // Team Bubbles & About Photo Strip
-    if (Array.isArray(site.team) && site.team.length) {
+    // Team Bubbles & About Photo Strip (shown only when explicitly enabled in site.json)
+    if (site.showTeam && Array.isArray(site.team) && site.team.length) {
       document.querySelectorAll('.q-collage').forEach(function (col) {
         col.innerHTML = site.team.map(function (m) {
           var ring = m.photo
