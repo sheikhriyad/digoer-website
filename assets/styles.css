@@ -1140,6 +1140,14 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
 .q-chip-row { display: flex; flex-wrap: wrap; gap: 8px; }
 .q-chip-opt { padding: 7px 14px; border-radius: 999px; background: var(--cream); border: 1px solid var(--line); font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.16s; }
 .q-chip-opt.is-active { background: var(--olive); color: var(--lime); border-color: var(--olive); }
+.q-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.q-tab {
+  height: 40px; padding: 0 20px; border-radius: 999px; border: 1px solid var(--line);
+  background: #ffffff; color: var(--ink); font-size: 13.5px; font-weight: 700; cursor: pointer;
+  transition: all 0.16s;
+}
+.q-tab:hover { border-color: var(--lime-border); }
+.q-tab.is-active { background: var(--olive); color: var(--lime); border-color: var(--olive); }
 .q-wb-pane { display: none; }
 .q-wb-pane.is-active { display: block; }
 .is-hidden { display: none !important; }
