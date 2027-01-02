@@ -820,77 +820,70 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
   font-size: 13px; color: rgba(255, 255, 255, 0.62);
 }
 
-/* Floating Bottom-Right Chat Launcher + Quick WhatsApp Menu */
+/* Qtec-Matched Bottom-Center Floating "Discuss Your Project | WhatsApp" Bar + Flag Popup */
 .q-float-dock {
-  position: fixed; right: 20px; bottom: 20px; z-index: 75;
-  display: flex; flex-direction: column; align-items: flex-end; gap: 10px;
+  position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); z-index: 95;
+  display: flex; flex-direction: column; align-items: center;
   transition: opacity 0.25s;
 }
-.q-float-menu {
-  width: min(312px, calc(100vw - 24px));
-  border-radius: 20px; padding: 14px;
-  background: #ffffff; color: var(--ink); border: 1px solid var(--line);
-  box-shadow: 0 26px 56px -14px rgba(17, 20, 13, 0.34);
+.q-dp-pop {
+  position: absolute; bottom: calc(100% + 10px); left: 50%; transform: translateX(-50%);
+  width: 268px; max-width: calc(100vw - 24px);
+  padding: 14px 16px; border-radius: 10px;
+  background: #ffffff; border: 1px solid #d9dfd1;
+  box-shadow: 0 22px 48px -14px rgba(17, 20, 13, 0.28);
   display: flex; flex-direction: column; gap: 8px;
-  transform-origin: bottom right;
-  animation: qFloatMenuIn 0.2s var(--ease);
+  animation: qFloatMenuIn 0.18s var(--ease);
 }
-.q-float-menu[hidden] { display: none; }
+.q-dp-pop[hidden] { display: none; }
 @keyframes qFloatMenuIn {
-  from { opacity: 0; transform: translateY(8px) scale(0.96); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
+  from { opacity: 0; transform: translate(-50%, 6px) scale(0.97); }
+  to { opacity: 1; transform: translate(-50%, 0) scale(1); }
 }
-.q-float-menu-head {
-  display: flex; align-items: center; gap: 10px; padding: 4px 4px 10px;
-  border-bottom: 1px solid var(--line);
+.q-dp-row {
+  display: flex; align-items: center; gap: 12px; padding: 3px 4px;
+  border-radius: 6px; font-size: 14px; font-weight: 600; color: var(--ink);
+  transition: color 0.15s, background 0.15s; white-space: nowrap;
 }
-.q-float-menu-head img {
-  width: 36px; height: 36px; border-radius: 50%; object-fit: cover; object-position: center 18%;
-  border: 2px solid var(--lime); flex: none;
+.q-dp-row:hover { color: var(--accent-text); background: var(--cream); }
+.q-dp-flag {
+  width: 26px; height: 18px; border-radius: 3px; flex: none; overflow: hidden;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08);
 }
-.q-float-menu-close {
-  margin-left: auto; width: 28px; height: 28px; border-radius: 50%;
-  border: 1px solid var(--line); background: var(--cream); color: var(--muted);
-  display: grid; place-items: center; cursor: pointer; font-size: 13px; font-weight: 700;
-}
-.q-float-menu-close:hover { background: var(--olive); color: var(--lime); border-color: var(--olive); }
-.q-float-opt {
-  display: flex; align-items: center; gap: 11px; padding: 10px 12px;
-  border-radius: 13px; border: 1px solid var(--line); background: var(--cream);
-  transition: transform 0.16s, border-color 0.16s, background 0.16s;
-}
-.q-float-opt:hover {
-  transform: translateY(-1px); border-color: var(--lime-border); background: #ffffff;
-}
-.q-float-opt-icon {
-  width: 34px; height: 34px; border-radius: 10px; flex: none;
-  background: #25d366; color: #ffffff; display: grid; place-items: center;
-}
-.q-float-opt.is-brief .q-float-opt-icon { background: var(--olive); color: var(--lime); }
-.q-float-opt-icon svg { width: 18px; height: 18px; fill: currentColor; }
-.q-float-opt-text { min-width: 0; flex: 1; }
-.q-float-opt-text strong { display: block; font-size: 13px; font-weight: 700; color: var(--ink); line-height: 1.25; }
-.q-float-opt-text span { display: block; font-family: var(--mono); font-size: 11.5px; color: var(--accent-text); font-weight: 700; margin-top: 2px; }
-.q-float-opt-arr { font-size: 14px; font-weight: 700; color: var(--muted); }
+.q-dp-sep { height: 1px; background: #e2e6db; margin: 1px 0; }
 
-.q-float-chat {
-  padding: 6px 16px 6px 6px; border-radius: 999px;
-  background: #ffffff; color: var(--ink); border: 1px solid var(--line);
-  box-shadow: 0 18px 40px -10px rgba(0, 0, 0, 0.35);
-  display: inline-flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; cursor: pointer;
-  transition: transform 0.2s, opacity 0.25s, box-shadow 0.2s;
+.q-dp-bar {
+  display: inline-flex; align-items: center; gap: 10px; height: 48px;
+  padding: 6px 14px 6px 7px; border-radius: 100px;
+  background: #ffffff; color: var(--ink); border: 1px solid #bec4d2;
+  box-shadow: 0 16px 36px -12px rgba(17, 20, 13, 0.28);
+  white-space: nowrap;
+  transition: transform 0.2s var(--ease), box-shadow 0.2s;
 }
-.q-float-chat:hover { transform: translateY(-2px); box-shadow: 0 22px 44px -10px rgba(0, 0, 0, 0.42); }
+.q-dp-bar:hover { transform: translateY(-2px); box-shadow: 0 22px 44px -12px rgba(17, 20, 13, 0.34); }
+.q-dp-link {
+  display: inline-flex; align-items: center; gap: 9px;
+  font-size: 14.5px; font-weight: 700; color: var(--ink); line-height: 24px;
+}
+.q-dp-link:hover { color: var(--accent-text); }
 .q-float-avatar-wrap { position: relative; width: 34px; height: 34px; flex: none; }
 .q-float-avatar {
   width: 34px; height: 34px; border-radius: 50%; object-fit: cover; object-position: center 18%;
-  border: 2px solid var(--lime); display: block; background: var(--olive);
+  border: 1.5px solid var(--lime-border); display: block; background: var(--olive);
 }
 .q-float-dot {
-  position: absolute; right: -1px; bottom: -1px;
-  width: 11px; height: 11px; border-radius: 50%; background: #22c55e;
-  border: 2px solid #ffffff;
+  position: absolute; right: 0; bottom: 0;
+  width: 9px; height: 9px; border-radius: 50%; background: #22c55e;
+  border: 1.5px solid #ffffff;
 }
+.q-dp-line { width: 1px; height: 22px; background: #d9d9d9; flex: none; }
+.q-dp-wa {
+  display: inline-flex; align-items: center; gap: 4px; padding: 4px 2px;
+  background: none; border: 0; cursor: pointer;
+}
+.q-dp-wa-icon { width: 20px; height: 20px; fill: #25d366; display: block; }
+.q-dp-chev { width: 12px; height: 12px; color: #575757; transition: transform 0.2s ease; }
+.q-dp-wa[aria-expanded="true"] .q-dp-chev { transform: rotate(180deg); }
 
 /* Subpage Helpers, Forms & Qtec-Matched Subpage Modules */
 .q-subhero { padding: 128px 0 68px; background: var(--olive); color: #ffffff; }
@@ -1225,7 +1218,8 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
   .q-logo-pill { width: 146px; height: 68px; padding: 10px 14px; border-radius: 10px; }
   .q-logo-pill img { max-height: 36px; max-width: 108px; }
   .q-hero-ctas .q-btn-lime, .q-hero-ctas .q-btn-darkpill { width: 100%; justify-content: center; }
-  .q-float-dock { right: 12px; bottom: 12px; }
-  .q-float-chat { padding: 5px 12px 5px 5px; font-size: 12px; gap: 8px; }
+  .q-float-dock { bottom: 16px; }
+  .q-dp-bar { height: 44px; padding: 5px 12px 5px 6px; gap: 8px; }
+  .q-dp-link { font-size: 13px; gap: 8px; }
   .q-float-avatar-wrap, .q-float-avatar { width: 30px; height: 30px; }
 }
