@@ -301,29 +301,34 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
 .q-sec--olive .q-pill svg, .q-subhero .q-pill svg { fill: var(--lime); }
 .q-sec-title { font-family: var(--display); font-size: clamp(28px, 3.6vw, 44px); font-weight: 800; line-height: 1.12; letter-spacing: -0.025em; }
 
-/* 3-Row Alternating Moving Logo Wall (Wide White Cards on Soft Cream Canvas, Staggered Brickwork) */
+/* 3-Row Staggered Floating Logo Wall (9 Unique Brand Logos — 3 Per Row, Zero Duplicates) */
 .q-logo-wall {
-  position: relative; width: 100%; max-width: 1400px; margin: 0 auto; overflow: hidden;
+  --sway: 46px;
+  position: relative; width: 100%; max-width: 1240px; margin: 0 auto; overflow: hidden;
   display: flex; flex-direction: column; gap: 18px; padding: 8px 0;
-  mask-image: linear-gradient(to right, transparent, #000 9%, #000 91%, transparent);
-  -webkit-mask-image: linear-gradient(to right, transparent, #000 9%, #000 91%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
 }
-.q-logo-row { width: 100%; overflow: hidden; padding: 2px 0; }
-.q-logo-track { display: flex; width: max-content; gap: 18px; will-change: transform; }
-.q-logo-track--left { animation: qLogoScrollLeft 38s linear infinite; }
-.q-logo-track--right { animation: qLogoScrollRight 42s linear infinite; margin-left: -140px; }
-.q-logo-track--left-fast { animation: qLogoScrollLeft 34s linear infinite; }
+.q-logo-row { width: 100%; overflow: hidden; padding: 2px 0; display: flex; justify-content: center; }
+.q-logo-track { display: flex; width: max-content; gap: 20px; will-change: transform; }
+.q-logo-track--left { animation: qLogoSwayA 9s ease-in-out infinite alternate; }
+.q-logo-track--right { animation: qLogoSwayB 10.5s ease-in-out infinite alternate; }
+.q-logo-track--left-fast { animation: qLogoSwayC 8.5s ease-in-out infinite alternate; }
 .q-logo-row:hover .q-logo-track { animation-play-state: paused; }
-@keyframes qLogoScrollLeft {
-  from { transform: translate3d(0, 0, 0); }
-  to { transform: translate3d(-50%, 0, 0); }
+@keyframes qLogoSwayA {
+  from { transform: translate3d(calc(var(--sway) * -1), 0, 0); }
+  to { transform: translate3d(calc(var(--sway) * 0.75), 0, 0); }
 }
-@keyframes qLogoScrollRight {
-  from { transform: translate3d(-50%, 0, 0); }
-  to { transform: translate3d(0, 0, 0); }
+@keyframes qLogoSwayB {
+  from { transform: translate3d(var(--sway), 0, 0); }
+  to { transform: translate3d(calc(var(--sway) * -1), 0, 0); }
+}
+@keyframes qLogoSwayC {
+  from { transform: translate3d(calc(var(--sway) * -0.7), 0, 0); }
+  to { transform: translate3d(var(--sway), 0, 0); }
 }
 .q-logo-pill {
-  flex: none; width: 286px; height: 96px; padding: 18px 28px;
+  flex: none; width: 310px; height: 100px; padding: 18px 28px;
   border-radius: 12px; background: #ffffff; border: 0;
   display: flex; align-items: center; justify-content: center;
   box-shadow: 0 2px 14px rgba(17, 20, 13, 0.035);
@@ -334,7 +339,7 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
   box-shadow: 0 12px 26px -14px rgba(17, 20, 13, 0.16);
 }
 .q-logo-pill img {
-  max-height: 46px; max-width: 162px; width: auto; height: auto; object-fit: contain;
+  max-height: 48px; max-width: 170px; width: auto; height: auto; object-fit: contain;
   border-radius: 6px; transition: transform 0.25s var(--ease);
 }
 .q-logo-pill img[src*="brand-8-oebag"] { filter: invert(0.92) contrast(1.2); }
@@ -1164,11 +1169,10 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
   .q-menu-toggle { width: 36px; height: 36px; font-size: 16px; }
   .q-photo-strip, .q-footer-cols { grid-template-columns: minmax(0, 1fr); }
   .q-bento-qr-row { flex-wrap: wrap; gap: 10px; }
-  .q-logo-wall { gap: 12px; }
+  .q-logo-wall { --sway: 24px; gap: 12px; }
   .q-logo-track { gap: 12px; }
-  .q-logo-track--right { margin-left: -76px; }
-  .q-logo-pill { width: 186px; height: 72px; padding: 12px 18px; border-radius: 10px; }
-  .q-logo-pill img { max-height: 36px; max-width: 118px; }
+  .q-logo-pill { width: 146px; height: 68px; padding: 10px 14px; border-radius: 10px; }
+  .q-logo-pill img { max-height: 36px; max-width: 108px; }
   .q-hero-ctas .q-btn-lime, .q-hero-ctas .q-btn-darkpill { width: 100%; justify-content: center; }
   .q-float-chat { right: 12px; bottom: 12px; padding: 5px 12px 5px 5px; font-size: 12px; gap: 8px; }
   .q-float-avatar-wrap, .q-float-avatar { width: 30px; height: 30px; }
