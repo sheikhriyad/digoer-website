@@ -301,18 +301,18 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
 .q-sec--olive .q-pill svg, .q-subhero .q-pill svg { fill: var(--lime); }
 .q-sec-title { font-family: var(--display); font-size: clamp(28px, 3.6vw, 44px); font-weight: 800; line-height: 1.12; letter-spacing: -0.025em; }
 
-/* 3-Row Alternating Moving Logo Wall (Logo-Only + Soft Edge Fade + Oebag Contrast Fix) */
+/* 3-Row Alternating Moving Logo Wall (Wide White Cards on Soft Cream Canvas, Staggered Brickwork) */
 .q-logo-wall {
-  position: relative; width: 100%; max-width: 1140px; margin: 0 auto; overflow: hidden;
-  display: flex; flex-direction: column; gap: 16px; padding: 6px 0;
-  mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
-  -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+  position: relative; width: 100%; max-width: 1400px; margin: 0 auto; overflow: hidden;
+  display: flex; flex-direction: column; gap: 18px; padding: 8px 0;
+  mask-image: linear-gradient(to right, transparent, #000 9%, #000 91%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 9%, #000 91%, transparent);
 }
-.q-logo-row { width: 100%; overflow: hidden; padding: 4px 0; }
-.q-logo-track { display: flex; width: max-content; gap: 16px; will-change: transform; }
-.q-logo-track--left { animation: qLogoScrollLeft 34s linear infinite; }
-.q-logo-track--right { animation: qLogoScrollRight 38s linear infinite; }
-.q-logo-track--left-fast { animation: qLogoScrollLeft 30s linear infinite; }
+.q-logo-row { width: 100%; overflow: hidden; padding: 2px 0; }
+.q-logo-track { display: flex; width: max-content; gap: 18px; will-change: transform; }
+.q-logo-track--left { animation: qLogoScrollLeft 38s linear infinite; }
+.q-logo-track--right { animation: qLogoScrollRight 42s linear infinite; margin-left: -140px; }
+.q-logo-track--left-fast { animation: qLogoScrollLeft 34s linear infinite; }
 .q-logo-row:hover .q-logo-track { animation-play-state: paused; }
 @keyframes qLogoScrollLeft {
   from { transform: translate3d(0, 0, 0); }
@@ -323,22 +323,22 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
   to { transform: translate3d(0, 0, 0); }
 }
 .q-logo-pill {
-  flex: none; width: 196px; height: 86px; padding: 16px 22px;
-  border-radius: 18px; background: #ffffff; border: 1px solid var(--line);
+  flex: none; width: 286px; height: 96px; padding: 18px 28px;
+  border-radius: 12px; background: #ffffff; border: 0;
   display: flex; align-items: center; justify-content: center;
-  box-shadow: 0 10px 24px -20px rgba(17, 20, 13, 0.24);
-  transition: transform 0.22s var(--ease), border-color 0.2s, box-shadow 0.22s;
+  box-shadow: 0 2px 14px rgba(17, 20, 13, 0.035);
+  transition: transform 0.22s var(--ease), box-shadow 0.22s;
 }
 .q-logo-pill:hover {
-  transform: translateY(-2px); border-color: var(--lime-border);
-  box-shadow: 0 16px 32px -18px rgba(17, 20, 13, 0.26);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px -14px rgba(17, 20, 13, 0.16);
 }
 .q-logo-pill img {
-  max-height: 48px; max-width: 138px; width: auto; height: auto; object-fit: contain;
+  max-height: 46px; max-width: 162px; width: auto; height: auto; object-fit: contain;
   border-radius: 6px; transition: transform 0.25s var(--ease);
 }
 .q-logo-pill img[src*="brand-8-oebag"] { filter: invert(0.92) contrast(1.2); }
-.q-logo-pill:hover img { transform: scale(1.06); }
+.q-logo-pill:hover img { transform: scale(1.05); }
 
 /* Interactive Split Services Accordion with Smooth Transitions */
 .q-split-services { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 36px; align-items: start; }
@@ -1164,10 +1164,11 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
   .q-menu-toggle { width: 36px; height: 36px; font-size: 16px; }
   .q-photo-strip, .q-footer-cols { grid-template-columns: minmax(0, 1fr); }
   .q-bento-qr-row { flex-wrap: wrap; gap: 10px; }
-  .q-logo-wall { gap: 10px; }
-  .q-logo-track { gap: 10px; }
-  .q-logo-pill { width: 148px; height: 70px; padding: 12px 16px; border-radius: 14px; }
-  .q-logo-pill img { max-height: 38px; max-width: 108px; }
+  .q-logo-wall { gap: 12px; }
+  .q-logo-track { gap: 12px; }
+  .q-logo-track--right { margin-left: -76px; }
+  .q-logo-pill { width: 186px; height: 72px; padding: 12px 18px; border-radius: 10px; }
+  .q-logo-pill img { max-height: 36px; max-width: 118px; }
   .q-hero-ctas .q-btn-lime, .q-hero-ctas .q-btn-darkpill { width: 100%; justify-content: center; }
   .q-float-chat { right: 12px; bottom: 12px; padding: 5px 12px 5px 5px; font-size: 12px; gap: 8px; }
   .q-float-avatar-wrap, .q-float-avatar { width: 30px; height: 30px; }
