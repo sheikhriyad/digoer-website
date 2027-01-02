@@ -49,12 +49,8 @@
     if (!site) return;
     window.__digoerSiteData = site;
 
-    // Default Theme if user hasn't picked one manually
-    try {
-      if (!localStorage.getItem('digoer-theme') && site.brand && site.brand.defaultPalette) {
-        document.documentElement.setAttribute('data-palette', site.brand.defaultPalette);
-      }
-    } catch (_) {}
+    // Unified Olive Lime brand palette
+    document.documentElement.setAttribute('data-palette', 'olive');
 
     // Floating Dock WhatsApp & Portrait
     var waBd = site.whatsapp && site.whatsapp.bangladesh;

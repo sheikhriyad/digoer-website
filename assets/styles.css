@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
 
-/* Theme 1 (Default — Theme 2 Olive Lime): Digoer Olive Lime */
+/* Digoer Olive Lime Brand Palette */
 :root,
 html[data-palette="olive"] {
   --olive: #141a0d;
@@ -17,58 +17,6 @@ html[data-palette="olive"] {
   --line: #e4e8dc;
   --dark-line: rgba(255, 255, 255, 0.12);
   --ribbon-tint: rgba(183, 225, 61, 0.13);
-}
-
-/* Theme 2: Digoer Obsidian Gold */
-html[data-palette="gold"] {
-  --olive: #0f131f;
-  --olive-2: #192033;
-  --footer-bg: #0b0e17;
-  --lime: #f4d77b;
-  --lime-soft: #fdf7df;
-  --lime-border: #cfa434;
-  --accent-text: #8c6608;
-  --bg: #ffffff;
-  --cream: #f8f9fc;
-  --ink: #10131c;
-  --muted: #565c6b;
-  --line: #e4e7ef;
-  --dark-line: rgba(255, 255, 255, 0.12);
-  --ribbon-tint: rgba(244, 215, 123, 0.12);
-}
-
-/* Theme 3: Cobalt Electric */
-html[data-palette="cobalt"] {
-  --olive: #080f1e;
-  --olive-2: #101d38;
-  --footer-bg: #060b16;
-  --lime: #38bdf8;
-  --lime-soft: #e0f2fe;
-  --lime-border: #0284c7;
-  --accent-text: #0369a1;
-  --bg: #ffffff;
-  --cream: #f6faff;
-  --ink: #0f172a;
-  --muted: #4e5d75;
-  --line: #e0e8f5;
-  --ribbon-tint: rgba(56, 189, 248, 0.13);
-}
-
-/* Theme 4: Emerald Mint */
-html[data-palette="emerald"] {
-  --olive: #081c15;
-  --olive-2: #113025;
-  --footer-bg: #06140f;
-  --lime: #52e3a4;
-  --lime-soft: #ddfbed;
-  --lime-border: #10b981;
-  --accent-text: #047857;
-  --bg: #ffffff;
-  --cream: #f5fbf8;
-  --ink: #0d1f18;
-  --muted: #4b6359;
-  --line: #dcebe4;
-  --ribbon-tint: rgba(82, 227, 164, 0.12);
 }
 
 :root {
@@ -154,24 +102,6 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
 .q-header.is-scrolled .q-nav-link.is-active { background: var(--cream); color: var(--ink); }
 
 .q-header-actions { display: flex; align-items: center; gap: 10px; flex: none; }
-
-/* Live Theme Color Picker Pills */
-.q-theme-picker {
-  display: inline-flex; align-items: center; gap: 5px;
-  padding: 5px 8px; border-radius: 999px;
-  background: rgba(255, 255, 255, 0.10); border: 1px solid rgba(255, 255, 255, 0.22);
-}
-.q-header.is-scrolled .q-theme-picker { background: var(--cream); border-color: var(--line); }
-.q-swatch {
-  width: 16px; height: 16px; border-radius: 50%; border: 2px solid transparent; cursor: pointer;
-  transition: transform 0.18s, border-color 0.18s;
-}
-.q-swatch:hover { transform: scale(1.18); }
-.q-swatch.is-active { border-color: #ffffff; box-shadow: 0 0 0 1.5px var(--ink); transform: scale(1.12); }
-.q-sw-gold { background: #f4d77b; }
-.q-sw-olive { background: #b7e13d; }
-.q-sw-cobalt { background: #38bdf8; }
-.q-sw-emerald { background: #52e3a4; }
 
 .q-btn-outline {
   height: 38px; padding: 0 18px; border-radius: 999px;
@@ -1240,8 +1170,6 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
   .q-header-inner { padding-inline: 14px; gap: 8px; }
   .q-logo { font-size: 19px; gap: 7px; }
   .q-logo-badge { width: 30px; height: 30px; font-size: 14px; }
-  .q-theme-picker { padding: 4px 6px; gap: 4px; }
-  .q-swatch { width: 14px; height: 14px; }
   .q-menu-toggle { width: 36px; height: 36px; font-size: 16px; }
   .q-photo-strip, .q-footer-cols { grid-template-columns: minmax(0, 1fr); }
   .q-bento-qr-row { flex-wrap: wrap; gap: 10px; }

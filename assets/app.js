@@ -1,20 +1,7 @@
 (function () {
-  // 1. Live Multi-Palette Theme Switcher (persisted in localStorage, defaults to olive)
-  var rootEl = document.documentElement;
-  var savedPalette = 'olive';
-  try { savedPalette = localStorage.getItem('digoer-theme') || 'olive'; } catch (_) {}
-  function setPalette(p) {
-    rootEl.setAttribute('data-palette', p);
-    try { localStorage.setItem('digoer-theme', p); } catch (_) {}
-    document.querySelectorAll('.q-swatch').forEach(function (btn) {
-      btn.classList.toggle('is-active', btn.getAttribute('data-pal') === p);
-    });
-  }
-  setPalette(savedPalette);
-  document.addEventListener('click', function (e) {
-    var sw = e.target.closest('.q-swatch');
-    if (sw) setPalette(sw.getAttribute('data-pal'));
-  });
+  // 1. Unified Olive Lime Brand Theme
+  document.documentElement.setAttribute('data-palette', 'olive');
+  try { localStorage.removeItem('digoer-theme'); } catch (_) {}
 
   // 2. Sticky header transition on scroll
   var hdr = document.getElementById('qHeader');
