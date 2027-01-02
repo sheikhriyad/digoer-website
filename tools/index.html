@@ -150,7 +150,7 @@
       <div class="q-cap-card" style="padding:28px;background:var(--cream);">
         <div class="q-tabs" style="margin-bottom:20px;">
           <button type="button" class="q-tab is-active" data-tab="wb-img">Image Compressor KB</button>
-          <button type="button" class="q-tab" data-tab="wb-qr">QR Share Link Studio</button>
+          <button type="button" class="q-tab" data-tab="wb-qr">R2 File Share &amp; QR</button>
         </div>
 
         <div class="q-wb-pane is-active" data-panel="wb-img">
@@ -158,7 +158,7 @@
             <div id="qImgDrop" style="border:2px dashed var(--lime-border);border-radius:16px;padding:24px;text-align:center;background:#ffffff;cursor:pointer;">
               <input id="qImgInput" type="file" accept="image/png,image/jpeg,image/webp,image/avif" style="display:none;" />
               <strong style="display:block;font-size:15px;">Drop an image or click to upload</strong>
-              <span style="display:block;font-size:12.5px;color:var(--muted);margin-top:4px;">Runs 100% locally in your browser &middot; Zero uploads</span>
+              <span style="display:block;font-size:12.5px;color:var(--muted);margin-top:4px;">Runs 100% locally in your browser &middot; Zero cPanel CPU</span>
             </div>
             <div style="display:flex;flex-direction:column;gap:10px;">
               <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;">
@@ -175,11 +175,16 @@
         <div class="q-wb-pane" data-panel="wb-qr">
           <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;">
             <div style="flex:1;min-width:240px;display:flex;flex-direction:column;gap:10px;">
-              <span class="mono" style="font-size:11.5px;color:var(--accent-text);font-weight:700;">INSTANT SHARE LINK &amp; QR</span>
-              <input id="qQrInput" class="q-field" type="url" value="https://digoer.com/file-share/" placeholder="Paste any R2 / cloud share link..." />
+              <span class="mono" style="font-size:11.5px;color:var(--accent-text);font-weight:700;">CLOUDFLARE R2 EDGE UPLOAD &amp; QR (ZERO CPANEL LOAD)</span>
+              <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;">
+                <input id="qR2File" class="q-field" type="file" />
+                <select id="qR2Hours" class="q-field"><option value="24" selected>Expires in 24 Hours</option><option value="72">Expires in 3 Days</option><option value="168">Expires in 7 Days</option></select>
+              </div>
+              <button type="button" id="qR2UploadBtn" class="q-btn-lime" style="height:42px;justify-content:center;">Upload to Cloudflare R2 Edge &nearr;</button>
+              <div id="qR2Status" class="is-hidden" style="padding:10px 12px;border-radius:10px;background:#ffffff;border:1px solid var(--line);font-size:12.5px;"></div>
+              <input id="qQrInput" class="q-field" type="url" value="https://digoer.com/tools/#q-tool-workbench" placeholder="Share link for QR..." />
               <div style="display:flex;flex-wrap:wrap;gap:10px;">
                 <button type="button" id="qQrCopy" class="q-filter-pill">Copy Share URL</button>
-                <a href="https://digoer.com/file-share/" class="q-btn-lime" style="height:40px;padding:0 18px;font-size:13px;">Open Full R2 Uploader &nearr;</a>
               </div>
             </div>
             <div id="qQrRender"></div>

@@ -6,7 +6,7 @@
     "email": "hello@digoer.com",
     "portrait": "assets/images/sheikh-riyad.jpg",
     "formEndpoint": "",
-    "r2ShareWorkerUrl": "https://digoer.com/file-share/",
+    "r2ShareWorkerUrl": "",
     "headlessApiUrl": ""
   },
   "whatsapp": {

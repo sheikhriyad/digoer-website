@@ -1,0 +1,7 @@
+name = "digoer-edge-tools"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[[r2_buckets]]
+binding = "DIGOER_R2"
+bucket_name = "digoer-file-shares"

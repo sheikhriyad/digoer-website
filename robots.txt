@@ -1,6 +1,7 @@
 User-agent: *
 Disallow: /wp-admin/
 Disallow: /admin/
+Disallow: /workers/
 Allow: /wp-admin/admin-ajax.php
 
 Sitemap: https://digoer.com/sitemap.xml

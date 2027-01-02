@@ -166,4 +166,45 @@
       setTimeout(function () { qrCopyBtn.textContent = 'Copy Share URL'; }, 1800);
     });
   }
+
+  // Zero-cPanel Cloudflare R2 Edge File Uploader wiring
+  var r2FileEl = document.getElementById('qR2File');
+  var r2HoursEl = document.getElementById('qR2Hours');
+  var r2Btn = document.getElementById('qR2UploadBtn');
+  var r2Status = document.getElementById('qR2Status');
+  if (r2Btn) {
+    r2Btn.addEventListener('click', async function () {
+      if (!r2Status) return;
+      var f = r2FileEl && r2FileEl.files && r2FileEl.files[0];
+      if (!f) {
+        r2Status.textContent = 'Select a file first to upload via Cloudflare R2 Edge.';
+        r2Status.classList.remove('is-hidden');
+        return;
+      }
+      var siteData = window.__digoerSiteData || {};
+      var workerBase = (siteData.brand && siteData.brand.r2ShareWorkerUrl || '').replace(/\/$/, '');
+      if (!workerBase || workerBase === 'https://digoer.com/file-share') {
+        r2Status.innerHTML = 'Deploy <code>workers/r2-file-share/</code> on Cloudflare Workers (e.g. <code>https://share.digoer.com</code>) and save that URL inside <a href="../admin/" style="color:var(--accent-text);text-decoration:underline;">/admin/ &rarr; WhatsApp &amp; Settings</a> so uploads run outside cPanel.';
+        r2Status.classList.remove('is-hidden');
+        return;
+      }
+      r2Status.textContent = 'Uploading directly to Cloudflare R2 Edge...';
+      r2Status.classList.remove('is-hidden');
+      try {
+        var fd = new FormData();
+        fd.append('file', f);
+        fd.append('hours', r2HoursEl ? r2HoursEl.value : '24');
+        var res = await fetch(workerBase + '/api/upload', { method: 'POST', body: fd });
+        var json = await res.json();
+        if (!res.ok || !json.shareUrl) throw new Error(json.error || ('HTTP ' + res.status));
+        if (qrUrlInput) {
+          qrUrlInput.value = json.shareUrl;
+          drawSharePreview();
+        }
+        r2Status.innerHTML = 'Ready on R2! <a href="' + json.shareUrl + '" target="_blank" rel="noopener" style="color:var(--accent-text);font-weight:700;text-decoration:underline;">' + json.shareUrl + '</a>';
+      } catch (err) {
+        r2Status.textContent = 'Edge upload error: ' + err.message;
+      }
+    });
+  }
 })();
