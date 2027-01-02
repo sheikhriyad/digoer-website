@@ -820,9 +820,60 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
   font-size: 13px; color: rgba(255, 255, 255, 0.62);
 }
 
-/* Floating Bottom-Right Chat Launcher */
+/* Floating Bottom-Right Chat Launcher + Quick WhatsApp Menu */
+.q-float-dock {
+  position: fixed; right: 20px; bottom: 20px; z-index: 75;
+  display: flex; flex-direction: column; align-items: flex-end; gap: 10px;
+  transition: opacity 0.25s;
+}
+.q-float-menu {
+  width: min(312px, calc(100vw - 24px));
+  border-radius: 20px; padding: 14px;
+  background: #ffffff; color: var(--ink); border: 1px solid var(--line);
+  box-shadow: 0 26px 56px -14px rgba(17, 20, 13, 0.34);
+  display: flex; flex-direction: column; gap: 8px;
+  transform-origin: bottom right;
+  animation: qFloatMenuIn 0.2s var(--ease);
+}
+.q-float-menu[hidden] { display: none; }
+@keyframes qFloatMenuIn {
+  from { opacity: 0; transform: translateY(8px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.q-float-menu-head {
+  display: flex; align-items: center; gap: 10px; padding: 4px 4px 10px;
+  border-bottom: 1px solid var(--line);
+}
+.q-float-menu-head img {
+  width: 36px; height: 36px; border-radius: 50%; object-fit: cover; object-position: center 18%;
+  border: 2px solid var(--lime); flex: none;
+}
+.q-float-menu-close {
+  margin-left: auto; width: 28px; height: 28px; border-radius: 50%;
+  border: 1px solid var(--line); background: var(--cream); color: var(--muted);
+  display: grid; place-items: center; cursor: pointer; font-size: 13px; font-weight: 700;
+}
+.q-float-menu-close:hover { background: var(--olive); color: var(--lime); border-color: var(--olive); }
+.q-float-opt {
+  display: flex; align-items: center; gap: 11px; padding: 10px 12px;
+  border-radius: 13px; border: 1px solid var(--line); background: var(--cream);
+  transition: transform 0.16s, border-color 0.16s, background 0.16s;
+}
+.q-float-opt:hover {
+  transform: translateY(-1px); border-color: var(--lime-border); background: #ffffff;
+}
+.q-float-opt-icon {
+  width: 34px; height: 34px; border-radius: 10px; flex: none;
+  background: #25d366; color: #ffffff; display: grid; place-items: center;
+}
+.q-float-opt.is-brief .q-float-opt-icon { background: var(--olive); color: var(--lime); }
+.q-float-opt-icon svg { width: 18px; height: 18px; fill: currentColor; }
+.q-float-opt-text { min-width: 0; flex: 1; }
+.q-float-opt-text strong { display: block; font-size: 13px; font-weight: 700; color: var(--ink); line-height: 1.25; }
+.q-float-opt-text span { display: block; font-family: var(--mono); font-size: 11.5px; color: var(--accent-text); font-weight: 700; margin-top: 2px; }
+.q-float-opt-arr { font-size: 14px; font-weight: 700; color: var(--muted); }
+
 .q-float-chat {
-  position: fixed; right: 20px; bottom: 20px; z-index: 70;
   padding: 6px 16px 6px 6px; border-radius: 999px;
   background: #ffffff; color: var(--ink); border: 1px solid var(--line);
   box-shadow: 0 18px 40px -10px rgba(0, 0, 0, 0.35);
@@ -1174,6 +1225,7 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
   .q-logo-pill { width: 146px; height: 68px; padding: 10px 14px; border-radius: 10px; }
   .q-logo-pill img { max-height: 36px; max-width: 108px; }
   .q-hero-ctas .q-btn-lime, .q-hero-ctas .q-btn-darkpill { width: 100%; justify-content: center; }
-  .q-float-chat { right: 12px; bottom: 12px; padding: 5px 12px 5px 5px; font-size: 12px; gap: 8px; }
+  .q-float-dock { right: 12px; bottom: 12px; }
+  .q-float-chat { padding: 5px 12px 5px 5px; font-size: 12px; gap: 8px; }
   .q-float-avatar-wrap, .q-float-avatar { width: 30px; height: 30px; }
 }
