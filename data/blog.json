@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "graphic-design-that-works",
+    "categoryKey": "design",
+    "categoryLabel": "Design",
+    "date": "02 Nov",
+    "readTime": "2 min read",
+    "featured": true,
+    "title": "What is Graphic Design? A Comprehensive Guide",
+    "img": "assets/images/j1.jpg",
+    "url": "blog/graphic-design-that-works/",
+    "excerpt": "A clear look at how visual choices help a brand communicate, build recognition, and make information easier to understand.",
+    "sections": [
+      {
+        "heading": "Why visual clarity matters",
+        "body": "Good graphic design is more than decoration. It organizes visual hierarchy so visitors understand what matters most within the first three seconds of landing on your page."
+      },
+      {
+        "heading": "Consistent visual touchpoints",
+        "body": "Whether on product packaging, social campaigns, or your website UI, consistent typography, spacing, and color palettes build immediate brand recognition."
+      },
+      {
+        "heading": "Designing for speed and usability",
+        "body": "Clean vector assets, compressed modern image formats (WebP/AVIF), and deliberate white space keep pages lightweight and readable on both mobile and desktop."
+      }
+    ]
+  },
+  {
+    "slug": "shopify-or-wordpress-for-your-store",
+    "categoryKey": "ecom",
+    "categoryLabel": "E-commerce",
+    "date": "14 Sep",
+    "readTime": "2 min read",
+    "featured": false,
+    "title": "Shopify or WordPress: Which Fits Your Online Store?",
+    "img": "assets/images/j2.png",
+    "url": "blog/shopify-or-wordpress-for-your-store/",
+    "excerpt": "A practical way to compare the two platforms by looking at your team, workflow, content needs, and plans for growth.",
+    "sections": [
+      {
+        "heading": "When Shopify shines",
+        "body": "If your team prioritizes hassle-free hosted checkout, multi-currency storefront management, and minimal server maintenance, Shopify keeps focus squarely on products and marketing."
+      },
+      {
+        "heading": "When WordPress + WooCommerce fits better",
+        "body": "If content marketing, custom data structures, or deep editorial control drive your business alongside commerce, custom zero-bloat WordPress architecture gives you full flexibility."
+      }
+    ]
+  },
+  {
+    "slug": "website-backup-basics",
+    "categoryKey": "care",
+    "categoryLabel": "Website care",
+    "date": "20 May",
+    "readTime": "2 min read",
+    "featured": false,
+    "title": "A Practical Guide to Website Backups",
+    "img": "assets/images/j3.png",
+    "url": "blog/website-backup-basics/",
+    "excerpt": "What to include in a backup routine, how to store copies safely, and why a restore check belongs in the plan.",
+    "sections": [
+      {
+        "heading": "Off-site storage matters",
+        "body": "Storing backups on the same cPanel server puts your recovery at risk if hosting issues occur. Offloading compressed snapshots to Cloudflare R2 or isolated cloud storage protects both database and media."
+      },
+      {
+        "heading": "Test restores periodically",
+        "body": "A backup is only reliable once tested. Schedule clean periodic restore verifications alongside removing unused drafts, transients, and duplicate thumbnails."
+      }
+    ]
+  }
+]

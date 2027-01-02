@@ -1,0 +1,129 @@
+{
+  "services": [
+    {
+      "id": "wp",
+      "num": "01",
+      "title": "WordPress Development",
+      "headline": "Built for Clarity, Speed & Team Control",
+      "summary": "Custom websites designed for clear journeys, easy management and reliable performance.",
+      "img": "assets/images/p1.jpg",
+      "panelTitle": "WordPress Core Capabilities",
+      "panelItems": [
+        "Custom CPT Architecture",
+        "Elementor Zero-Bloat",
+        "Rank Math Technical SEO",
+        "/llms.txt AEO Ready",
+        "95+ Core Web Vitals",
+        "Easy Team Handover"
+      ],
+      "ctaLabel": "Discuss WordPress Project ↗",
+      "secondaryLabel": "See Austria Govt Work",
+      "secondaryUrl": "portfolio/austria-government/"
+    },
+    {
+      "id": "sh",
+      "num": "02",
+      "title": "Shopify Development",
+      "headline": "Storefronts Built for Discovery & Sales",
+      "summary": "E-commerce storefronts shaped around product discovery, customer experience and conversion.",
+      "img": "assets/images/p2.jpg",
+      "panelTitle": "Shopify & E-Commerce Core",
+      "panelItems": [
+        "Custom Storefront UI",
+        "Product Discovery UX",
+        "Conversion Checkout",
+        "Mobile Speed Tuning",
+        "Collection Architecture",
+        "Retention Flows"
+      ],
+      "ctaLabel": "Discuss Shopify Store ↗",
+      "secondaryLabel": "View Costheta Store",
+      "secondaryUrl": "portfolio/costheta-fashions/"
+    },
+    {
+      "id": "dm",
+      "num": "03",
+      "title": "Digital Marketing",
+      "headline": "Reach the Right Audience Consistently",
+      "summary": "Campaign planning and channel execution to help your brand reach the right people.",
+      "img": "assets/images/j1.jpg",
+      "panelTitle": "Digital Marketing Core",
+      "panelItems": [
+        "Campaign Planning",
+        "Paid Social & Search",
+        "Funnel Analytics",
+        "Conversion Audits",
+        "Audience Targeting",
+        "Landing Page UX"
+      ],
+      "ctaLabel": "Plan Growth Campaign ↗"
+    },
+    {
+      "id": "gd",
+      "num": "04",
+      "title": "Graphics Design",
+      "headline": "Visual Systems That Stand Apart",
+      "summary": "Consistent visual assets that communicate your brand clearly across digital touchpoints.",
+      "img": "assets/images/p3.webp",
+      "panelTitle": "Brand & Graphic Design Core",
+      "panelItems": [
+        "Visual Identity Systems",
+        "Digital Ad Creatives",
+        "UI Component Kits",
+        "3D & Spatial Visuals",
+        "Typography Hierarchy",
+        "Consistent Brand Assets"
+      ],
+      "ctaLabel": "Discuss Design Work ↗",
+      "secondaryLabel": "See 3D Visualization",
+      "secondaryUrl": "portfolio/architectural-visualization/"
+    },
+    {
+      "id": "em",
+      "num": "05",
+      "title": "Email Marketing",
+      "headline": "Communication Built for Retention",
+      "summary": "Useful communication that supports customer relationships and retention.",
+      "img": "assets/images/j2.png",
+      "panelTitle": "Email & Lifecycle Core",
+      "panelItems": [
+        "Welcome Automations",
+        "Cart Recovery Flows",
+        "Customer Retention",
+        "Clean HTML Templates",
+        "Segmentation Setup",
+        "Deliverability Care"
+      ],
+      "ctaLabel": "Plan Email Flows ↗"
+    },
+    {
+      "id": "cs",
+      "num": "06",
+      "title": "Cyber Security",
+      "headline": "Practical Protection & Clean Backups",
+      "summary": "Security-minded setup and practical safeguards for your digital presence.",
+      "img": "assets/images/j3.png",
+      "panelTitle": "Cyber Security & Backups Core",
+      "panelItems": [
+        "WordPress Hardening",
+        "Verified Off-Site Backups",
+        "Cloudflare R2 Offload",
+        "Malware & Bloat Clean",
+        "Access Controls",
+        "Restore Drills"
+      ],
+      "ctaLabel": "Audit Security & Backups ↗"
+    }
+  ],
+  "roiSteps": [
+    { "step": "01", "tag": "01 · DISCOVER", "title": "Problem Analysis", "desc": "We understand the challenge and identify the areas that need attention." },
+    { "step": "02", "tag": "02 · STRATEGY", "title": "Find Solutions", "desc": "We develop tailored solutions aligned with your goals." },
+    { "step": "03", "tag": "03 · EXECUTE", "title": "Build & Develop", "desc": "We bring the solution to life through thoughtful design and development." },
+    { "step": "04", "tag": "04 · SCALE", "title": "Launch & Improve", "desc": "We review, refine and help the experience move forward." }
+  ],
+  "howWeWork": [
+    { "step": "01", "tag": "STEP 01 · DISCOVER", "title": "Understand", "desc": "We learn about your business, audience and the challenge to solve." },
+    { "step": "02", "tag": "STEP 02 · STRATEGY", "title": "Plan", "desc": "We shape the scope, priorities and a practical direction for the work." },
+    { "step": "03", "tag": "STEP 03 · EXECUTE", "title": "Create & develop", "desc": "We design, build and refine the agreed solution with your feedback." }
+  ]
+}

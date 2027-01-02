@@ -11,10 +11,9 @@
     });
   }
   setPalette(savedPalette);
-  document.querySelectorAll('.q-swatch').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      setPalette(btn.getAttribute('data-pal'));
-    });
+  document.addEventListener('click', function (e) {
+    var sw = e.target.closest('.q-swatch');
+    if (sw) setPalette(sw.getAttribute('data-pal'));
   });
 
   // 2. Sticky header transition on scroll
@@ -88,12 +87,7 @@
     setTimeout(function () { span.remove(); }, 600);
   });
 
-  // 6. Interactive Services Split Accordion (01-06) + Panel Pop Animation
-  var srvItems = document.querySelectorAll('.q-srv-item');
-  var coreTitle = document.getElementById('qCoreTitle');
-  var coreBullets = document.getElementById('qCoreBullets');
-  var coreImg = document.getElementById('qCoreImg');
-  var corePanel = document.querySelector('.q-core-panel');
+  // 6. Interactive Services Split Accordion (01-06, Event Delegated)
   var basePath = document.body.getAttribute('data-base') || './';
   var coreMap = {
     wp: {
@@ -127,82 +121,87 @@
       items: ['WordPress Hardening', 'Verified Off-Site Backups', 'Cloudflare R2 Offload', 'Malware & Bloat Clean', 'Access Controls', 'Restore Drills']
     }
   };
-  srvItems.forEach(function (item) {
-    var btn = item.querySelector('.q-srv-btn');
-    if (!btn) return;
-    btn.addEventListener('click', function () {
-      srvItems.forEach(function (x) { x.classList.remove('is-active'); });
-      item.classList.add('is-active');
-      var key = item.getAttribute('data-srv');
-      var data = coreMap[key];
-      if (data && coreTitle && coreBullets && coreImg) {
-        coreTitle.textContent = data.title;
-        coreBullets.innerHTML = data.items.map(function (i) { return '<li>' + i + '</li>'; }).join('');
-        coreImg.src = basePath + data.img;
-        if (corePanel) {
-          corePanel.classList.remove('is-pulse');
-          void corePanel.offsetWidth;
-          corePanel.classList.add('is-pulse');
-        }
+  document.addEventListener('click', function (e) {
+    var srvBtn = e.target.closest('.q-srv-btn');
+    if (!srvBtn) return;
+    var item = srvBtn.closest('.q-srv-item');
+    if (!item) return;
+    document.querySelectorAll('.q-srv-item').forEach(function (x) { x.classList.remove('is-active'); });
+    item.classList.add('is-active');
+    var key = item.getAttribute('data-srv');
+    var data = coreMap[key];
+    var coreTitle = document.getElementById('qCoreTitle');
+    var coreBullets = document.getElementById('qCoreBullets');
+    var coreImg = document.getElementById('qCoreImg');
+    var corePanel = document.querySelector('.q-core-panel');
+    if (data && coreTitle && coreBullets && coreImg) {
+      coreTitle.textContent = data.title;
+      coreBullets.innerHTML = data.items.map(function (i) { return '<li>' + i + '</li>'; }).join('');
+      coreImg.src = basePath + data.img;
+      if (corePanel) {
+        corePanel.classList.remove('is-pulse');
+        void corePanel.offsetWidth;
+        corePanel.classList.add('is-pulse');
       }
-    });
+    }
   });
 
-  // 7. Interactive World Map Moving Flag Pins
-  var mapTitle = document.getElementById('qMapCountry');
-  var mapNote = document.getElementById('qMapNote');
+  // 7. Interactive World Map Moving Flag Pins (Event Delegated)
   function selectMapCountry(country, note) {
+    var mapTitle = document.getElementById('qMapCountry');
+    var mapNote = document.getElementById('qMapNote');
     document.querySelectorAll('.q-pin, .q-flag-chip').forEach(function (el) {
       el.classList.toggle('is-active', el.getAttribute('data-country') === country);
     });
     if (mapTitle && country) mapTitle.textContent = country;
     if (mapNote && note) mapNote.textContent = note;
   }
-  document.querySelectorAll('.q-pin, .q-flag-chip').forEach(function (el) {
-    el.addEventListener('click', function () {
-      selectMapCountry(el.getAttribute('data-country'), el.getAttribute('data-note'));
+  document.addEventListener('click', function (e) {
+    var pin = e.target.closest('.q-pin, .q-flag-chip');
+    if (pin) selectMapCountry(pin.getAttribute('data-country'), pin.getAttribute('data-note'));
+  });
+
+  // 8. Interactive Tech & Tools Tabs (Event Delegated)
+  document.addEventListener('click', function (e) {
+    var tab = e.target.closest('.q-tab');
+    if (!tab) return;
+    var wrap = tab.closest('section, .wrap, main') || document;
+    wrap.querySelectorAll('.q-tab').forEach(function (t) { t.classList.remove('is-active'); });
+    tab.classList.add('is-active');
+    var target = tab.getAttribute('data-tab');
+    wrap.querySelectorAll('.q-tech-grid, .q-wb-pane').forEach(function (g) {
+      g.classList.toggle('is-active', g.getAttribute('data-panel') === target);
     });
   });
 
-  // 8. Interactive Tech & Tools Tabs
-  document.querySelectorAll('.q-tab').forEach(function (tab) {
-    tab.addEventListener('click', function () {
-      document.querySelectorAll('.q-tab').forEach(function (t) { t.classList.remove('is-active'); });
-      tab.classList.add('is-active');
-      var target = tab.getAttribute('data-tab');
-      document.querySelectorAll('.q-tech-grid').forEach(function (g) {
-        g.classList.toggle('is-active', g.getAttribute('data-panel') === target);
-      });
-    });
+  // 9. Interactive FAQ Accordion (Event Delegated)
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest('.q-faq-q');
+    if (!btn) return;
+    var item = btn.closest('.q-faq-item');
+    if (!item) return;
+    var open = item.classList.toggle('is-open');
+    var ic = btn.querySelector('.q-faq-plus');
+    if (ic) ic.textContent = open ? '–' : '+';
   });
 
-  // 9. Interactive FAQ Accordion
-  document.querySelectorAll('.q-faq-q').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var item = btn.closest('.q-faq-item');
-      var open = item.classList.toggle('is-open');
-      var ic = btn.querySelector('.q-faq-plus');
-      if (ic) ic.textContent = open ? '–' : '+';
-    });
-  });
-
-  // Portfolio Filter + Blog Search/Filter + Services Numbered Selector + Copy Link
-  document.querySelectorAll('[data-pf]').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      document.querySelectorAll('[data-pf]').forEach(function (x) { x.classList.remove('is-active'); });
-      btn.classList.add('is-active');
-      var f = btn.getAttribute('data-pf');
-      document.querySelectorAll('#portGrid [data-pcat]').forEach(function (c) {
-        c.style.display = (f === 'all' || c.getAttribute('data-pcat') === f) ? '' : 'none';
-      });
+  // Portfolio Filter (Event Delegated)
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest('[data-pf]');
+    if (!btn) return;
+    document.querySelectorAll('[data-pf]').forEach(function (x) { x.classList.remove('is-active'); });
+    btn.classList.add('is-active');
+    var f = btn.getAttribute('data-pf');
+    document.querySelectorAll('#portGrid [data-pcat]').forEach(function (c) {
+      c.style.display = (f === 'all' || c.getAttribute('data-pcat') === f) ? '' : 'none';
     });
   });
 
   // Services Page Numbered Selector (syncs #wp, #sh, #dm, #gd, #em, #cs hash)
-  var selBtns = document.querySelectorAll('.q-sel-btn');
-  var selPanels = document.querySelectorAll('.q-sel-panel[data-srv-panel]');
   function activateServiceTab(key) {
     if (!key) return;
+    var selBtns = document.querySelectorAll('.q-sel-btn');
+    var selPanels = document.querySelectorAll('.q-sel-panel[data-srv-panel]');
     var found = false;
     selBtns.forEach(function (b) {
       var m = b.getAttribute('data-srv-tab') === key;
@@ -214,14 +213,14 @@
       p.classList.toggle('is-hidden', p.getAttribute('data-srv-panel') !== key);
     });
   }
-  selBtns.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var k = btn.getAttribute('data-srv-tab');
-      activateServiceTab(k);
-      try { history.replaceState(null, '', '#' + k); } catch (_) {}
-    });
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest('.q-sel-btn');
+    if (!btn) return;
+    var k = btn.getAttribute('data-srv-tab');
+    activateServiceTab(k);
+    try { history.replaceState(null, '', '#' + k); } catch (_) {}
   });
-  if (selBtns.length) {
+  if (document.querySelector('.q-sel-btn')) {
     var initHash = (window.location.hash || '').replace('#', '');
     if (initHash) activateServiceTab(initHash);
     window.addEventListener('hashchange', function () {
@@ -229,11 +228,11 @@
     });
   }
 
-  // Blog Index Filter & Live Search
-  var blogSearch = document.getElementById('blogSearch');
-  var blogCount = document.getElementById('blogCount');
+  // Blog Index Filter & Live Search (Event Delegated)
   var activeBcat = 'all';
   function filterBlog() {
+    var blogSearch = document.getElementById('blogSearch');
+    var blogCount = document.getElementById('blogCount');
     var q = (blogSearch ? blogSearch.value : '').trim().toLowerCase();
     var shown = 0;
     document.querySelectorAll('#blogGrid [data-bcat]').forEach(function (card) {
@@ -245,189 +244,237 @@
     });
     if (blogCount) blogCount.textContent = shown + (shown === 1 ? ' article' : ' articles');
   }
-  document.querySelectorAll('[data-bcat-btn]').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      document.querySelectorAll('[data-bcat-btn]').forEach(function (b) { b.classList.remove('is-active'); });
-      btn.classList.add('is-active');
-      activeBcat = btn.getAttribute('data-bcat-btn');
-      filterBlog();
-    });
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest('[data-bcat-btn]');
+    if (!btn) return;
+    document.querySelectorAll('[data-bcat-btn]').forEach(function (b) { b.classList.remove('is-active'); });
+    btn.classList.add('is-active');
+    activeBcat = btn.getAttribute('data-bcat-btn');
+    filterBlog();
   });
-  if (blogSearch) blogSearch.addEventListener('input', filterBlog);
-
-  // Copy link button on blog posts
-  document.querySelectorAll('[data-copy-link]').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      if (navigator.clipboard) navigator.clipboard.writeText(window.location.href).catch(function () {});
-      var orig = btn.textContent;
-      btn.textContent = 'Link copied \u2713';
-      setTimeout(function () { btn.textContent = orig; }, 1800);
-    });
+  document.addEventListener('input', function (e) {
+    if (e.target && e.target.id === 'blogSearch') filterBlog();
   });
 
-  // Form Chips & Preview Notice
-  document.querySelectorAll('.q-chip-row').forEach(function (row) {
-    row.querySelectorAll('.q-chip-opt').forEach(function (c) {
-      c.addEventListener('click', function () {
-        row.querySelectorAll('.q-chip-opt').forEach(function (x) { x.classList.remove('is-active'); });
-        c.classList.add('is-active');
+  // Copy link button on blog & detail views
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest('[data-copy-link]');
+    if (!btn) return;
+    if (navigator.clipboard) navigator.clipboard.writeText(window.location.href).catch(function () {});
+    var orig = btn.textContent;
+    btn.textContent = 'Link copied ✓';
+    setTimeout(function () { btn.textContent = orig; }, 1800);
+  });
+
+  // Form Chips & Smart Inquiry Submission (supports live Webhook + WhatsApp/Mailto fallback)
+  document.addEventListener('click', function (e) {
+    var c = e.target.closest('.q-chip-opt');
+    if (!c) return;
+    var row = c.closest('.q-chip-row');
+    if (row) row.querySelectorAll('.q-chip-opt').forEach(function (x) { x.classList.remove('is-active'); });
+    c.classList.add('is-active');
+  });
+  document.addEventListener('submit', function (e) {
+    var f = e.target.closest('form[data-demo-form]');
+    if (!f) return;
+    e.preventDefault();
+    var fb = f.querySelector('.form-feedback');
+    if (!fb) return;
+
+    var inputs = Array.prototype.slice.call(f.querySelectorAll('input, select, textarea'));
+    var summary = inputs
+      .filter(function (el) { return el.type !== 'checkbox' && el.value && el.value.trim(); })
+      .map(function (el) { return (el.placeholder ? el.placeholder.replace(/\*/g, '').trim() + ': ' : '') + el.value.trim(); })
+      .join('\n');
+
+    var siteCfg = window.__digoerSiteData || {};
+    var endpoint = (siteCfg.brand && siteCfg.brand.formEndpoint) || '';
+    var bdClean = (siteCfg.whatsapp && siteCfg.whatsapp.bangladesh && siteCfg.whatsapp.bangladesh.clean) || '8801613101162';
+    var ltClean = (siteCfg.whatsapp && siteCfg.whatsapp.lithuania && siteCfg.whatsapp.lithuania.clean) || '37060035026';
+    var email = (siteCfg.brand && siteCfg.brand.email) || 'hello@digoer.com';
+    var encMsg = encodeURIComponent('Hi Digoer team, here is my project enquiry:\n\n' + summary);
+
+    if (endpoint) {
+      fb.textContent = 'Sending your brief...';
+      fb.classList.remove('is-hidden');
+      var payload = {};
+      inputs.forEach(function (el, idx) {
+        if (el.type !== 'checkbox') payload[el.name || ('field_' + idx)] = el.value;
       });
-    });
-  });
-  document.querySelectorAll('form[data-demo-form]').forEach(function (f) {
-    f.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var fb = f.querySelector('.form-feedback');
-      if (fb) {
-        fb.textContent = 'Brief captured! On digoer.com live hosting this sends directly to hello@digoer.com.';
-        fb.classList.remove('is-hidden');
-      }
-    });
+      fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(payload)
+      })
+        .then(function (r) {
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          fb.innerHTML = 'Sent directly to <strong>' + email + '</strong>. Thank you!';
+          f.reset();
+        })
+        .catch(function () {
+          fb.innerHTML = 'Brief captured! Send directly via <a href="https://wa.me/' + bdClean + '?text=' + encMsg + '" target="_blank" rel="noopener" style="text-decoration:underline;">WhatsApp BD (+8801613101162)</a> or <a href="mailto:' + email + '?body=' + encMsg + '" style="text-decoration:underline;">Email</a>.';
+        });
+    } else {
+      fb.innerHTML = 'Brief ready! Send instantly via <a href="https://wa.me/' + bdClean + '?text=' + encMsg + '" target="_blank" rel="noopener" style="text-decoration:underline;">WhatsApp BD</a>, <a href="https://wa.me/' + ltClean + '?text=' + encMsg + '" target="_blank" rel="noopener" style="text-decoration:underline;">WhatsApp LT</a>, or <a href="mailto:' + email + '?subject=' + encodeURIComponent('Digoer Project Enquiry') + '&body=' + encMsg + '" style="text-decoration:underline;">' + email + '</a>.';
+      fb.classList.remove('is-hidden');
+    }
   });
 
   // Sticky Horizontal Scroll Case Studies Rail (Qtec-matched scroll pin)
   var csSec = document.getElementById('qCaseStudies');
   var csStack = document.getElementById('qCsStack');
   var csVp = document.getElementById('qCsViewport');
+  var csMaxShift = 0;
+  function layoutCaseStudies() {
+    csSec = document.getElementById('qCaseStudies');
+    csStack = document.getElementById('qCsStack');
+    csVp = document.getElementById('qCsViewport');
+    if (!csSec || !csStack || !csVp) return;
+    if (window.innerWidth < 961) {
+      csSec.style.height = '';
+      csStack.style.transform = '';
+      csMaxShift = 0;
+      return;
+    }
+    var rightSpace = Math.max(420, window.innerWidth - csVp.getBoundingClientRect().left - 48);
+    csMaxShift = Math.max(0, csStack.scrollWidth - rightSpace);
+    csSec.style.height = (window.innerHeight + csMaxShift) + 'px';
+    syncCaseStudiesScroll();
+  }
+  function syncCaseStudiesScroll() {
+    if (!csSec || !csStack || window.innerWidth < 961 || csMaxShift <= 0) return;
+    var rect = csSec.getBoundingClientRect();
+    var p = Math.min(1, Math.max(0, -rect.top / csMaxShift));
+    csStack.style.transform = 'translate3d(' + (-p * csMaxShift).toFixed(1) + 'px, 0, 0)';
+  }
   if (csSec && csStack && csVp) {
-    var csMaxShift = 0;
-    function layoutCaseStudies() {
-      if (window.innerWidth < 961) {
-        csSec.style.height = '';
-        csStack.style.transform = '';
-        csMaxShift = 0;
-        return;
-      }
-      var rightSpace = Math.max(420, window.innerWidth - csVp.getBoundingClientRect().left - 48);
-      csMaxShift = Math.max(0, csStack.scrollWidth - rightSpace);
-      csSec.style.height = (window.innerHeight + csMaxShift) + 'px';
-      syncCaseStudiesScroll();
-    }
-    function syncCaseStudiesScroll() {
-      if (window.innerWidth < 961 || csMaxShift <= 0) return;
-      var rect = csSec.getBoundingClientRect();
-      var p = Math.min(1, Math.max(0, -rect.top / csMaxShift));
-      csStack.style.transform = 'translate3d(' + (-p * csMaxShift).toFixed(1) + 'px, 0, 0)';
-    }
     window.addEventListener('resize', layoutCaseStudies, { passive: true });
     window.addEventListener('scroll', function () { requestAnimationFrame(syncCaseStudiesScroll); }, { passive: true });
     layoutCaseStudies();
   }
 
-  // Dynamic Floating Client Review Carousel Window (supports unlimited admin-uploaded slides)
-  document.querySelectorAll('[data-review-carousel]').forEach(function (carousel) {
-    var track = carousel.querySelector('.q-rev-track');
-    if (!track) return;
+  // Dynamic Floating Client Review Carousel Window (supports unlimited CMS/admin slides)
+  var activeRevTimers = [];
+  function initReviewCarousels() {
+    activeRevTimers.forEach(function (t) { clearInterval(t); });
+    activeRevTimers = [];
 
-    // Optional JSON injection hook for WordPress/CMS admin endpoint or inline array
-    if (Array.isArray(window.DIGOER_REVIEWS) && window.DIGOER_REVIEWS.length) {
-      track.innerHTML = '';
-      window.DIGOER_REVIEWS.forEach(function (r, i) {
-        var slide = document.createElement('article');
-        slide.className = 'q-rev-slide';
-        var avHtml = r.avatarUrl
-          ? '<img src="' + r.avatarUrl + '" alt="' + (r.name || 'Client') + '" />'
-          : (r.initials || (r.name ? r.name.slice(0, 2).toUpperCase() : 'CL'));
-        slide.innerHTML =
-          '<div class="q-rev-meta">' +
-            '<div class="q-rev-author"><div class="q-rev-avatar">' + avHtml + '</div><div><strong>' + (r.name || '') + '</strong><span>' + (r.role || '') + '</span></div></div>' +
-            '<div style="display:flex;align-items:center;gap:8px;"><span class="q-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="mono" style="font-size:11.5px;font-weight:700;color:var(--accent-text);">' + (r.rating || '5.0') + '</span></div>' +
-          '</div>' +
-          '<blockquote class="q-rev-quote">&ldquo;' + (r.quote || '') + '&rdquo;</blockquote>' +
-          '<div class="q-rev-slide-foot">' +
-            '<span class="mono" style="font-size:11.5px;color:var(--muted);">VERIFIED NOTE ' + String(i + 1).padStart(2, '0') + '</span>' +
-            (r.url ? '<a href="' + r.url + '" class="q-bento-open">Read full client note &rarr;</a>' : '') +
-          '</div>';
-        track.appendChild(slide);
-      });
-    }
+    document.querySelectorAll('[data-review-carousel]').forEach(function (carousel) {
+      var track = carousel.querySelector('.q-rev-track');
+      if (!track) return;
 
-    var slides = Array.prototype.slice.call(track.querySelectorAll('.q-rev-slide'));
-    if (!slides.length) return;
-    var dotsWrap = carousel.querySelector('.q-rev-dots');
-    var idxEl = carousel.querySelector('[data-rev-idx]');
-    var totalEl = carousel.querySelector('[data-rev-total]');
-    var prevBtn = carousel.querySelector('[data-rev-prev]');
-    var nextBtn = carousel.querySelector('[data-rev-next]');
-    var toggleBtn = carousel.querySelector('[data-rev-toggle]');
-    var progFill = carousel.querySelector('.q-rev-progress-fill');
-    var current = 0;
-    var paused = false;
-    var timer = null;
-
-    if (totalEl) totalEl.textContent = String(slides.length).padStart(2, '0');
-    if (dotsWrap) {
-      dotsWrap.innerHTML = '';
-      slides.forEach(function (_, idx) {
-        var dot = document.createElement('button');
-        dot.type = 'button';
-        dot.className = 'q-rev-dot' + (idx === 0 ? ' is-active' : '');
-        dot.setAttribute('aria-label', 'Go to review ' + (idx + 1));
-        dot.addEventListener('click', function () { goTo(idx); });
-        dotsWrap.appendChild(dot);
-      });
-    }
-
-    function restartProgress() {
-      if (!progFill) return;
-      progFill.classList.remove('is-anim');
-      void progFill.offsetWidth;
-      if (!paused && slides.length > 1) progFill.classList.add('is-anim');
-    }
-
-    function render() {
-      track.style.transform = 'translate3d(-' + (current * 100) + '%, 0, 0)';
-      if (idxEl) idxEl.textContent = String(current + 1).padStart(2, '0');
-      if (dotsWrap) {
-        dotsWrap.querySelectorAll('.q-rev-dot').forEach(function (d, i) {
-          d.classList.toggle('is-active', i === current);
+      if (Array.isArray(window.DIGOER_REVIEWS) && window.DIGOER_REVIEWS.length) {
+        track.innerHTML = '';
+        window.DIGOER_REVIEWS.forEach(function (r, i) {
+          var slide = document.createElement('article');
+          slide.className = 'q-rev-slide';
+          var avHtml = r.avatarUrl
+            ? '<img src="' + (r.avatarUrl.indexOf('http') === 0 ? r.avatarUrl : basePath + r.avatarUrl) + '" alt="' + (r.name || 'Client') + '" />'
+            : (r.initials || (r.name ? r.name.slice(0, 2).toUpperCase() : 'CL'));
+          var noteHref = r.url ? (r.url.indexOf('http') === 0 ? r.url : basePath + r.url) : '';
+          slide.innerHTML =
+            '<div class="q-rev-meta">' +
+              '<div class="q-rev-author"><div class="q-rev-avatar">' + avHtml + '</div><div><strong>' + (r.name || '') + '</strong><span>' + (r.role || '') + '</span></div></div>' +
+              '<div style="display:flex;align-items:center;gap:8px;"><span class="q-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="mono" style="font-size:11.5px;font-weight:700;color:var(--accent-text);">' + (r.rating || '5.0') + '</span></div>' +
+            '</div>' +
+            '<blockquote class="q-rev-quote">&ldquo;' + (r.quote || '') + '&rdquo;</blockquote>' +
+            '<div class="q-rev-slide-foot">' +
+              '<span class="mono" style="font-size:11.5px;color:var(--muted);">' + (r.tag || ('VERIFIED NOTE ' + String(i + 1).padStart(2, '0'))) + '</span>' +
+              (noteHref ? '<a href="' + noteHref + '" class="q-bento-open">Read full client note &rarr;</a>' : '') +
+            '</div>';
+          track.appendChild(slide);
         });
       }
-      restartProgress();
-    }
 
-    function scheduleNext() {
-      clearInterval(timer);
-      if (!paused && slides.length > 1) {
-        timer = setInterval(function () {
-          current = (current + 1) % slides.length;
-          render();
-        }, 5000);
+      var slides = Array.prototype.slice.call(track.querySelectorAll('.q-rev-slide'));
+      if (!slides.length) return;
+      var dotsWrap = carousel.querySelector('.q-rev-dots');
+      var idxEl = carousel.querySelector('[data-rev-idx]');
+      var totalEl = carousel.querySelector('[data-rev-total]');
+      var prevBtn = carousel.querySelector('[data-rev-prev]');
+      var nextBtn = carousel.querySelector('[data-rev-next]');
+      var toggleBtn = carousel.querySelector('[data-rev-toggle]');
+      var progFill = carousel.querySelector('.q-rev-progress-fill');
+      var current = 0;
+      var paused = false;
+      var timer = null;
+
+      if (totalEl) totalEl.textContent = String(slides.length).padStart(2, '0');
+      if (dotsWrap) {
+        dotsWrap.innerHTML = '';
+        slides.forEach(function (_, idx) {
+          var dot = document.createElement('button');
+          dot.type = 'button';
+          dot.className = 'q-rev-dot' + (idx === 0 ? ' is-active' : '');
+          dot.setAttribute('aria-label', 'Go to review ' + (idx + 1));
+          dot.addEventListener('click', function () { goTo(idx); });
+          dotsWrap.appendChild(dot);
+        });
       }
-    }
 
-    function goTo(idx) {
-      current = (idx + slides.length) % slides.length;
+      function restartProgress() {
+        if (!progFill) return;
+        progFill.classList.remove('is-anim');
+        void progFill.offsetWidth;
+        if (!paused && slides.length > 1) progFill.classList.add('is-anim');
+      }
+
+      function render() {
+        track.style.transform = 'translate3d(-' + (current * 100) + '%, 0, 0)';
+        if (idxEl) idxEl.textContent = String(current + 1).padStart(2, '0');
+        if (dotsWrap) {
+          dotsWrap.querySelectorAll('.q-rev-dot').forEach(function (d, i) {
+            d.classList.toggle('is-active', i === current);
+          });
+        }
+        restartProgress();
+      }
+
+      function scheduleNext() {
+        clearInterval(timer);
+        if (!paused && slides.length > 1) {
+          timer = setInterval(function () {
+            current = (current + 1) % slides.length;
+            render();
+          }, 5000);
+          activeRevTimers.push(timer);
+        }
+      }
+
+      function goTo(idx) {
+        current = (idx + slides.length) % slides.length;
+        render();
+        scheduleNext();
+      }
+
+      if (!carousel.getAttribute('data-rev-bound')) {
+        carousel.setAttribute('data-rev-bound', '1');
+        if (prevBtn) prevBtn.addEventListener('click', function () { goTo(current - 1); });
+        if (nextBtn) nextBtn.addEventListener('click', function () { goTo(current + 1); });
+        if (toggleBtn) {
+          toggleBtn.addEventListener('click', function () {
+            paused = !paused;
+            toggleBtn.innerHTML = paused ? '&#9654;' : '&#10074;&#10074;';
+            toggleBtn.setAttribute('aria-label', paused ? 'Play review slides' : 'Pause review slides');
+            restartProgress();
+            scheduleNext();
+          });
+        }
+        carousel.addEventListener('mouseenter', function () { clearInterval(timer); if (progFill) progFill.classList.remove('is-anim'); });
+        carousel.addEventListener('mouseleave', function () { if (!paused) { restartProgress(); scheduleNext(); } });
+        var touchStartX = 0;
+        track.addEventListener('touchstart', function (e) { touchStartX = e.changedTouches[0].clientX; }, { passive: true });
+        track.addEventListener('touchend', function (e) {
+          var dx = e.changedTouches[0].clientX - touchStartX;
+          if (Math.abs(dx) > 42) goTo(dx < 0 ? current + 1 : current - 1);
+        }, { passive: true });
+      }
+
       render();
       scheduleNext();
-    }
-
-    if (prevBtn) prevBtn.addEventListener('click', function () { goTo(current - 1); });
-    if (nextBtn) nextBtn.addEventListener('click', function () { goTo(current + 1); });
-    if (toggleBtn) {
-      toggleBtn.addEventListener('click', function () {
-        paused = !paused;
-        toggleBtn.innerHTML = paused ? '&#9654;' : '&#10074;&#10074;';
-        toggleBtn.setAttribute('aria-label', paused ? 'Play review slides' : 'Pause review slides');
-        restartProgress();
-        scheduleNext();
-      });
-    }
-
-    carousel.addEventListener('mouseenter', function () { clearInterval(timer); if (progFill) progFill.classList.remove('is-anim'); });
-    carousel.addEventListener('mouseleave', function () { if (!paused) { restartProgress(); scheduleNext(); } });
-
-    // Touch swipe support on mobile
-    var touchStartX = 0;
-    track.addEventListener('touchstart', function (e) { touchStartX = e.changedTouches[0].clientX; }, { passive: true });
-    track.addEventListener('touchend', function (e) {
-      var dx = e.changedTouches[0].clientX - touchStartX;
-      if (Math.abs(dx) > 42) goTo(dx < 0 ? current + 1 : current - 1);
-    }, { passive: true });
-
-    render();
-    scheduleNext();
-  });
+    });
+  }
+  initReviewCarousels();
 
   // Qtec-Matched Bottom-Center "Discuss Your Project | WhatsApp" Floating Bar + Flag Popup
   var fChat = document.querySelector('.q-float-chat');
@@ -448,12 +495,12 @@
     fPop.setAttribute('role', 'dialog');
     fPop.setAttribute('aria-label', 'Chat with Digoer on WhatsApp');
     fPop.innerHTML =
-      '<a class="q-dp-row" href="https://wa.me/8801613101162?text=Hi%20Sheikh%20Riyad%2C%20I%20would%20like%20to%20discuss%20a%20project%20with%20Digoer." target="_blank" rel="noopener noreferrer">' +
+      '<a class="q-dp-row" data-wa-bd href="https://wa.me/8801613101162?text=Hi%20Sheikh%20Riyad%2C%20I%20would%20like%20to%20discuss%20a%20project%20with%20Digoer." target="_blank" rel="noopener noreferrer">' +
         '<svg class="q-dp-flag" viewBox="0 0 26 18" aria-hidden="true"><rect width="26" height="18" fill="#006a4e"/><circle cx="11.5" cy="9" r="5" fill="#f42a41"/></svg>' +
         '<span>+880 1613 101 162</span>' +
       '</a>' +
       '<div class="q-dp-sep" aria-hidden="true"></div>' +
-      '<a class="q-dp-row" href="https://wa.me/37060035026?text=Hi%20Digoer%20team%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">' +
+      '<a class="q-dp-row" data-wa-lt href="https://wa.me/37060035026?text=Hi%20Digoer%20team%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">' +
         '<svg class="q-dp-flag" viewBox="0 0 26 18" aria-hidden="true"><rect width="26" height="6" fill="#fdb913"/><rect y="6" width="26" height="6" fill="#006a44"/><rect y="12" width="26" height="6" fill="#c1272d"/></svg>' +
         '<span>+370 600 35026</span>' +
       '</a>';
@@ -481,7 +528,6 @@
       else fPop.setAttribute('hidden', '');
       waBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
     }
-
     waBtn.addEventListener('click', function (e) {
       e.stopPropagation();
       setWaOpen(fPop.hasAttribute('hidden'));
@@ -507,5 +553,22 @@
   var obs = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) { if (e.isIntersecting) e.target.classList.add('is-in'); });
   }, { threshold: 0.08 });
-  document.querySelectorAll('.reveal').forEach(function (el) { obs.observe(el); });
+  function refreshReveals() {
+    document.querySelectorAll('.reveal').forEach(function (el) { obs.observe(el); });
+  }
+  refreshReveals();
+
+  window.DigoerUI = {
+    setCoreMap: function (nextMap) {
+      if (nextMap && typeof nextMap === 'object') {
+        Object.keys(nextMap).forEach(function (k) { coreMap[k] = nextMap[k]; });
+      }
+    },
+    layoutCaseStudies: layoutCaseStudies,
+    initReviewCarousels: initReviewCarousels,
+    activateServiceTab: activateServiceTab,
+    filterBlog: filterBlog,
+    selectMapCountry: selectMapCountry,
+    refreshReveals: refreshReveals
+  };
 })();

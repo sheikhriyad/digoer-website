@@ -1,0 +1,60 @@
+[
+  {
+    "id": "file-share-r2",
+    "badge": "FEATURED TOOL",
+    "tag": "CLOUD UTILITY",
+    "title": "File Share & R2 Cloud",
+    "summary": "Instant QR file sharing, custom expiry timers, and Cloudflare R2 cloud offload right from your browser.",
+    "homeCta": "Launch File Share & R2 ↗",
+    "toolsCta": "Open Live File Share ↗",
+    "url": "https://digoer.com/file-share/",
+    "featured": true,
+    "enabled": true,
+    "runner": "qr-share",
+    "widget": {
+      "fileName": "client-delivery.zip",
+      "statusText": "Share Link Ready",
+      "linkText": "digoer.com/share/r2-7x8a",
+      "metaText": "24h Auto-Expiry · Encrypted R2",
+      "badgeText": "QR Ready"
+    }
+  },
+  {
+    "id": "pdf-converter",
+    "badge": "DOCUMENT UTILITY",
+    "tag": "DOCUMENT UTILITY",
+    "title": "PDF Converter",
+    "studioTitle": "PDF Converter Studio",
+    "summary": "Word to PDF, PDF to Word & clean multi-language DOCX formatting preservation.",
+    "homeCta": "Open PDF Studio →",
+    "toolsCta": "Open Live PDF Tool ↗",
+    "url": "https://digoer.com/pdf-tools/",
+    "featured": false,
+    "enabled": true,
+    "runner": "",
+    "widget": {
+      "left": "DOCX ⇄ PDF",
+      "right": "Clean ✓",
+      "note": "Multi-language layout intact"
+    }
+  },
+  {
+    "id": "image-compressor",
+    "badge": "IMAGE OPTIMIZER",
+    "tag": "IMAGE OPTIMIZER",
+    "title": "Image Compressor KB",
+    "studioTitle": "Image Compressor KB",
+    "summary": "Exact target KB sizing & instant WebP, AVIF, PNG, JPG browser conversion.",
+    "homeCta": "Open Image Tool →",
+    "toolsCta": "Launch Browser Compressor ↓",
+    "url": "#q-tool-workbench",
+    "featured": false,
+    "enabled": true,
+    "runner": "image-kb",
+    "widget": {
+      "before": "2.4 MB",
+      "after": "68 KB",
+      "note": "-97% Size · WebP / AVIF"
+    }
+  }
+]

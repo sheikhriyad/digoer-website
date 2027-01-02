@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "vitali-b",
+    "name": "Vitali B.",
+    "role": "Owner · Albania All",
+    "rating": "5.0",
+    "initials": "VB",
+    "avatarUrl": "",
+    "tag": "VERIFIED NOTE 01 · WEB DEVELOPMENT",
+    "quote": "Great job! The guys made the site exactly as we wanted.",
+    "story": [
+      "Albania All partnered with Digoer for custom website development shaped around clarity, visual structure, and straightforward management for their team.",
+      "Every page, navigation touchpoint, and responsive layout was crafted to make discovery seamless for visitors while keeping updates simple behind the scenes."
+    ],
+    "url": "reviews/vitali-b/"
+  },
+  {
+    "slug": "mamun-a",
+    "name": "Mamun A.",
+    "role": "Owner · Okdeals",
+    "rating": "5.0",
+    "initials": "MA",
+    "avatarUrl": "",
+    "tag": "VERIFIED NOTE 02 · E-COMMERCE",
+    "quote": "Digoer has perfectly done his job.",
+    "story": [
+      "Okdeals partnered with Digoer to strengthen their digital storefront, elevate user journeys, and ensure dependable day-to-day performance.",
+      "Clear communication, rapid execution, and careful attention to detail delivered a reliable platform ready to grow."
+    ],
+    "url": "reviews/mamun-a/"
+  }
+]

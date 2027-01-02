@@ -1,0 +1,30 @@
+{
+  "title": "Trusted by our partners across industries worldwide",
+  "pill": "Trusted Partners",
+  "rows": [
+    {
+      "direction": "left",
+      "logos": [
+        { "src": "assets/images/brand-1-jamdani.jpg", "alt": "Premium Jamdani" },
+        { "src": "assets/images/brand-2-albania.png", "alt": "Albania All" },
+        { "src": "assets/images/brand-3-okdeals.jpg", "alt": "Okdeals" }
+      ]
+    },
+    {
+      "direction": "right",
+      "logos": [
+        { "src": "assets/images/brand-4-bdcivic.png", "alt": "BD Civic" },
+        { "src": "assets/images/brand-5-neoverna.jpg", "alt": "Neoverna" },
+        { "src": "assets/images/brand-6-phoshplex.png", "alt": "Phoshplex" }
+      ]
+    },
+    {
+      "direction": "left-fast",
+      "logos": [
+        { "src": "assets/images/brand-7-costheta.webp", "alt": "Costheta" },
+        { "src": "assets/images/brand-8-oebag.webp", "alt": "OBAG Austria" },
+        { "src": "assets/images/brand-9-a2b.png", "alt": "A2B Clearance" }
+      ]
+    }
+  ]
+}

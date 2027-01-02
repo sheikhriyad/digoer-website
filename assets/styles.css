@@ -1140,6 +1140,8 @@ button:active, a.q-btn-lime:active, a.q-btn-darkpill:active, a.q-btn-outline:act
 .q-chip-row { display: flex; flex-wrap: wrap; gap: 8px; }
 .q-chip-opt { padding: 7px 14px; border-radius: 999px; background: var(--cream); border: 1px solid var(--line); font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.16s; }
 .q-chip-opt.is-active { background: var(--olive); color: var(--lime); border-color: var(--olive); }
+.q-wb-pane { display: none; }
+.q-wb-pane.is-active { display: block; }
 .is-hidden { display: none !important; }
 .q-prose { max-width: 74ch; display: flex; flex-direction: column; gap: 16px; font-size: 15.5px; line-height: 1.75; color: #2b3026; }
 .q-prose h2 { font-family: var(--display); font-size: 25px; color: var(--ink); margin-top: 12px; scroll-margin-top: 96px; }

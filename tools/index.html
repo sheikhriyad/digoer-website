@@ -129,6 +129,55 @@
     </div>
   </section>
 
+  <section id="q-tool-workbench" class="q-sec" style="padding-bottom:12px;">
+    <div class="wrap reveal">
+      <div class="q-sec-head" style="margin-bottom:28px;">
+        <div class="q-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v7.2l5.1-5.1 1.4 1.4L14.4 11H22v2h-7.6l5.1 5.1-1.4 1.4L13 14.4V22h-2v-7.6l-5.1 5.1-1.4-1.4L9.6 13H2v-2h7.6L4.5 5.9l1.4-1.4L11 9.6V2z"/></svg> Interactive Workbench</div>
+        <h2 class="q-sec-title" style="font-size:clamp(24px,3vw,34px);">Instant Browser Utilities (Zero Server CPU)</h2>
+      </div>
+
+      <div class="q-cap-card" style="padding:28px;background:var(--cream);">
+        <div class="q-tabs" style="margin-bottom:20px;">
+          <button type="button" class="q-tab is-active" data-tab="wb-img">Image Compressor KB</button>
+          <button type="button" class="q-tab" data-tab="wb-qr">QR Share Link Studio</button>
+        </div>
+
+        <div class="q-wb-pane is-active" data-panel="wb-img">
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;align-items:center;">
+            <div id="qImgDrop" style="border:2px dashed var(--lime-border);border-radius:16px;padding:24px;text-align:center;background:#ffffff;cursor:pointer;">
+              <input id="qImgInput" type="file" accept="image/png,image/jpeg,image/webp,image/avif" style="display:none;" />
+              <strong style="display:block;font-size:15px;">Drop an image or click to upload</strong>
+              <span style="display:block;font-size:12.5px;color:var(--muted);margin-top:4px;">Runs 100% locally in your browser &middot; Zero uploads</span>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;">
+                <label><span class="mono" style="font-size:11px;font-weight:700;">TARGET SIZE (KB)</span><input id="qImgTargetKb" class="q-field" type="number" min="10" max="5000" value="70" /></label>
+                <label><span class="mono" style="font-size:11px;font-weight:700;">FORMAT</span><select id="qImgFormat" class="q-field"><option value="image/webp" selected>WebP</option><option value="image/jpeg">JPEG</option><option value="image/png">PNG</option></select></label>
+                <label><span class="mono" style="font-size:11px;font-weight:700;">MAX WIDTH</span><select id="qImgMaxW" class="q-field"><option value="0" selected>Original</option><option value="1600">1600px</option><option value="1200">1200px</option><option value="800">800px</option></select></label>
+              </div>
+              <button type="button" id="qImgRun" class="q-btn-lime" style="height:42px;justify-content:center;">Compress Image Now &rarr;</button>
+            </div>
+          </div>
+          <div id="qImgOut" class="is-hidden" style="margin-top:16px;padding:16px;border-radius:14px;background:#ffffff;border:1px solid var(--line);"></div>
+        </div>
+
+        <div class="q-wb-pane" data-panel="wb-qr">
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;">
+            <div style="flex:1;min-width:240px;display:flex;flex-direction:column;gap:10px;">
+              <span class="mono" style="font-size:11.5px;color:var(--accent-text);font-weight:700;">INSTANT SHARE LINK &amp; QR</span>
+              <input id="qQrInput" class="q-field" type="url" value="https://digoer.com/file-share/" placeholder="Paste any R2 / cloud share link..." />
+              <div style="display:flex;flex-wrap:wrap;gap:10px;">
+                <button type="button" id="qQrCopy" class="q-filter-pill">Copy Share URL</button>
+                <a href="https://digoer.com/file-share/" class="q-btn-lime" style="height:40px;padding:0 18px;font-size:13px;">Open Full R2 Uploader &nearr;</a>
+              </div>
+            </div>
+            <div id="qQrRender"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="q-sec"><div class="wrap">
     <div class="q-cta-band reveal">
       <div>
@@ -270,6 +319,8 @@
     <span>Discuss Your Project</span>
   </a>
 
+  <script src="../assets/tools-runner.js"></script>
   <script src="../assets/app.js"></script>
+  <script src="../assets/cms.js"></script>
 </body>
 </html>

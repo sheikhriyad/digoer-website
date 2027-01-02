@@ -1,0 +1,117 @@
+{
+  "brand": {
+    "name": "digoer.",
+    "tagline": "Digital strategy. Creative execution. Technology built for growth.",
+    "defaultPalette": "olive",
+    "email": "hello@digoer.com",
+    "portrait": "assets/images/sheikh-riyad.jpg",
+    "formEndpoint": "",
+    "r2ShareWorkerUrl": "https://digoer.com/file-share/",
+    "headlessApiUrl": ""
+  },
+  "whatsapp": {
+    "bangladesh": {
+      "label": "Bangladesh",
+      "number": "+880 1613 101 162",
+      "clean": "8801613101162",
+      "addressLine1": "RN Tower, Mirboxtula,",
+      "addressLine2": "Sylhet, Bangladesh",
+      "prefill": "Hi Sheikh Riyad, I would like to discuss a project with Digoer."
+    },
+    "lithuania": {
+      "label": "Lithuania",
+      "number": "+370 600 35026",
+      "clean": "37060035026",
+      "addressLine1": "Lithuania & Europe Delivery",
+      "addressLine2": "hello@digoer.com",
+      "prefill": "Hi Digoer team, I would like to discuss a project."
+    }
+  },
+  "hero": {
+    "eyebrow": "Digital Agency For Growth / Strategy · Design · Technology",
+    "title": "We help businesses <em>grow</em> with digital experiences that make an impact.",
+    "subtitle": "We help eCommerce brands, local businesses and entrepreneurs with WordPress, Shopify, SEO, branding, marketing and cybersecurity solutions.",
+    "trustChips": [
+      { "text": "6+ Years Experience", "lime": false },
+      { "text": "Zero-Bloat WordPress & Shopify", "lime": true },
+      { "text": "95+ Core Web Vitals", "lime": false }
+    ]
+  },
+  "team": [
+    {
+      "num": "01",
+      "name": "Sheikh Riyad",
+      "role": "Web Developer",
+      "aboutRole": "Web Developer & Architecture",
+      "initials": "SR",
+      "photo": "assets/images/sheikh-riyad.jpg"
+    },
+    {
+      "num": "02",
+      "name": "Jenifer M",
+      "role": "Graphics Designer",
+      "aboutRole": "Graphics Designer & Brand Systems",
+      "initials": "JM",
+      "photo": ""
+    },
+    {
+      "num": "03",
+      "name": "Jhonshon",
+      "role": "UI/UX Designer",
+      "aboutRole": "UI/UX Designer & Conversion Flow",
+      "initials": "JH",
+      "photo": ""
+    },
+    {
+      "num": "04",
+      "name": "Sydney Sweaty",
+      "role": "Digital Marketer",
+      "aboutRole": "Digital Marketer & Growth",
+      "initials": "SS",
+      "photo": ""
+    }
+  ],
+  "metrics": [
+    { "value": "6+", "label": "Years of practical digital delivery" },
+    { "value": "9", "label": "Partner brands supported worldwide" },
+    { "value": "8+", "label": "Countries served across continents" },
+    { "value": "06", "label": "Connected digital service disciplines" }
+  ],
+  "mapPins": [
+    { "country": "USA", "left": "25.5%", "top": "31%", "note": "E-commerce, WordPress & growth engineering for US brands." },
+    { "country": "UK", "left": "41.5%", "top": "16%", "note": "Custom websites, speed tuning & SEO delivery for UK teams." },
+    { "country": "Lithuania", "left": "59%", "top": "13%", "note": "European client delivery & remote collaboration (+370 600 35026 · hello@digoer.com)." },
+    { "country": "Austria", "left": "49.5%", "top": "27.5%", "note": "Public-sector portal design & accessible web architecture (ÖBAG)." },
+    { "country": "Albania", "left": "52%", "top": "40%", "note": "Custom web platforms for tourism & travel businesses (Albania All)." },
+    { "country": "Bangladesh", "left": "73%", "top": "39.5%", "note": "RN Tower, Mirboxtula, Sylhet studio · File Share & PDF utilities, Premium Jamdani & BD Civic." },
+    { "country": "South Africa", "left": "56%", "top": "75.5%", "note": "Custom web design, e-commerce & digital growth delivery for South African clients." },
+    { "country": "Thailand", "left": "78%", "top": "51%", "note": "WordPress, branding & performance optimization for clients in Thailand." }
+  ],
+  "faqs": [
+    {
+      "q": "What services does Digoer provide?",
+      "a": "We support businesses with WordPress and Shopify development, digital marketing, graphic design, email marketing and cybersecurity.",
+      "open": true
+    },
+    {
+      "q": "Who do you typically work with?",
+      "a": "We work with startups, growing businesses and organizations looking for practical, well-structured digital support.",
+      "open": false
+    },
+    {
+      "q": "Can we start with one service and expand later?",
+      "a": "Yes. Many clients start with one focused project and add more support as their needs evolve.",
+      "open": false
+    },
+    {
+      "q": "How do you approach a new project?",
+      "a": "We begin by understanding your business and goals, then create a clear plan before moving into design, development or campaign work.",
+      "open": false
+    },
+    {
+      "q": "Do you offer standalone browser tools too?",
+      "a": "Yes — Digoer Browser Studio offers File Share & R2 Cloud, PDF Converter, and Image Compressor KB utilities for fast desktop & mobile workflows.",
+      "open": false
+    }
+  ]
+}

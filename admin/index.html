@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" data-palette="olive">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Digoer CMS Admin Studio</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body data-base="../">
+  <div class="scroll-rail"><div id="scrollFill" class="scroll-fill"></div></div>
+  <header id="qHeader" class="q-header">
+    <div class="q-header-inner">
+      <a href="../" class="q-logo"><span class="q-logo-badge">d.</span><span>digoer.</span></a>
+      <nav class="q-nav" aria-label="Admin navigation">
+        <a href="../" class="q-nav-link">View Live Site &nearr;</a>
+        <a href="../tools/" class="q-nav-link">Tools Studio</a>
+        <a href="../services/" class="q-nav-link">Services</a>
+        <a href="../portfolio/" class="q-nav-link">Case Studies</a>
+        <a href="../blog/" class="q-nav-link">Blog</a>
+      </nav>
+      <div class="q-header-actions">
+        <div class="q-theme-picker" role="group" aria-label="Theme color switcher">
+          <button type="button" class="q-swatch q-sw-olive" data-pal="olive" aria-label="Olive Lime Theme"></button>
+          <button type="button" class="q-swatch q-sw-gold" data-pal="gold" aria-label="Obsidian Gold Theme"></button>
+          <button type="button" class="q-swatch q-sw-cobalt" data-pal="cobalt" aria-label="Cobalt Electric Theme"></button>
+          <button type="button" class="q-swatch q-sw-emerald" data-pal="emerald" aria-label="Emerald Mint Theme"></button>
+        </div>
+        <a href="../" class="q-btn-outline">Preview Site</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="q-subhero" style="padding:110px 0 44px;">
+      <div class="wrap">
+        <div class="q-pill">Zero-cPanel Git CMS Studio</div>
+        <h1>Manage Tools, Reviews, Case Studies &amp; Content</h1>
+        <p class="q-subhero-lead">Edit content visually, preview live in your browser, or push updates directly to GitHub Pages with zero cPanel server load.</p>
+        <div id="admAuditBox" style="margin-top:16px;font-size:13.5px;color:rgba(255,255,255,0.86);"></div>
+      </div>
+    </section>
+
+    <section class="q-sec" style="padding-top:36px;">
+      <div class="wrap">
+        <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:22px;">
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <button type="button" class="q-filter-pill is-active" data-adm-tab="tools">Tools</button>
+            <button type="button" class="q-filter-pill" data-adm-tab="reviews">Client Reviews</button>
+            <button type="button" class="q-filter-pill" data-adm-tab="portfolio">Case Studies</button>
+            <button type="button" class="q-filter-pill" data-adm-tab="blog">Blog Posts</button>
+            <button type="button" class="q-filter-pill" data-adm-tab="site">WhatsApp &amp; Settings</button>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <button type="button" id="admSaveDraft" class="q-btn-lime" style="height:40px;padding:0 18px;font-size:13px;">Save Local Preview</button>
+            <button type="button" id="admExport" class="q-filter-pill">Export JSON</button>
+            <button type="button" id="admResetDraft" class="q-filter-pill">Reset Draft</button>
+          </div>
+        </div>
+
+        <div id="admStatus" class="is-hidden" style="margin-bottom:18px;padding:12px 16px;border-radius:12px;font-weight:700;font-size:13.5px;"></div>
+
+        <div id="admPanelBody"></div>
+
+        <div class="q-cap-card" style="margin-top:28px;padding:24px;background:var(--cream);">
+          <span class="mono" style="font-size:11.5px;color:var(--accent-text);font-weight:700;">1-CLICK GITHUB PUBLISH (OPTIONAL)</span>
+          <h3 style="font-family:var(--display);font-size:20px;margin-top:4px;">Push CMS changes straight to GitHub Pages</h3>
+          <p style="font-size:13.5px;color:var(--muted);">Stored only in your local browser storage—never committed to Git.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;">
+            <input id="admGhToken" class="q-field" type="password" placeholder="Paste GitHub fine-grained token (Contents write on digoer-website)..." style="flex:1;min-width:240px;" />
+            <button type="button" id="admPublishGh" class="q-btn-lime" style="height:44px;padding:0 22px;font-size:13.5px;">Publish to GitHub &nearr;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/app.js"></script>
+  <script src="../assets/admin.js"></script>
+</body>
+</html>

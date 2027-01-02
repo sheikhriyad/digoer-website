@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "austria-government",
+    "categoryKey": "gov",
+    "sector": "PUBLIC SECTOR · WEBSITE",
+    "discipline": "Web development",
+    "title": "Austria Govt Website",
+    "homeLabel": "Public Sector Portal · Web Architecture",
+    "summary": "A public-sector web experience designed around clear information architecture and accessible content presentation.",
+    "img": "assets/images/p1.jpg",
+    "url": "portfolio/austria-government/",
+    "brief": "Help visitors find and understand public-sector information without friction across devices.",
+    "approach": "Design the web experience around clear information architecture, structured navigation, and accessible content presentation.",
+    "impact": "Consistent content hierarchy that enables transparent public reporting and fast loading across desktop and mobile.",
+    "scope": ["Information Architecture", "Accessible Presentation", "Responsive Performance"]
+  },
+  {
+    "slug": "costheta-fashions",
+    "categoryKey": "ecom",
+    "sector": "ECOMMERCE · FASHION",
+    "discipline": "E-commerce",
+    "title": "Costheta Fashions",
+    "homeLabel": "Fashion Storefront · Shopify & E-commerce",
+    "summary": "A fashion commerce experience focused on product discovery, confident browsing and a smooth shopping journey.",
+    "img": "assets/images/p2.jpg",
+    "url": "portfolio/costheta-fashions/",
+    "brief": "Build an expressive fashion commerce platform structured around visual product discovery and confident browsing.",
+    "approach": "Craft collection pages, filterable product flows, and streamlined mobile checkout built for rapid conversion.",
+    "impact": "Higher customer confidence with clean visual hierarchy, fast media delivery, and effortless collection browsing.",
+    "scope": ["Storefront Design", "Product Discovery UX", "Conversion Checkout"]
+  },
+  {
+    "slug": "architectural-visualization",
+    "categoryKey": "studio",
+    "sector": "3D & CREATIVE",
+    "discipline": "3D & creative",
+    "title": "Architectural & 3D Visualization",
+    "homeLabel": "3D Render Showcase · Spatial Visuals",
+    "summary": "Architectural visualization work that brings spatial concepts and design intent into a clear visual story.",
+    "img": "assets/images/p3.webp",
+    "url": "portfolio/architectural-visualization/",
+    "brief": "Communicate spatial concepts and architectural atmosphere clearly before physical construction begins.",
+    "approach": "Deliver high-detail photorealistic exterior & interior visual narratives tailored for stakeholder presentations and web showcases.",
+    "impact": "Faster stakeholder alignment with clear spatial storytelling optimized for modern web presentation.",
+    "scope": ["3D Scene Styling", "Lighting & Materiality", "Web Media Optimization"]
+  }
+]
