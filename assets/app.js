@@ -314,6 +314,121 @@
     layoutCaseStudies();
   }
 
+  // Dynamic Floating Client Review Carousel Window (supports unlimited admin-uploaded slides)
+  document.querySelectorAll('[data-review-carousel]').forEach(function (carousel) {
+    var track = carousel.querySelector('.q-rev-track');
+    if (!track) return;
+
+    // Optional JSON injection hook for WordPress/CMS admin endpoint or inline array
+    if (Array.isArray(window.DIGOER_REVIEWS) && window.DIGOER_REVIEWS.length) {
+      track.innerHTML = '';
+      window.DIGOER_REVIEWS.forEach(function (r, i) {
+        var slide = document.createElement('article');
+        slide.className = 'q-rev-slide';
+        var avHtml = r.avatarUrl
+          ? '<img src="' + r.avatarUrl + '" alt="' + (r.name || 'Client') + '" />'
+          : (r.initials || (r.name ? r.name.slice(0, 2).toUpperCase() : 'CL'));
+        slide.innerHTML =
+          '<div class="q-rev-meta">' +
+            '<div class="q-rev-author"><div class="q-rev-avatar">' + avHtml + '</div><div><strong>' + (r.name || '') + '</strong><span>' + (r.role || '') + '</span></div></div>' +
+            '<div style="display:flex;align-items:center;gap:8px;"><span class="q-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="mono" style="font-size:11.5px;font-weight:700;color:var(--accent-text);">' + (r.rating || '5.0') + '</span></div>' +
+          '</div>' +
+          '<blockquote class="q-rev-quote">&ldquo;' + (r.quote || '') + '&rdquo;</blockquote>' +
+          '<div class="q-rev-slide-foot">' +
+            '<span class="mono" style="font-size:11.5px;color:var(--muted);">VERIFIED NOTE ' + String(i + 1).padStart(2, '0') + '</span>' +
+            (r.url ? '<a href="' + r.url + '" class="q-bento-open">Read full client note &rarr;</a>' : '') +
+          '</div>';
+        track.appendChild(slide);
+      });
+    }
+
+    var slides = Array.prototype.slice.call(track.querySelectorAll('.q-rev-slide'));
+    if (!slides.length) return;
+    var dotsWrap = carousel.querySelector('.q-rev-dots');
+    var idxEl = carousel.querySelector('[data-rev-idx]');
+    var totalEl = carousel.querySelector('[data-rev-total]');
+    var prevBtn = carousel.querySelector('[data-rev-prev]');
+    var nextBtn = carousel.querySelector('[data-rev-next]');
+    var toggleBtn = carousel.querySelector('[data-rev-toggle]');
+    var progFill = carousel.querySelector('.q-rev-progress-fill');
+    var current = 0;
+    var paused = false;
+    var timer = null;
+
+    if (totalEl) totalEl.textContent = String(slides.length).padStart(2, '0');
+    if (dotsWrap) {
+      dotsWrap.innerHTML = '';
+      slides.forEach(function (_, idx) {
+        var dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'q-rev-dot' + (idx === 0 ? ' is-active' : '');
+        dot.setAttribute('aria-label', 'Go to review ' + (idx + 1));
+        dot.addEventListener('click', function () { goTo(idx); });
+        dotsWrap.appendChild(dot);
+      });
+    }
+
+    function restartProgress() {
+      if (!progFill) return;
+      progFill.classList.remove('is-anim');
+      void progFill.offsetWidth;
+      if (!paused && slides.length > 1) progFill.classList.add('is-anim');
+    }
+
+    function render() {
+      track.style.transform = 'translate3d(-' + (current * 100) + '%, 0, 0)';
+      if (idxEl) idxEl.textContent = String(current + 1).padStart(2, '0');
+      if (dotsWrap) {
+        dotsWrap.querySelectorAll('.q-rev-dot').forEach(function (d, i) {
+          d.classList.toggle('is-active', i === current);
+        });
+      }
+      restartProgress();
+    }
+
+    function scheduleNext() {
+      clearInterval(timer);
+      if (!paused && slides.length > 1) {
+        timer = setInterval(function () {
+          current = (current + 1) % slides.length;
+          render();
+        }, 5000);
+      }
+    }
+
+    function goTo(idx) {
+      current = (idx + slides.length) % slides.length;
+      render();
+      scheduleNext();
+    }
+
+    if (prevBtn) prevBtn.addEventListener('click', function () { goTo(current - 1); });
+    if (nextBtn) nextBtn.addEventListener('click', function () { goTo(current + 1); });
+    if (toggleBtn) {
+      toggleBtn.addEventListener('click', function () {
+        paused = !paused;
+        toggleBtn.innerHTML = paused ? '&#9654;' : '&#10074;&#10074;';
+        toggleBtn.setAttribute('aria-label', paused ? 'Play review slides' : 'Pause review slides');
+        restartProgress();
+        scheduleNext();
+      });
+    }
+
+    carousel.addEventListener('mouseenter', function () { clearInterval(timer); if (progFill) progFill.classList.remove('is-anim'); });
+    carousel.addEventListener('mouseleave', function () { if (!paused) { restartProgress(); scheduleNext(); } });
+
+    // Touch swipe support on mobile
+    var touchStartX = 0;
+    track.addEventListener('touchstart', function (e) { touchStartX = e.changedTouches[0].clientX; }, { passive: true });
+    track.addEventListener('touchend', function (e) {
+      var dx = e.changedTouches[0].clientX - touchStartX;
+      if (Math.abs(dx) > 42) goTo(dx < 0 ? current + 1 : current - 1);
+    }, { passive: true });
+
+    render();
+    scheduleNext();
+  });
+
   // Scroll reveal & hide floating chat pill over footer
   var fChat = document.querySelector('.q-float-chat');
   var fFooter = document.querySelector('.q-footer');
